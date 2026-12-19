@@ -1,0 +1,54 @@
+# Lähteet: kohina.eu/projekti/docrates-syopasairaala (2020) ja docrates-syopasairaala-2 (laajennus 2023, palkinnot).
+order: 4
+featured: false
+year: "2023"
+place: { fi: "Jätkäsaari, Helsinki", en: "Jätkäsaari, Helsinki" }
+pillars: [workplaces]
+cover: ../../assets/projects/docrates.jpg
+coverAlt: { fi: "Docrates Syöpäsairaala, vastaanottohuone, puupaneeliseinä ja pehmeä verho", en: "Docrates Cancer Center, a consultation room with a wood-panelled wall and soft curtain" }
+fi:
+  title: "Docrates Syöpäsairaala"
+  headline: "Sairaala, jossa ei tunne itseään <em>sairaaksi</em>."
+  kicker: "Työympäristö · Hyvinvointi"
+  client: "Docrates Syöpäsairaala"
+  summary: "Lämmin ja rauhallinen sairaala, joka tukee ajatusta ihmisenä ihmisen rinnalla. Voittaja, RAKLI Workplace Awards 2024."
+  before:
+    - "Kymmenen toimintavuoden jälkeen tilat olivat käyneet ahtaiksi. Vuonna 2009 rakennettu sairaala oli siisti, mutta ei tukenut mielikuvaa Docrateen lämminhenkisestä potilaskeskeisyydestä."
+  change:
+    - "Vuonna 2020 Kohina loi sairaalalle yhtenäisen, kodinomaisen tilakonseptin Docrateen ”Ihmisenä ihmisen rinnalla” -filosofian mukaan. Tilat suunniteltiin klassisiksi, jotta ne kestävät ainakin seuraavat 50 vuotta, ja materiaalit valittiin sairaalaympäristöön."
+    - "Vuonna 2023 sairaala laajeni viereiseen siipeen. Vanhasta toimistotilasta tehtiin vastaanottoja, toimenpidehuoneita ja mammografiatila. Palvelut keskitettiin, jotta potilaan ei tarvitse kulkea siivestä toiseen, ja yhdyskäytävästä tuli yhdistävä tila eikä erottava."
+  result:
+    - "Asiakkaiden palaute on ollut erittäin myönteistä, ja erityisesti tunnelma ja rauhallisuus ovat saaneet kiitosta. Hoitajien ja lääkärien huoneet ovat tilavampia ja henkilökunnan tilat kokoavat ihmisiä yhteen."
+  nums:
+    - { value: "2024", label: "RAKLI Workplace Awards, voittaja" }
+    - { value: "50", label: "vuotta: tilat suunniteltiin kestämään vähintään näin kauan" }
+    - { value: "2", label: "vaihetta, konsepti 2020 ja laajennus 2023" }
+  quotes:
+    - { text: "Saavun tänne tuntematta itseäni sairaaksi – on kuin astuisin mihin tahansa, missä saan erinomaista palvelua.", who: "Asiakas, Docrates" }
+    - { text: "Täällä on nyt niin hyvä työskennellä, etten halua koskaan jäädä eläkkeelle.", who: "Mammografiatilan työntekijä, Docrates" }
+  roles: ["Pääsuunnittelu", "Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Palvelumuotoilu", "Graafinen suunnittelu", "Projektinhallinta"]
+  tags: ["Työympäristö", "Hyvinvointi", "2023"]
+  recognition: ["RAKLI Workplace Awards 2024, voittaja", "Dezeen Awards 2024, finalisti"]
+en:
+  title: "Docrates Cancer Center"
+  headline: "A hospital where you don’t <em>feel ill</em>."
+  kicker: "Workplace · Wellbeing"
+  client: "Docrates Cancer Center"
+  summary: "A warm, calm hospital built around the idea of being human alongside another human. Winner, RAKLI Workplace Awards 2024."
+  before:
+    - "After ten years of operation the hospital had outgrown its space. Built in 2009, it was tidy, but did not convey Docrates’ warm, patient-centred care."
+  change:
+    - "In 2020 Kohina created a unified, homelike space concept based on Docrates’ philosophy of being “human alongside another human”. The spaces were designed to be classic, to last at least the next 50 years, with materials chosen for a hospital environment."
+    - "In 2023 the hospital expanded into the neighbouring wing. A former office became consultation rooms, treatment rooms and a mammography suite. Services were brought together so that patients no longer need to move between wings, and the connecting corridor became a space that unites rather than separates."
+  result:
+    - "Patient feedback has been very positive, with the atmosphere and calm especially praised. Nurses’ and doctors’ rooms are more spacious and the new staff spaces bring people together."
+  nums:
+    - { value: "2024", label: "RAKLI Workplace Awards, winner" }
+    - { value: "50", label: "years: the spaces were designed to last at least this long" }
+    - { value: "2", label: "phases, concept 2020 and extension 2023" }
+  quotes:
+    - { text: "I come here without feeling ill – it’s like stepping into any place where I get excellent service.", who: "Patient, Docrates" }
+    - { text: "It’s so good to work here now that I never want to retire.", who: "Mammography staff member, Docrates" }
+  roles: ["Principal design", "Architectural design", "Interior architecture", "Concept", "Furniture design", "Service design", "Graphic design", "Project management"]
+  tags: ["Workplace", "Wellbeing", "2023"]
+  recognition: ["RAKLI Workplace Awards 2024, winner", "Dezeen Awards 2024, shortlisted"]

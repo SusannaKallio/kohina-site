@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Cta from '../components/Cta.astro';
+import { routes, t, type Lang } from '../i18n/ui';
+import { services, questions } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const fi = lang === 'fi';
+const model = ['Strategy', 'Concept', 'Architecture', 'Interior', 'Experience', 'Delivery'];
+// Source: kohina.eu/vastuullisuus
+const fourD = fi
+  ? [
+      ['RE-Define', 'Määritä visio ja tavoitteet', 'Asetamme asiakkaan kanssa selkeät kestävän kehityksen tavoitteet, jotka ovat linjassa ekologisten, eettisten ja sosiaalisten arvojen kanssa. Edistymistä seurataan mitattavilla indikaattoreilla.'],
+      ['RE-Discover', 'Tutki, analysoi ja etsi mahdollisuuksia', 'Tunnistamme keinoja parantaa materiaalitehokkuutta, uudelleenkäytettävyyttä ja energian optimointia, ja valitsemme yhdessä ratkaisut, jotka vähentävät ympäristövaikutuksia.'],
+      ['RE-Design', 'Kehitä kestäviä ratkaisuja', 'Valitsemme ympäristöystävällisiä materiaaleja ja laskemme CO₂-päästöt läpinäkyvästi, luoden sekä toimivia että ekologisesti vastuullisia tiloja.'],
+      ['RE-Deliver', 'Varmista ja arvioi tulos', 'Varmistamme, että suunnitelmat toteutuvat ja vastuullisuustavoitteet saavutetaan. Lopullinen vastuullisuusraportti vahvistaa tulokset.'],
+    ]
+  : [
+      ['RE-Define', 'Set the vision and goals', 'Together with the client we set clear sustainability goals aligned with ecological, ethical and social values. Progress is tracked with measurable indicators.'],
+      ['RE-Discover', 'Research, analyse and find opportunities', 'We identify ways to improve material efficiency, reusability and energy use, and choose together the solutions that reduce environmental impact.'],
+      ['RE-Design', 'Develop sustainable solutions', 'We choose environmentally friendly materials and calculate CO₂ emissions transparently, creating spaces that are both functional and ecologically responsible.'],
+      ['RE-Deliver', 'Verify and evaluate the result', 'We make sure the plans are carried out and the sustainability goals are met. A final sustainability report confirms the results.'],
+    ];
+---
+<Base lang={lang} title={s.nav.approach} alt={routes.approach[fi ? 'en' : 'fi']}
+  description={fi ? 'Näin Kohina työskentelee: kuuntelu ja kirkastaminen, koko hanke samalla tiimillä, ja vastuullisuus mitattuna 4D-prosessilla ja hiilijalanjäljen laskennalla.' : 'How Kohina works: listening and clarifying, one team for the whole project, and sustainability measured with a 4D process and carbon footprint calculation.'}>
+  <header class="g pagehead"><div class="w">
+    <span class="kick">Approach</span>
+    <h1 set:html={fi ? 'Ensin kuunnellaan. Sitten <em>piirretään</em>.' : 'First we listen. Then we <em>draw</em>.'} />
+    <p class="lead">{fi ? 'Kun uusi projekti alkaa, tärkein työmme ei ole suunnitella. Se on kuunnella ja kirkastaa.' : 'When a new project begins, our most important work is not designing. It is listening and clarifying.'}</p>
+  </div></header>
+  <section class="g"><div class="w two">
+    <ul class="qs">{questions[lang].map((q) => <li>{q}</li>)}</ul>
+    <div>
+      <ol class="flow">{model.map((m) => <li>{m}</li>)}</ol>
+      <p>{fi ? 'Rakennus ja sen sisätilat suunnitellaan samassa pöydässä, ei peräkkäin. Sama tiimi kulkee mukana strategiasta toteutukseen.' : 'The building and its interiors are designed at the same table, not one after the other. The same team stays with you from strategy to delivery.'}</p>
+    </div>
+  </div></section>
+  <section class="g sec"><div class="w">
+    <div class="head"><div><span class="kick">Services</span><h2 set:html={fi ? 'Pääsuunnittelusta <em>viimeiseen opasteeseen</em>' : 'From principal design <em>to the last sign</em>'} /></div></div>
+    <div class="svc">{services[lang].map(([h, x]) => <div><h3>{h}</h3><p>{x}</p></div>)}</div>
+  </div></section>
+  <section class="g sec stone"><div class="w">
+    <div class="head"><div><span class="kick">Sustainability</span><h2 set:html={fi ? 'Vastuullisuus <em>mitattuna</em>' : 'Sustainability, <em>measured</em>'} /></div></div>
+    <div class="four">{fourD.map(([k, h, x]) => <div><b>{k}</b><h3>{h}</h3><p>{x}</p></div>)}</div>
+    <div class="two co2">
+      <p>{fi ? 'Laskemme projektin hiilijalanjäljen ympäristöministeriön rakennuksen vähähiilisyyden arviointimenetelmällä ja FIGBC:n tilasuunnittelun hiilijalanjäljen arviointiohjeilla. Se tekee päätöksistä datalähtöisiä ja kustannustehokkaita.' : 'We calculate each project’s carbon footprint using the Finnish Ministry of the Environment’s low-carbon assessment method for buildings and FIGBC’s guidelines for interior design. It makes decisions data-driven and cost-effective.'}</p>
+      <p>{fi ? 'Kohina on sitoutunut hiilineutraaliuteen omassa toiminnassaan vuoteen 2030 mennessä.' : 'Kohina is committed to carbon neutrality in its own operations by 2030.'}</p>
+    </div>
+  </div></section>
+  <Cta lang={lang} />
+</Base>
+<style>
+  .two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:start}
+  @media(max-width:900px){.two{grid-template-columns:1fr}}
+  .qs{list-style:none;margin:0;padding:0;font:italic var(--display-weight) clamp(24px,2.4vw,34px)/1.3 var(--font-display)}
+  .qs li{padding:10px 0;border-bottom:1px solid var(--line)}
+  .flow{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;gap:8px 0;font:var(--display-weight) clamp(22px,2vw,28px)/1.3 var(--font-display)}
+  .flow li:not(:last-child)::after{content:"→";margin:0 12px;color:var(--accent)}
+  .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--line)}
+  @media(max-width:820px){.svc{grid-template-columns:1fr}}
+  .svc div{border-bottom:1px solid var(--line);padding:20px 0}
+  .svc h3{font-size:26px;margin-bottom:6px}
+  .svc p{font-size:15px;color:var(--muted);margin:0}
+  .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:1px solid var(--line)}
+  @media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.four{grid-template-columns:1fr}}
+  .four div{padding-top:20px}
+  .four b{font:400 12px var(--font-text);letter-spacing:.18em;color:var(--accent)}
+  .four h3{font-size:26px;margin:10px 0}
+  .four p{font-size:15px;color:var(--muted)}
+  .co2{margin-top:clamp(36px,5vw,64px)}
+</style>

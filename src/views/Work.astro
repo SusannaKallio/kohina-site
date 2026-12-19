@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import Cta from '../components/Cta.astro';
+import { pillars, routes, t, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const fi = lang === 'fi';
+const projects = (await getCollection('projects', (p) => p.data.published)).sort((a, b) => a.data.order - b.data.order);
+const archive = (await getCollection('archive')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base lang={lang} title={s.nav.work} alt={routes.work[fi ? 'en' : 'fi']}
+  description={fi ? 'Kohinan työt: työympäristöt, liiketilat, showroomit, hotellit ja historiallisten rakennusten uusi elämä. Jokainen referenssi on tarina muutoksesta.' : 'Kohina’s work: workplaces, shops, showrooms, hotels and new life for historic buildings. Every reference is a story of change.'}>
+  <header class="g pagehead"><div class="w">
+    <span class="kick">Selected work</span>
+    <h1 set:html={fi ? 'Tarinoita <em>muutoksesta</em>.' : 'Stories of <em>change</em>.'} />
+    <p class="lead">{fi ? 'Jokainen tila alkaa kysymyksestä: mitä täällä pitäisi tuntea? Tässä muutamia vastauksia.' : 'Every space begins with a question: what should it feel like to be here? Here are some of our answers.'}</p>
+  </div></header>
+  <div class="g"><div class="w">
+    <div class="filters" role="group" aria-label={fi ? 'Suodata' : 'Filter'}>
+      <button type="button" data-f="all" aria-pressed="true">{s.filterAll}</button>
+      {pillars.map((k) => <button type="button" data-f={k} aria-pressed="false">{s.nav[k]}</button>)}
+    </div>
+    <div class="grid">{projects.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
+    <div class="arch">
+      <span class="kick">{s.index}</span>
+      {archive.map((a) => <div><b>{a.data.name}</b><span>{a.data.place[lang]}</span><span>{a.data.type[lang]}</span><span>{a.data.year}</span></div>)}
+    </div>
+  </div></div>
+  <Cta lang={lang} />
+</Base>
+<script>
+  const btns = [...document.querySelectorAll<HTMLButtonElement>('.filters button')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.grid .card')];
+  btns.forEach((b) => b.addEventListener('click', () => {
+    const f = b.dataset.f!;
+    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    cards.forEach((c) => { c.hidden = f !== 'all' && !(c.dataset.pillars ?? '').split(' ').includes(f); });
+  }));
+</script>
+<style>
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(28px,4vw,48px)}
+  .filters button{font:400 14px var(--font-text);background:none;border:1px solid var(--line);border-radius:22px;padding:0 16px;min-height:44px;cursor:pointer;color:var(--ink)}
+  .filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .arch{margin-top:clamp(56px,7vw,100px)}
+  .arch div{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1.6fr) 60px;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted);align-items:baseline}
+  .arch div:last-child{border-bottom:1px solid var(--line)}
+  .arch b{font:var(--display-weight) clamp(22px,2vw,28px)/1.1 var(--font-display);color:var(--ink)}
+  .arch span:last-child{text-align:right}
+  @media(max-width:700px){.arch div{grid-template-columns:minmax(0,1fr) 50px}.arch span:nth-child(2),.arch span:nth-child(3){display:none}}
+</style>

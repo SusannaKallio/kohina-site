@@ -1,0 +1,40 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Cta from '../components/Cta.astro';
+import { routes, t, type Lang } from '../i18n/ui';
+import { brand } from '../brand.config';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const fi = lang === 'fi';
+const stories = (await getCollection('stories', (x) => x.data.lang === lang)).sort((a, b) => +b.data.date - +a.data.date);
+const fmt = new Intl.DateTimeFormat(fi ? 'fi-FI' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base lang={lang} title={s.nav.stories} alt={routes.stories[fi ? 'en' : 'fi']}
+  description={fi ? 'Kohinan tarinat: näkökulmia työympäristöihin, kaupallisiin tiloihin ja rakennusten uuteen elämään.' : 'Kohina stories: perspectives on workplaces, commercial spaces and new life for buildings.'}>
+  <header class="g pagehead"><div class="w">
+    <span class="kick">Journal</span>
+    <h1><em>{s.nav.stories}</em></h1>
+    <p class="lead">{fi ? 'Näkökulmia tiloihin, ihmisiin ja muutokseen. Lyhyemmät versiot julkaisemme LinkedInissä.' : 'Perspectives on spaces, people and change. Shorter versions appear on LinkedIn.'}</p>
+  </div></header>
+  <section class="g"><div class="w list">
+    {stories.length === 0 && <p class="empty">{fi ? 'Ensimmäiset tarinat ovat tulossa. Sillä välin voit seurata meitä ' : 'The first stories are on their way. Meanwhile, follow us on '}<a class="more" href={brand.social.linkedin} rel="noopener">LinkedIn</a></p>}
+    {stories.map((x) => (
+      <a href={`${routes.stories[lang]}${x.id.replace(/^(fi|en)-/, '')}/`}>
+        <span class="meta">{x.data.topic} · {fmt.format(x.data.date)}</span>
+        <h2>{x.data.title}</h2>
+        <p>{x.data.summary}</p>
+      </a>
+    ))}
+  </div></section>
+  <Cta lang={lang} />
+</Base>
+<style>
+  .list a{display:block;border-top:1px solid var(--line);padding:24px 0 28px}
+  .list a:last-child{border-bottom:1px solid var(--line)}
+  .list h2{font-size:clamp(30px,3.2vw,46px);margin:10px 0 12px;max-width:24ch}
+  .list a:hover h2{color:var(--accent)}
+  .list p{color:var(--muted)}
+  .empty{font-size:18px;border-top:1px solid var(--line);padding-top:24px}
+</style>

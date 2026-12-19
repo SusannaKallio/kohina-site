@@ -1,0 +1,54 @@
+# Lähteet: kohina.eu/projekti/tampereen-energia, Kohinan referenssilista (roolit).
+# Pinta-ala jätetty pois: kohina.eu 320 m² vs. referenssilista 3 779 m², tarkistettava.
+order: 2
+featured: true
+coverSlide: 1
+year: "2023"
+place: { fi: "Tampere", en: "Tampere" }
+pillars: [workplaces, architecture]
+cover: ../../assets/projects/energia_sisa.jpg
+coverAlt: { fi: "Tampereen Energia, verhoin rajattu neuvottelutila", en: "Tampereen Energia, a meeting space framed by curtains" }
+wide: ../../assets/projects/energia_ulko.jpg
+wideAlt: { fi: "Tampereen Energian historiallinen punatiilinen pääkonttori kaarevine ikkunoineen", en: "The historic red-brick headquarters of Tampereen Energia with arched windows" }
+fi:
+  title: "Tampereen Energia"
+  headline: "Kolme kampusta täynnä tyhjiä huoneita. Nyt <em>yksi talo</em>, jossa kohdataan."
+  kicker: "Työympäristö · Historiallinen rakennus"
+  client: "Tampereen Energia Oy"
+  summary: "Tyhjistä toimistoista kampusvisioon: tilastrategia, pilotti ja koko konsernin yhteinen työpaikka historiallisessa pääkonttorissa."
+  before:
+    - "Keskellä pandemiaa Tampereen Energialla oli merkittävästi tyhjiä tiloja kolmella kampuksella, kahden voimalaitoksen yhteydessä ja Tampereen Ratinassa. Tavoite oli puolittaa toimitilakustannukset, sopeutua uuteen asiakaslähtöiseen toimintamalliin ja samalla parantaa henkilöstön tyytyväisyyttä."
+  change:
+    - "Ensin kuuntelimme ja laskimme. Tilamallinnukset ja kustannuslaskelmat näyttivät, mitkä tilat kannattaa kehittää ja mistä voi luopua. Ulosvuokrattaville tiloille tehtiin markkinointimateriaali."
+    - "Sitten pilottitoimisto ja hybridityön pelisäännöt, Kohinan Hybrid Work pocket book. Talon oma historia ja uusi brändi-ilme ovat sisustusarkkitehtuurin inspiraatio, ja vanhat kalusteet restauroitiin osaksi uutta."
+  result:
+    - "Organisaatio sai selkeän käsityksen tulevista tilatarpeistaan, ja koko kokonaisuus syntyi samalla tiimillä: projektinjohdosta ja hankekehityksestä pääsuunnitteluun, sisustukseen ja työympäristön kehittämiseen."
+  nums:
+    - { value: "3", label: "kampusta tyhjine tiloineen lähtötilanteessa" }
+    - { value: "51", label: "kg CO2e/m², hiilijalanjälki laskettu" }
+    - { value: "2023", label: "valmistui" }
+  quotes:
+    - { text: "Toimintatapojen muutos on ollut järisyttävä ja kiihtyvä!", who: "Jyri Parpola, tilaturvallisuusvastaava, Tampereen Energia" }
+  roles: ["Projektinjohto", "Kiinteistö- ja hankekehitys", "Pääsuunnittelu", "Arkkitehtuuri", "Sisustus- ja irtokalustesuunnittelu", "Työympäristökehitys", "Kalusteiden restauroinnin suunnittelu", "Hiilijalanjäljen laskenta"]
+  tags: ["Työympäristö", "Pääsuunnittelu", "2023"]
+en:
+  title: "Tampereen Energia"
+  headline: "Three campuses full of empty rooms. Now <em>one house</em> where people meet."
+  kicker: "Workplace · Historic building"
+  client: "Tampereen Energia Oy"
+  summary: "From empty offices to a campus vision: a space strategy, a pilot and one shared workplace for the whole group in a historic headquarters."
+  before:
+    - "In the middle of the pandemic, Tampereen Energia had a significant amount of empty space across three campuses, next to two power plants and in Tampere Ratina. The goals: halve office costs, adapt to a new customer-focused operating model and improve staff satisfaction at the same time."
+  change:
+    - "First we listened and calculated. Space modelling and cost calculations showed which spaces were worth developing and which could be given up. Marketing material was produced for the spaces to be let."
+    - "Then came a pilot office and ground rules for hybrid work, Kohina’s Hybrid Work pocket book. The building’s own history and the new brand inspired the interior architecture, and old furniture was restored as part of the new."
+  result:
+    - "The organisation gained a clear view of its future space needs, and the whole project was delivered by one team: from project management and development to principal design, interiors and workplace development."
+  nums:
+    - { value: "3", label: "campuses with empty space at the start" }
+    - { value: "51", label: "kg CO2e/m², carbon footprint calculated" }
+    - { value: "2023", label: "completed" }
+  quotes:
+    - { text: "The change in our ways of working has been staggering, and it keeps accelerating!", who: "Jyri Parpola, Premises Security Officer, Tampereen Energia" }
+  roles: ["Project management", "Property and project development", "Principal design", "Architecture", "Interior and loose furniture design", "Workplace development", "Furniture restoration planning", "Carbon footprint calculation"]
+  tags: ["Workplace", "Principal design", "2023"]

@@ -1,0 +1,50 @@
+# Lähde: kohina.eu/projekti/orionin-kampus
+order: 6
+year: "2020"
+place: { fi: "Niittykumpu, Espoo", en: "Niittykumpu, Espoo" }
+area: "620 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/orion.jpg
+coverAlt: { fi: "Orionin kampus, puiset kaarevat työtilat ja terrakotan sävyiset rahit", en: "Orion campus, wooden arched work booths and terracotta poufs" }
+fi:
+  title: "Orionin kampus"
+  headline: "”Ensivaikutelma kaikilla on, että <em>wow</em>.”"
+  kicker: "Työympäristö · Hankesuunnittelu"
+  client: "Orion Oyj"
+  summary: "Hankesuunnittelu koko kampukselle ja pilotti johdon entisessä kerroksessa: ensin kysely, sitten puiset kaaret ja rauhalliset sopukat."
+  before:
+    - "Orionin kampuksen useiden rakennusten käyttötarkoitukset, remontit ja työympäristöjen kehittäminen olivat käynnistymässä. Kysymys oli, mitä rakennusta kannattaa käyttää mihinkin ja miten omista huoneista siirrytään monitilatoimistoon."
+  change:
+    - "Kohina teki hankesuunnittelun kahdessa vaiheessa, 2017 ja 2019: toiminnalliset vaihtoehdot, kiinteistöjen uudistukset, budjetti ja aikataulu kokonaisuutena."
+    - "Pääkonttorin ylin kerros, ennen johdon kerros, muutettiin pilottialueeksi, jossa kaikki pääsevät testaamaan uusia työn tekemisen tapoja. Muotokielessä näkyvät tuulen liike ja aaltomaisuus, pyöreät muodot ja messinkiset yksityiskohdat."
+  result:
+    - "Siirtyminen monitilatoimistoon vähentää tarvetta saneerata kaikkia rakennuksia tai rakentaa uusia toimistorakennuksia."
+  nums:
+    - { value: "620", label: "m², pilottikerros pääkonttorissa" }
+    - { value: "2", label: "hankesuunnitteluvaihetta, 2017 ja 2019" }
+    - { value: "2020", label: "valmistui" }
+  quotes:
+    - { text: "Ensivaikutelma kaikilla on, että wow, nää tilat on tosi mageet. Ajattomuutta, mutta silti niissä on jotain hienoa.", who: "Kehityshankkeen johtaja, Orion" }
+  roles: ["Hankesuunnittelu", "Työympäristökehitys", "Pääsuunnittelu", "Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Projektinhallinta"]
+  tags: ["Työympäristö", "Espoo", "2020"]
+en:
+  title: "Orion campus"
+  headline: "“Everyone’s first impression is <em>wow</em>.”"
+  kicker: "Workplace · Project planning"
+  client: "Orion Corporation"
+  summary: "Project planning for the whole campus and a pilot on the former executive floor: first a survey, then wooden arches and quiet nooks."
+  before:
+    - "On Orion’s campus, new uses for several buildings, renovations and workplace development were about to begin. The question: which building should be used for what, and how do people move from private offices to an activity-based office?"
+  change:
+    - "Kohina carried out the project planning in two phases, in 2017 and 2019, looking at functional alternatives, property renovations, budget and schedule as a whole."
+    - "The top floor of the headquarters, formerly the executive floor, became a pilot area where everyone can test new ways of working. The design language draws on the movement of wind, with rounded forms and brass details."
+  result:
+    - "Moving to an activity-based office reduces the need to renovate every building or construct new office buildings."
+  nums:
+    - { value: "620", label: "m², pilot floor at the headquarters" }
+    - { value: "2", label: "project planning phases, 2017 and 2019" }
+    - { value: "2020", label: "completed" }
+  quotes:
+    - { text: "Everyone’s first impression is: wow, these spaces are really cool. Timeless, but there’s still something special about them.", who: "Development Project Director, Orion" }
+  roles: ["Project planning", "Workplace development", "Principal design", "Architecture", "Interior architecture", "Concept", "Furniture design", "Project management"]
+  tags: ["Workplace", "Espoo", "2020"]

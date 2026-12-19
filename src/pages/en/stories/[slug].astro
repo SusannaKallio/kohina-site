@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+import Story from '../../../views/Story.astro';
+export async function getStaticPaths() {
+  const all = await getCollection('stories');
+  return all.filter((s) => s.data.lang === 'en').map((story) => {
+    const slug = story.id.replace(/^(fi|en)-/, '');
+    const alt = story.data.translationOf ?? all.find((x) => x.data.translationOf === slug)?.id.replace(/^(fi|en)-/, '');
+    return { params: { slug }, props: { story, altSlug: alt } };
+  });
+}
+const { story, altSlug } = Astro.props;
+---
+<Story lang="en" story={story} altSlug={altSlug} />

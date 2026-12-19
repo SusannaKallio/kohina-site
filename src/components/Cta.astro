@@ -1,0 +1,16 @@
+---
+import { routes, t, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+---
+<section class="g sec cta"><div class="w">
+  <span class="kick">{lang === 'fi' ? 'Yhteys' : 'Contact'}</span>
+  <h2 set:html={s.cta.title} />
+  <p class="lead">{s.cta.text}</p>
+  <a class="more" href={routes.contact[lang]}>{s.cta.button}</a>
+</div></section>
+<style>
+  h2{font-size:clamp(42px,6vw,92px);max-width:13ch}
+  .lead{margin:24px 0 18px}
+</style>

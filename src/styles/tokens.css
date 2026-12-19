@@ -1,0 +1,28 @@
+/* DESIGN TOKENS: the whole look of the site comes from these variables.
+   Change a colour or font here and it changes everywhere. */
+:root {
+  color-scheme: light;
+  /* Colours */
+  --paper: #F8F6F1;   /* page background */
+  --stone: #E6E0D2;   /* soft section background */
+  --sand: #D9D1BE;    /* image placeholder */
+  --sage: #858B78;
+  --accent: #9E6243;  /* clay: highlights, italic emphasis */
+  --forest: #29300E;  /* quote sections, white text only */
+  --ink: #1D1C1A;     /* main text */
+  --muted: #66675F;   /* secondary text */
+  --line: #CFC8B8;    /* hairlines */
+  --on-dark: #E6E0D2;
+  --on-dark-muted: #B9BDA9;
+  --footer: #1D1C1A;
+
+  /* Fonts. First names = Adobe Fonts (when kit id is set), then free fallbacks. */
+  --font-display: "ivymode", "IvyMode", "Cormorant Garamond", Georgia, serif;
+  --font-text: "neue-haas-grotesk-text", "Neue Haas Grotesk Text Pro", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --display-weight: 500;
+  --text-weight: 300;
+
+  /* Layout */
+  --max: 1360px;
+  --gutter: max(4vw, 16px);
+}

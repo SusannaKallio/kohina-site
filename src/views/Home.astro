@@ -1,0 +1,292 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import Cta from '../components/Cta.astro';
+import { routes, projectUrl, pillars, t, type Lang } from '../i18n/ui';
+import { pillarContent, services, questions, awards, jury, clients } from '../data/site';
+import { brand } from '../brand.config';
+import avia from '../assets/projects/avia_wide.jpg';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const fi = lang === 'fi';
+
+const projects = (await getCollection('projects', (p) => p.data.published)).sort((a, b) => a.data.order - b.data.order);
+const featured = projects.filter((p) => p.data.featured);
+const others = projects.filter((p) => !p.data.featured);
+const archive = (await getCollection('archive')).sort((a, b) => a.data.order - b.data.order);
+const stories = (await getCollection('stories', (x) => x.data.lang === lang)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+
+// Cover slides: projects with a wide image and coverSlide set, in that order.
+const slides = await Promise.all(
+  projects.filter((p) => p.data.wide && p.data.coverSlide).sort((a, b) => a.data.coverSlide! - b.data.coverSlide!).map(async (p) => ({
+    img: await getImage({ src: p.data.wide!, widths: [960, 1600, 2400], sizes: '100vw', format: 'webp' }),
+    alt: p.data.wideAlt?.[lang] ?? '',
+    cap: `${fi ? 'Kannessa' : 'Cover'}: ${p.data[lang].title}, ${p.data.place[lang]}.`,
+  }))
+);
+
+const index = [
+  ...projects.map((p) => ({ name: p.data[lang].title, place: p.data.place[lang], type: p.data[lang].kicker, year: p.data.year, href: projectUrl(lang, p.id) })),
+  ...archive.map((a) => ({ name: a.data.name, place: a.data.place[lang], type: a.data.type[lang], year: a.data.year, href: '' })),
+];
+
+const copy = fi
+  ? {
+      title: brand.name,
+      description: 'Kohina suunnittelee työympäristöjä, liiketiloja, showroomeja ja hotelleja sekä antaa vanhoille rakennuksille uuden elämän. Arkkitehtuuri, sisustusarkkitehtuuri ja pääsuunnittelu, Helsinki, vuodesta 2007.',
+      h1: 'Paikkoja, joihin haluat <em>jäädä</em>.',
+      sub: 'Työympäristöjä, joihin ihmiset haluavat tulla. Liiketiloja, showroomeja ja hotelleja, joihin asiakkaat palaavat. Ja vanhoja rakennuksia, jotka saavat vielä yhden elämän.',
+      dek: 'Pääsuunnittelusta viimeiseen opasteeseen. Rakennus, sen sisätilat ja ihmisten arki suunnitellaan samassa pöydässä. Uutta elämää merkittäville paikoille.',
+      practice: 'Mitä me <em>teemme</em>.',
+      why: 'Koko hanke samalla tiimillä, ensimmäisestä kysymyksestä <em>viimeiseen ruuviin</em>.',
+      why1: 'Kun uusi projekti alkaa, tärkein työmme ei ole suunnitella. Se on kuunnella ja kirkastaa.',
+      why2: `Toimistoa johtaa ${brand.founder.name}: ${brand.founder.titles.fi}. Rakennus ja sen sisätilat suunnitellaan samassa pöydässä, ei peräkkäin.`,
+      night: 'Materiaalien tuntu, väriharmonia ja luonnonvalon leikki. <em>Tiloja, jotka puhuttelevat kaikkia aisteja.</em>',
+      selected: 'Kun tila on oikea, sen <em>tuntee</em> heti.',
+      voicesLab: 'Asiakkaan sanoin',
+      voice: '”Saavun tänne tuntematta itseäni sairaaksi – on kuin astuisin mihin tahansa, missä saan erinomaista palvelua.”',
+      voiceWho: 'Asiakas, Docrates Syöpäsairaala',
+      recog: 'Työ, joka on <em>huomattu</em>.',
+      trusted: 'Meihin ovat luottaneet muun muassa',
+    }
+  : {
+      title: brand.name,
+      description: 'Kohina designs workplaces, shops, showrooms and hotels, and gives old buildings a new life. Architecture, interior architecture and principal design, Helsinki, since 2007.',
+      h1: 'Places you want to <em>stay</em>.',
+      sub: 'Workplaces people want to come to. Shops, showrooms and hotels customers return to. And old buildings given one more life.',
+      dek: 'From principal design to the last sign. The building, its interiors and people’s everyday life are designed at the same table. New life for significant places.',
+      practice: 'What we <em>do</em>.',
+      why: 'One team for the whole project, from the first question to <em>the last screw</em>.',
+      why1: 'When a new project begins, our most important work is not designing. It is listening and clarifying.',
+      why2: `The studio is led by ${brand.founder.name}: ${brand.founder.titles.en}. The building and its interiors are designed at the same table, not one after the other.`,
+      night: 'The feel of materials, harmony of colour and the play of daylight. <em>Spaces that speak to all the senses.</em>',
+      selected: 'When a space is right, you <em>feel</em> it at once.',
+      voicesLab: 'In our clients’ words',
+      voice: '“I come here without feeling ill – it’s like stepping into any place where I get excellent service.”',
+      voiceWho: 'Patient, Docrates Cancer Center',
+      recog: 'Work that has been <em>noticed</em>.',
+      trusted: 'Clients include',
+    };
+---
+<Base lang={lang} title={copy.title} description={copy.description} alt={routes.home[fi ? 'en' : 'fi']}>
+  <section class="cover">
+    {slides.map((sl, i) => (
+      <img class:list={['slide', { on: i === 0 }]} src={sl.img.src} srcset={sl.img.srcSet.attribute} sizes="100vw" alt={sl.alt} data-cap={sl.cap} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
+    ))}
+    <div class="g covtxt"><div class="w">
+      <span class="kick light">Architecture · Interiors · Transformation</span>
+      <h1 set:html={copy.h1} />
+      <div class="covrow">
+        <p>{copy.sub}</p>
+        <div>
+          <span class="covcap" id="covcap">{slides[0]?.cap}</span>
+          {slides.length > 1 && <div class="dots" id="dots">{slides.map((_, i) => <button type="button" aria-label={`${fi ? 'Kansikuva' : 'Cover image'} ${i + 1}`} class:list={{ on: i === 0 }} />)}</div>}
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="g intro"><div class="w">
+    <p class="dek"><span class="kick">Kohina, Helsinki · since {brand.founded}</span>{copy.dek}</p>
+  </div></section>
+
+  {featured.map((p, i) => {
+    const d = p.data; const c = d[lang];
+    return (
+      <section class:list={['g', { 'stone sec': i % 2 === 1 }]}>
+        <div class:list={['w feat', { rev: i % 2 === 1 }]}>
+          <Image src={d.cover} alt={d.coverAlt[lang]} widths={[600, 900, 1200]} sizes="(max-width:900px) 100vw, 55vw" class="featimg" />
+          <div>
+            <span class="kick">Feature · {d.place[lang]}</span>
+            {d.thenNow && <div class="thennow"><span>{d.thenNow.then[lang]}</span><i /><span>{d.thenNow.now[lang]}</span></div>}
+            <div class="meta">{c.title} · {c.kicker}</div>
+            <h2 set:html={c.headline ?? c.title} />
+            {c.before[0] && <p class="drop">{c.before[0]}</p>}
+            {c.change[0] && <p>{c.change[0]}</p>}
+            <div class="nums">{c.nums.map((n) => <div><b>{n.value}</b><span>{n.label}</span></div>)}</div>
+            {c.quotes[0] && !c.headline?.startsWith('”') && !c.headline?.startsWith('“') && <p class="quoteline">{fi ? '”' : '“'}{c.quotes[0].text}{fi ? '”' : '”'}<span>{c.quotes[0].who}</span></p>}
+            {c.recognition[0] && <p class="meta">{c.recognition[0]}</p>}
+            <a class="more" href={projectUrl(lang, p.id)}>{s.readStory}</a>
+          </div>
+        </div>
+      </section>
+    );
+  })}
+
+  <section class="g sec" id="practice"><div class="w">
+    <div class="head"><div><span class="kick">Practice</span><h2 set:html={copy.practice} /></div></div>
+    <div class="pill3">
+      {pillars.map((k) => {
+        const pc = pillarContent[k]; const x = pc[lang];
+        return (
+          <a href={routes[k][lang]}>
+            <div class="ph"><Image src={pc.image} alt={pc.alt[lang]} widths={[420, 640, 900]} sizes="(max-width:900px) 100vw, 33vw" /></div>
+            <h3 set:html={x.title} />
+            <p class="prom">{x.promise}</p>
+            <p>{x.text}</p>
+            <span class="more">{s.nav[k]}</span>
+          </a>
+        );
+      })}
+    </div>
+  </div></section>
+
+  <section class="g sec stone"><div class="w why">
+    <h2 set:html={copy.why} />
+    <div>
+      <p>{copy.why1}</p>
+      <ul class="qs">{questions[lang].map((q) => <li>{q}</li>)}</ul>
+      <p>{copy.why2}</p>
+    </div>
+  </div>
+  <div class="w svc">{services[lang].map(([h, x]) => <div><h3>{h}</h3><p>{x}</p></div>)}</div>
+  <div class="w" style="margin-top:28px"><a class="more" href={routes.approach[lang]}>{s.nav.approach}</a></div>
+  </section>
+
+  <section class="night">
+    <Image src={avia} alt={fi ? 'Avia Pilot, uurrettu vaalea pinta ja konjakinsävyinen nojatuoli' : 'Avia Pilot, a fluted pale surface and a cognac-toned armchair'} widths={[960, 1600, 1920]} sizes="100vw" />
+    <div class="g nighttxt"><div class="w">
+      <span class="kick light">Materials</span>
+      <p class="big" set:html={copy.night} />
+      <span class="covcap">Avia Pilot</span>
+    </div></div>
+  </section>
+
+  <section class="g sec"><div class="w">
+    <div class="head"><div><span class="kick">Selected work</span><h2 set:html={copy.selected} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
+    <div class="cards6">{others.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
+    <div class="idx">
+      <span class="kick">Index</span>
+      <div class="idxl">
+        {index.map((r) => {
+          const Tag = r.href ? 'a' : 'div';
+          return <Tag href={r.href || undefined}><b>{r.name}</b><span>{r.place}</span><span>{r.type}</span><span>{r.year}</span></Tag>;
+        })}
+      </div>
+    </div>
+  </div></section>
+
+  <section class="g voice sec"><div class="w">
+    <div class="lab2"><span class="kick light">Voices</span>{copy.voicesLab}</div>
+    <div>
+      <blockquote>{copy.voice}</blockquote>
+      <div class="meta">{copy.voiceWho}</div>
+    </div>
+  </div></section>
+
+  <section class="g sec"><div class="w">
+    <div class="head"><div><span class="kick">Recognition</span><h2 set:html={copy.recog} /></div><a class="more" href={routes.studio[lang]}>{s.nav.studio}</a></div>
+    <div class="aw">{awards.map((a) => <div><b>{a.year}</b><h3>{a[lang][0]}</h3><p>{a[lang][1]}</p></div>)}</div>
+    <figure class="jury"><blockquote>{jury[lang]}</blockquote><figcaption class="meta">{jury.who[lang]}</figcaption></figure>
+    <p class="clients"><span class="meta">{copy.trusted}</span><br />{clients}</p>
+  </div></section>
+
+  {stories.length > 0 && (
+    <section class="g stone sec"><div class="w">
+      <div class="head"><div><span class="kick">Journal</span><h2><em>{s.nav.stories}</em></h2></div><a class="more" href={routes.stories[lang]}>{s.allStories}</a></div>
+      <div class="jr">{stories.map((x) => <a href={`${routes.stories[lang]}${x.id.replace(/^(fi|en)-/, '')}/`}><span class="meta">{x.data.topic}</span><h3>{x.data.title}</h3></a>)}</div>
+    </div></section>
+  )}
+
+  <Cta lang={lang} />
+</Base>
+
+<script>
+  const sl = [...document.querySelectorAll<HTMLImageElement>('.cover .slide')];
+  const db = [...document.querySelectorAll<HTMLButtonElement>('#dots button')];
+  const cc = document.getElementById('covcap');
+  let ci = 0; let tm: number | undefined;
+  const show = (i: number) => {
+    ci = i;
+    sl.forEach((e, j) => e.classList.toggle('on', j === i));
+    db.forEach((e, j) => e.classList.toggle('on', j === i));
+    if (cc) cc.textContent = sl[i].dataset.cap ?? '';
+  };
+  const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const go = () => { clearInterval(tm); if (!rm && sl.length > 1) tm = window.setInterval(() => show((ci + 1) % sl.length), 6500); };
+  db.forEach((b, j) => b.addEventListener('click', () => { show(j); go(); }));
+  go();
+</script>
+
+<style>
+  .cover{position:relative;min-height:min(100vh,980px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1d1c1a}
+  .cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
+  .cover>img.on{opacity:1}
+  .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,15,.05) 35%,rgba(20,18,15,.72))}
+  .covtxt{position:relative;z-index:1;width:100%;padding-block:0 clamp(32px,5vw,64px)}
+  .cover h1{font-size:clamp(54px,9.5vw,150px);max-width:10ch;color:#fff}
+  .covrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:32px;align-items:end;margin-top:28px}
+  @media(max-width:820px){.covrow{grid-template-columns:1fr}}
+  .covrow p{font-size:clamp(17px,1.4vw,20px);margin:0;color:rgba(255,255,255,.92)}
+  .covcap{display:block;font-size:12px;line-height:1.5;color:rgba(255,255,255,.75);border-top:1px solid rgba(255,255,255,.4);padding-top:10px}
+  .dots{display:flex;gap:4px;margin-top:10px}
+  .dots button{width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative;padding:0}
+  .dots button::after{content:"";position:absolute;left:8px;right:8px;top:21px;border-top:1px solid rgba(255,255,255,.45)}
+  .dots button.on::after{border-top:2px solid #fff;top:20px}
+  .intro{padding-block:clamp(56px,8vw,120px) 0}
+  .feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);padding-block:clamp(64px,9vw,140px);align-items:center}
+  .feat.rev{grid-template-columns:minmax(0,5fr) minmax(0,7fr);padding-block:0}
+  .feat.rev :global(.featimg){order:2}
+  @media(max-width:900px){.feat,.feat.rev{grid-template-columns:1fr}.feat.rev :global(.featimg){order:0}}
+  .feat :global(.featimg){width:100%;aspect-ratio:4/5;object-fit:cover}
+  .feat h2{font-size:clamp(38px,4.6vw,68px);margin:14px 0 22px}
+  .pill3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px)}
+  @media(max-width:900px){.pill3{grid-template-columns:1fr}}
+  .pill3 .ph{aspect-ratio:4/5;overflow:hidden;margin-bottom:22px}
+  .pill3 .ph :global(img){width:100%;height:100%;object-fit:cover}
+  .pill3 h3{font-size:clamp(32px,3.2vw,46px);margin-bottom:12px}
+  .pill3 h3 :global(em){color:var(--accent)}
+  .prom{font:italic var(--display-weight) 21px/1.25 var(--font-display);color:var(--ink);margin-bottom:12px}
+  .pill3 p:not(.prom){color:var(--muted);font-size:16px}
+  .why{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:end}
+  @media(max-width:900px){.why{grid-template-columns:1fr}}
+  .why h2{font-size:clamp(38px,4.8vw,70px)}
+  .why p{font-size:clamp(17px,1.4vw,19px)}
+  .qs{list-style:none;margin:0 0 1em;padding:0;font:italic var(--display-weight) clamp(21px,1.9vw,26px)/1.3 var(--font-display)}
+  .qs li{padding:6px 0;border-bottom:1px solid var(--line)}
+  .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+  @media(max-width:820px){.svc{grid-template-columns:1fr}}
+  .svc div{border-bottom:1px solid var(--line);padding:20px 0}
+  .svc h3{font-size:24px;margin-bottom:6px}
+  .svc p{font-size:15px;color:var(--muted);margin:0}
+  .night{position:relative;color:#fff;min-height:min(92vh,900px);display:flex;align-items:flex-end;overflow:hidden;background:#1d1c1a}
+  .night>:global(img){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .night::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,13,10,.78),rgba(15,13,10,.15) 70%)}
+  .nighttxt{position:relative;z-index:1;width:100%;padding-block:clamp(40px,6vw,90px)}
+  .big{font:var(--display-weight) clamp(34px,4.4vw,66px)/1.1 var(--font-display);max-width:18ch;margin:0 0 28px}
+  .night .covcap{max-width:320px}
+  .cards6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px) clamp(16px,2vw,28px)}
+  @media(max-width:900px){.cards6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.cards6{grid-template-columns:1fr}}
+  .idx{margin-top:clamp(56px,7vw,100px)}
+  .idxl>*{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1.6fr) 60px;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted);align-items:baseline}
+  .idxl>*:last-child{border-bottom:1px solid var(--line)}
+  .idxl b{font:var(--display-weight) clamp(22px,2vw,28px)/1.1 var(--font-display);color:var(--ink)}
+  .idxl a:hover b{color:var(--accent)}
+  .idxl span:last-child{text-align:right}
+  @media(max-width:700px){.idxl>*{grid-template-columns:minmax(0,1fr) 50px}.idxl span:nth-child(2),.idxl span:nth-child(3){display:none}}
+  .voice{background:var(--forest);color:var(--paper)}
+  .voice .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+  @media(max-width:900px){.voice .w{grid-template-columns:1fr}}
+  .lab2{font:italic var(--display-weight) clamp(26px,2.6vw,36px)/1.1 var(--font-display);color:var(--on-dark-muted)}
+  .lab2 .kick{color:var(--on-dark-muted)}
+  .voice blockquote{font-style:italic;font-size:clamp(30px,3.6vw,52px);line-height:1.12}
+  .voice .meta{color:var(--on-dark-muted);margin-top:24px}
+  .aw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
+  @media(max-width:900px){.aw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .aw div{padding:24px 20px 28px 0;border-bottom:1px solid var(--line)}
+  .aw b{display:block;font:var(--display-weight) 40px/1 var(--font-display);color:var(--accent)}
+  .aw h3{font:400 17px/1.35 var(--font-text);margin:14px 0 4px}
+  .aw p{font-size:14px;color:var(--muted);margin:0}
+  .jury{margin:clamp(36px,5vw,64px) 0 0;max-width:900px}
+  .jury blockquote{font-style:italic;font-size:clamp(26px,2.8vw,40px);line-height:1.15;margin-bottom:14px}
+  .clients{margin-top:40px;font-size:16px;line-height:1.9;max-width:none}
+  .jr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+  @media(max-width:900px){.jr{grid-template-columns:1fr}}
+  .jr a{border-top:1px solid var(--line);padding-top:18px;display:block}
+  .jr h3{font-size:clamp(24px,2.2vw,30px);margin:10px 0 0}
+</style>

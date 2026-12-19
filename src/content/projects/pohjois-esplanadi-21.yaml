@@ -1,0 +1,53 @@
+# Lähde: kohina.eu/projekti/pohjois-esplanadi-21
+order: 7
+year: "2020"
+place: { fi: "Pohjoisesplanadi, Helsinki", en: "Pohjoisesplanadi, Helsinki" }
+area: "2 450 m²"
+pillars: [architecture]
+cover: ../../assets/projects/pe21.jpg
+coverAlt: { fi: "Cavoniuksen talon uudistettu porrashuone, musta kaide ja pallovalaisin", en: "The renovated staircase of the Cavonius house, a black railing and globe lamp" }
+thenNow:
+  then: { fi: "1819", en: "1819" }
+  now: { fi: "2020", en: "2020" }
+fi:
+  title: "Pohjois-Esplanadi 21"
+  headline: "Engelin talo, jossa vuokralainen näkee <em>laadun omin silmin</em>."
+  kicker: "Pääsuunnittelu · Kiinteistökehitys"
+  client: "CapMan"
+  summary: "Carl Ludvig Engelin vuonna 1819 suunnittelema Cavoniuksen talo: porrashuoneet, sisäänkäynnit ja mallitoimisto vuokrauksen tueksi."
+  before:
+    - "Kiinteistösijoittaja CapMan osti historiallisen Cavoniuksen talon ja näki mahdollisuuden kehittää sitä liike-elämän tarpeisiin. Engelin vuonna 1819 suunnittelema talo on yksi Helsingin keskustan vanhimmista, ja siinä on ollut kaikkea asunnoista elokuvateatteriin."
+  change:
+    - "Talon tarina ja arkkitehtuuri olivat uudistuksen lähtökohta. Alkuperäistä arkkitehtuuria korostettiin portaikoissa ja sisäänkäynneissä, siellä missä vuokralaiset liikkuvat ja kokevat rakennuksen. Porrashuoneet, hissi ja kerrosopasteet saivat historiaa kunnioittavan ilmeen, ja sisäpihalle ja maantasokerrokseen annettiin uusia ideoita."
+    - "Vuokrauksen avuksi rakennettiin mallitoimisto, joka näyttää tilankäytön, materiaalien laatutason ja tunnelman."
+  result:
+    - "Uudistetussa Cavoniuksen talossa kohtaavat historian havina sekä moderni tekniikka ja toiminnallisuus."
+  nums:
+    - { value: "1819", label: "Carl Ludvig Engel" }
+    - { value: "2 450", label: "m²" }
+    - { value: "2020", label: "valmistui" }
+  quotes:
+    - { text: "Lopputulos on viehättävä, sopii hyvin taloon. Vastaa toteutettunakin hyvin pitkälti fiiliskuvia ja suunnitelmia.", who: "Asset Manager" }
+  roles: ["Pääsuunnittelu", "Sisustusarkkitehtuuri", "Konsepti", "Projektinhallinta"]
+  tags: ["Pääsuunnittelu", "Kiinteistökehitys", "2020"]
+en:
+  title: "Pohjois-Esplanadi 21"
+  headline: "An Engel building where tenants see <em>the quality for themselves</em>."
+  kicker: "Principal design · Property development"
+  client: "CapMan"
+  summary: "The Cavonius house, designed by Carl Ludvig Engel in 1819: staircases, entrances and a model office to support leasing."
+  before:
+    - "Real estate investor CapMan bought the historic Cavonius house and saw an opportunity to develop it for business use. Designed by Engel in 1819, it is one of the oldest buildings in central Helsinki and has housed everything from apartments to a cinema."
+  change:
+    - "The building’s story and architecture were the starting point. The original architecture was highlighted in the staircases and entrances, where tenants move through and experience the building. Staircases, lift and floor signage were given a look that respects its history, and new ideas were developed for the courtyard and ground floor."
+    - "To support leasing, a model office was built to show the use of space, the quality of materials and the atmosphere."
+  result:
+    - "In the renewed Cavonius house, the whisper of history meets modern technology and function."
+  nums:
+    - { value: "1819", label: "Carl Ludvig Engel" }
+    - { value: "2,450", label: "m²" }
+    - { value: "2020", label: "completed" }
+  quotes:
+    - { text: "The result is charming and suits the building well. As built, it closely matches the mood boards and plans.", who: "Asset Manager" }
+  roles: ["Principal design", "Interior architecture", "Concept", "Project management"]
+  tags: ["Principal design", "Property development", "2020"]

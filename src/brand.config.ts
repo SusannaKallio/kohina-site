@@ -1,0 +1,38 @@
+/**
+ * BRAND SETTINGS: change the logo, fonts and company facts here.
+ * Colours and font stacks live in src/styles/tokens.css.
+ * When the new logo arrives: drop the files into public/brand/ and update `logo` below.
+ */
+export const brand = {
+  name: 'Kohina',
+  legalName: 'Kohina Oy',
+  founded: '2007',
+  logo: {
+    dark: '/brand/logo_dark.png', // on light backgrounds
+    light: '/brand/logo_white.png', // on dark backgrounds / photos
+    width: 640,
+    height: 118,
+  },
+  /**
+   * Adobe Fonts (Typekit) web project id for IvyMode + Neue Haas Grotesk.
+   * Leave empty to use the free fallbacks (Cormorant Garamond + Inter) defined in tokens.css.
+   */
+  adobeFontsKitId: '',
+  address: {
+    street: 'Pälkäneentie 19 B',
+    postalCode: '00510',
+    city: 'Helsinki',
+    country: 'FI',
+  },
+  email: 'susanna@kohina.eu',
+  phone: '+358 50 343 7075',
+  social: {
+    linkedin: 'https://www.linkedin.com/company/kohina-oy/',
+    instagram: 'https://www.instagram.com/kohinaoy/',
+  },
+  founder: {
+    name: 'Susanna Kallio',
+    titles: { fi: 'arkkitehti SAFA, pääsuunnittelija FISE AA, sisustusarkkitehti SIO', en: 'Architect SAFA, Principal Designer FISE AA, Interior Architect SIO' },
+  },
+  sister: { name: 'SÄRMÄ', url: '' },
+};

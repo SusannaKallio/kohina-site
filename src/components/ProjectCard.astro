@@ -1,0 +1,22 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { projectUrl, type Lang } from '../i18n/ui';
+interface Props { project: CollectionEntry<'projects'>; lang: Lang }
+const { project, lang } = Astro.props;
+const d = project.data; const c = d[lang];
+---
+<a class="card" href={projectUrl(lang, project.id)} data-pillars={d.pillars.join(' ')}>
+  <div class="ph"><Image src={d.cover} alt={d.coverAlt[lang]} widths={[420, 640, 900]} sizes="(max-width:560px) 100vw, (max-width:900px) 50vw, 33vw" /></div>
+  <h3>{c.title}</h3>
+  <p>{c.summary}</p>
+  <div class="tags">{c.tags.map((x) => <span>{x}</span>)}</div>
+</a>
+<style>
+  .ph{aspect-ratio:4/5;overflow:hidden;background:var(--sand)}
+  .ph :global(img){width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+  .card:hover .ph :global(img){transform:scale(1.03)}
+  h3{font-size:clamp(26px,2.4vw,34px);margin:18px 0 8px}
+  .card:hover h3{color:var(--accent)}
+  p{font-size:15px;color:var(--muted);margin:0}
+</style>

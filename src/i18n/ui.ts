@@ -1,0 +1,90 @@
+export type Lang = 'fi' | 'en';
+export const langs: Lang[] = ['fi', 'en'];
+
+/** Every page and its address in both languages. */
+export const routes = {
+  home: { fi: '/', en: '/en/' },
+  work: { fi: '/tyo/', en: '/en/work/' },
+  workplaces: { fi: '/tyoymparistot/', en: '/en/workplaces/' },
+  commercial: { fi: '/kaupalliset-tilat/', en: '/en/commercial/' },
+  architecture: { fi: '/arkkitehtuuri/', en: '/en/architecture/' },
+  approach: { fi: '/toimintatapa/', en: '/en/approach/' },
+  studio: { fi: '/studio/', en: '/en/studio/' },
+  stories: { fi: '/tarinat/', en: '/en/stories/' },
+  contact: { fi: '/yhteys/', en: '/en/contact/' },
+} as const;
+export type RouteKey = keyof typeof routes;
+
+export const projectUrl = (lang: Lang, slug: string) => `${routes.work[lang]}${slug}/`;
+
+export type Pillar = 'workplaces' | 'commercial' | 'architecture';
+export const pillars: Pillar[] = ['workplaces', 'commercial', 'architecture'];
+
+export const ui = {
+  fi: {
+    htmlLang: 'fi',
+    ogLocale: 'fi_FI',
+    nav: {
+      workplaces: 'Työympäristöt',
+      commercial: 'Kaupalliset tilat',
+      architecture: 'Arkkitehtuuri',
+      work: 'Työ',
+      stories: 'Tarinat',
+      studio: 'Studio',
+      contact: 'Yhteys',
+      approach: 'Toimintatapa',
+    },
+    other: 'EN',
+    otherLabel: 'In English',
+    skip: 'Siirry sisältöön',
+    menu: 'Valikko',
+    readStory: 'Lue tarina',
+    allWork: 'Kaikki työt',
+    allStories: 'Kaikki tarinat',
+    home: 'Kohina etusivu',
+    preview: 'Esikatselu · Sivusto ei ole vielä julkinen',
+    pillar: { workplaces: 'Työympäristö', commercial: 'Kaupallinen tila', architecture: 'Arkkitehtuuri' },
+    chapters: ['Ennen', 'Muutos', 'Tulos', 'Äänet', 'Oivallus'],
+    facts: { client: 'Tilaaja', place: 'Paikka', area: 'Laajuus', year: 'Valmistui', role: 'Kohinan rooli', recognition: 'Tunnustus' },
+    filterAll: 'Kaikki',
+    index: 'Muita töitä',
+    next: 'Seuraava tarina',
+    footer: { site: 'Sivusto', follow: 'Seuraa', also: 'Myös' },
+    cta: { title: 'Onko sinulla paikka, joka ansaitsee <em>uuden luvun</em>?', text: 'Kerro siitä meille. Aloitetaan kahvikupin ääressä.', button: 'Ota yhteyttä' },
+    photoCredit: 'Kuvat',
+  },
+  en: {
+    htmlLang: 'en',
+    ogLocale: 'en_GB',
+    nav: {
+      workplaces: 'Workplaces',
+      commercial: 'Commercial',
+      architecture: 'Architecture',
+      work: 'Work',
+      stories: 'Stories',
+      studio: 'Studio',
+      contact: 'Contact',
+      approach: 'Approach',
+    },
+    other: 'FI',
+    otherLabel: 'Suomeksi',
+    skip: 'Skip to content',
+    menu: 'Menu',
+    readStory: 'Read the story',
+    allWork: 'All work',
+    allStories: 'All stories',
+    home: 'Kohina home',
+    preview: 'Preview · This site is not public yet',
+    pillar: { workplaces: 'Workplace', commercial: 'Commercial space', architecture: 'Architecture' },
+    chapters: ['Before', 'Change', 'Result', 'Voices', 'Insight'],
+    facts: { client: 'Client', place: 'Location', area: 'Size', year: 'Completed', role: 'Kohina’s role', recognition: 'Recognition' },
+    filterAll: 'All',
+    index: 'More work',
+    next: 'Next story',
+    footer: { site: 'Site', follow: 'Follow', also: 'Also' },
+    cta: { title: 'Do you have a place that deserves <em>a new chapter</em>?', text: 'Tell us about it. Let’s start over a cup of coffee.', button: 'Get in touch' },
+    photoCredit: 'Photos',
+  },
+} as const;
+
+export const t = (lang: Lang) => ui[lang];

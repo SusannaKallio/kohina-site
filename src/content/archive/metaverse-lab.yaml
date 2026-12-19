@@ -1,0 +1,5 @@
+order: 3
+name: "Metaverse Lab"
+place: { fi: "Pääkaupunkiseutu", en: "Helsinki region" }
+type: { fi: "Showroom", en: "Showroom" }
+year: "2023"

@@ -1,0 +1,5 @@
+order: 2
+name: "Fortum Showroom"
+place: { fi: "Espoo", en: "Espoo" }
+type: { fi: "Showroom · brändi tilassa", en: "Showroom · brand in space" }
+year: "2017"

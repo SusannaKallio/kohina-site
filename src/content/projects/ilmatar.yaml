@@ -1,0 +1,63 @@
+# Lähde: kohina.eu/projekti/ilmatar
+order: 5
+featured: false
+coverSlide: 2
+year: "2021"
+place: { fi: "Unioninkatu, Helsinki", en: "Unioninkatu, Helsinki" }
+area: "500 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/ilmatar.jpg
+coverAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }
+wide: ../../assets/projects/ilmatar_wide.jpg
+wideAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }
+thenNow:
+  then: { fi: "1830-luku", en: "1830s" }
+  now: { fi: "2021", en: "2021" }
+fi:
+  title: "Ilmatar"
+  headline: "”Meillä on <em>Helsingin viihtyisin</em> toimisto.”"
+  kicker: "Työympäristö · Historiallinen rakennus"
+  client: "Ilmatar"
+  summary: "1830-luvun Wuorion talo ja moderni laajennus yhdeksi pääkonttoriksi. Kilpailuvoitto."
+  before:
+    - "Ilmattaren uudeksi, kasvua tukevaksi pääkonttoriksi valikoitui yksi Helsingin keskustan vanhimmista rakennuksista, Unioninkadun Wuorion talo: koko 6. ja 7. kerros sekä sisäpihalle avautuva moderni laajennusosa."
+    - "Ilmatar järjesti sisustusarkkitehtikilpailun, jossa haettiin ideaa uudisosan raakatilan ja vanhan arvokiinteistön yhteen nivomiseen."
+  change:
+    - "Kohinan ehdotus ”Tulevaisuus on tuulen ja tuuli Ilmattaren” voitti. Tuulen liike ja aaltoilevat muodot näkyvät muotokielessä, materiaaleissa korostuvat rauhallisuus ja luonnonläheisyys."
+    - "Perinteisesti kaikuisat, korkeat 1830-luvun tilat ja uudisosa sovitettiin yhteen. Akustiikka ja valaistus räätälöitiin, ja kokoustilojen tekniikka on kokonaan piilossa, jotta arkkitehtuuri, pyöreät muodot ja luonnonvalo pääsevät oikeuksiinsa."
+  result:
+    - "Helsingin paraatipaikalle syntyi Ilmattaren brändin ja toiminnan mukainen pääkonttori, joka on selvä kilpailuetu rekrytoinneissa."
+  nums:
+    - { value: "500", label: "m², kaksi kerrosta ja laajennus" }
+    - { value: "1830-l.", label: "arvokiinteistö, Wuorion talo" }
+    - { value: "2021", label: "valmistui" }
+  quotes:
+    - { text: "Työtilat ovat selkeä kilpailuetu rekrytoinneissa. Meillä on Helsingin viihtyisin toimisto sekä näköalojen, sisustuksen ja eri tyyppisten työtilojen puolesta.", who: "Chairman and co-founder, Ilmatar" }
+    - { text: "Lopputulos on kyllä huikean hieno. Se on arvokas ja tyylikäs, mutta ei kuitenkaan liiaksi.", who: "Head of Sales and Marketing, Ilmatar" }
+  roles: ["Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Työympäristökehitys", "Projektinhallinta"]
+  tags: ["Työympäristö", "Historiallinen rakennus", "2021"]
+  recognition: ["Sisustusarkkitehtikilpailun voitto"]
+en:
+  title: "Ilmatar"
+  headline: "“We have <em>the most pleasant office</em> in Helsinki.”"
+  kicker: "Workplace · Historic building"
+  client: "Ilmatar"
+  summary: "The 1830s Wuorio house and a modern extension joined into one headquarters. Competition win."
+  before:
+    - "For its new headquarters, Ilmatar chose one of the oldest buildings in central Helsinki, the Wuorio house on Unioninkatu: the entire 6th and 7th floors and a modern extension opening onto the courtyard."
+    - "Ilmatar held an interior architecture competition to find an idea for joining the raw space of the new wing with the historic property."
+  change:
+    - "Kohina’s entry “The future belongs to the wind, and the wind to Ilmatar” won. The movement of wind and undulating forms shape the design language; the materials emphasise calm and closeness to nature."
+    - "The traditionally echoing, high-ceilinged 1830s rooms and the new wing were brought together. Acoustics and lighting were tailored, and meeting-room technology is completely hidden so that the architecture, rounded forms and daylight can take centre stage."
+  result:
+    - "A headquarters true to Ilmatar’s brand and business in a prime Helsinki location, and a clear advantage in recruitment."
+  nums:
+    - { value: "500", label: "m², two floors and an extension" }
+    - { value: "1830s", label: "historic property, the Wuorio house" }
+    - { value: "2021", label: "completed" }
+  quotes:
+    - { text: "Our workspaces are a clear competitive advantage in recruitment. We have the most pleasant office in Helsinki, in terms of views, interiors and different types of workspaces.", who: "Chairman and co-founder, Ilmatar" }
+    - { text: "The end result is truly stunning. It is dignified and stylish, but not overly so.", who: "Head of Sales and Marketing, Ilmatar" }
+  roles: ["Architecture", "Interior architecture", "Concept", "Furniture design", "Workplace development", "Project management"]
+  tags: ["Workplace", "Historic building", "2021"]
+  recognition: ["Interior architecture competition, winning entry"]

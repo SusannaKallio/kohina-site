@@ -1,0 +1,42 @@
+# Lähde: kohina.eu/projekti/studio-fro
+order: 9
+year: "2023"
+place: { fi: "Töölö, Helsinki", en: "Töölö, Helsinki" }
+area: "50 m²"
+pillars: [commercial]
+cover: ../../assets/projects/fro.jpg
+coverAlt: { fi: "Studio Frö, leikkokukkia kivitasolla ja vaaleanpunainen seinä", en: "Studio Frö, cut flowers on a stone counter against a pink wall" }
+fi:
+  title: "Studio Frö"
+  headline: "50 neliötä kivijalassa, <em>kukkapilvi</em> joka muuttuu sesongin mukaan."
+  kicker: "Myymälä · Brändi tilassa"
+  client: "Studio Frö"
+  summary: "Kukkakauppa, studio, työpaja ja pop-up samassa tilassa Töölön vanhan talon kivijalassa."
+  before:
+    - "Studio Frö on vastuullisen kukka-alan pioneeri: hävikin minimointi ja Slow Flowers -ajattelu, kotimaiset satokauden kukat. Tilan piti taipua työskentelyyn, työpajoihin ja valokuvaukseen, ja kalusteiden piti lähteä mukaan myös pop-up-tapahtumiin."
+  change:
+    - "Suunnittelu hyödynsi mahdollisimman paljon olemassa olevaa, suosi kierrätettyä ja valitsi vastuullisia vaihtoehtoja. Kohina tuki kokonaisuutta kustannuslaskelmista ja projektinhallinnasta tilasuunnitteluun, kalusteisiin ja graafiseen ilmeeseen."
+  result:
+    - "Tila herätti brändin eloon, kirkasti ilmettä, paransi asiakaskokemusta ja työskentelyolosuhteita."
+  nums:
+    - { value: "50", label: "m² kivijalassa" }
+    - { value: "2023", label: "valmistui" }
+  roles: ["Sisustussuunnittelu", "Palvelumuotoilu", "Kalustesuunnittelu", "Graafinen suunnittelu", "Projektinhallinta", "Kustannuslaskenta"]
+  tags: ["Myymälä", "Brändi tilassa", "2023"]
+en:
+  title: "Studio Frö"
+  headline: "50 square metres at street level, <em>a cloud of flowers</em> that changes with the season."
+  kicker: "Shop · Brand in space"
+  client: "Studio Frö"
+  summary: "Flower shop, studio, workshop and pop-up in one space, at street level in an old Töölö building."
+  before:
+    - "Studio Frö is a pioneer of responsible floristry: minimal waste and Slow Flowers thinking, with Finnish seasonal flowers. The space had to flex for work, workshops and photography, and the furniture had to travel to pop-up events too."
+  change:
+    - "The design reused as much as possible, favoured recycled materials and chose responsible options. Kohina supported the whole project from cost calculations and project management to space planning, furniture and graphic identity."
+  result:
+    - "The space brought the brand to life, sharpened its identity and improved both customer experience and working conditions."
+  nums:
+    - { value: "50", label: "m² at street level" }
+    - { value: "2023", label: "completed" }
+  roles: ["Interior design", "Service design", "Furniture design", "Graphic design", "Project management", "Cost calculation"]
+  tags: ["Shop", "Brand in space", "2023"]

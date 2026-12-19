@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { routes, t, type Lang } from '../i18n/ui';
+import { brand } from '../brand.config';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const fi = lang === 'fi';
+const tel = brand.phone.replace(/\s/g, '');
+---
+<Base lang={lang} title={s.nav.contact} alt={routes.contact[fi ? 'en' : 'fi']}
+  description={fi ? `Ota yhteyttä Kohinaan: ${brand.founder.name}, ${brand.email}, ${brand.phone}. ${brand.address.street}, ${brand.address.city}.` : `Contact Kohina: ${brand.founder.name}, ${brand.email}, ${brand.phone}. ${brand.address.street}, ${brand.address.city}, Finland.`}>
+  <header class="g pagehead"><div class="w">
+    <span class="kick">Contact</span>
+    <h1 set:html={s.cta.title} />
+    <p class="lead">{fi ? 'Kerro meille paikasta, tavoitteesta tai pelkästä aavistuksesta, että jokin voisi olla paremmin. Aloitetaan kahvikupin ääressä.' : 'Tell us about the place, the goal, or just a hunch that something could be better. Let’s start over a cup of coffee.'}</p>
+  </div></header>
+  <section class="g sec"><div class="w ct">
+    <div>
+      <h2>{fi ? 'Uudet hankkeet' : 'New projects'}</h2>
+      <b>{brand.founder.name}</b>
+      <span class="meta">{brand.founder.titles[lang]}</span>
+      <a href={`mailto:${brand.email}`}>{brand.email}</a>
+      <a href={`tel:${tel}`}>{brand.phone}</a>
+    </div>
+    <div>
+      <h2>{fi ? 'Studio' : 'Studio'}</h2>
+      <b>{brand.legalName}</b>
+      <span>{brand.address.street}<br />{brand.address.postalCode} {brand.address.city}</span>
+    </div>
+    <div>
+      <h2>{s.footer.follow}</h2>
+      <a href={brand.social.linkedin} rel="noopener">LinkedIn</a>
+      <a href={brand.social.instagram} rel="noopener">Instagram</a>
+    </div>
+  </div></section>
+</Base>
+<style>
+  .ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+  @media(max-width:820px){.ct{grid-template-columns:1fr}}
+  .ct div{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:6px;font-size:17px}
+  .ct h2{font:400 12px/1.4 var(--font-text);letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+  .ct b{font:var(--display-weight) 30px/1.1 var(--font-display)}
+  .ct a{min-height:32px;display:flex;align-items:center}
+  .ct a:hover{color:var(--accent)}
+</style>

@@ -1,0 +1,37 @@
+# Lähde: kohina.eu/projekti/haikon-kartano-spa
+order: 8
+year: "2013"
+place: { fi: "Porvoo", en: "Porvoo" }
+pillars: [architecture, commercial]
+cover: ../../assets/projects/haikko.jpg
+coverAlt: { fi: "Haikon Kartanon valkoinen julkisivu puiston keskellä", en: "The white facade of Haikko Manor in its park" }
+fi:
+  title: "Haikon Kartano & Spa"
+  headline: "Uusi hissi suojeltuun kartanoon, <em>talon arvokkuus</em> säilyi."
+  kicker: "Hotelli · Suojeltu rakennus"
+  summary: "Rakennushistoriallisesti arvokkaan hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään."
+  before:
+    - "Rakennussuojelun alainen hotellirakennus kaipasi uudistusta: aulatilojen ja toimintojen uudelleenjärjestelyä, uuden henkilöhissin, uusia huonetyyppejä ja paremmin toimivan ilmastoinnin."
+  change:
+    - "Hissi sovitettiin aulan haastavimpaan kohtaan niin, ettei rakennuksen arkkitehtuuri, henki tai arvokkuus kärsinyt. Huonejaot mietittiin uudelleen, ja tekniset ratkaisut upotettiin osaksi kokonaisuutta."
+  result:
+    - "Hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään, ja huoneisiin saatiin lisää kategorioita."
+  nums:
+    - { value: "2013", label: "valmistui" }
+  roles: ["Pääsuunnittelu", "Arkkitehtuuri"]
+  tags: ["Hotelli", "Arkkitehtuuri", "Suojeltu"]
+en:
+  title: "Haikko Manor & Spa"
+  headline: "A new lift in a protected manor, <em>its dignity intact</em>."
+  kicker: "Hotel · Protected building"
+  summary: "The guest journey and functionality of a historically valuable hotel were brought up to date."
+  before:
+    - "The protected hotel building needed renewal: a reorganised lobby and functions, a new passenger lift, new room types and better ventilation."
+  change:
+    - "The lift was fitted into the most challenging spot in the lobby without compromising the building’s architecture, spirit or dignity. Room layouts were rethought, and technical systems were integrated into the whole."
+  result:
+    - "The hotel’s guest journey and functionality were brought up to date, with more room categories."
+  nums:
+    - { value: "2013", label: "completed" }
+  roles: ["Principal design", "Architecture"]
+  tags: ["Hotel", "Architecture", "Protected"]
