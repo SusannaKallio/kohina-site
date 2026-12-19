@@ -6,6 +6,7 @@
 export const brand = {
   name: 'Kohina',
   legalName: 'Kohina Oy',
+  businessId: '2087074-0',
   founded: '2007',
   logo: {
     dark: '/brand/logo_dark.png', // on light backgrounds

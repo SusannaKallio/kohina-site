@@ -15,7 +15,7 @@ const s = t(lang);
     {(['work', 'workplaces', 'commercial', 'architecture', 'approach', 'stories', 'studio', 'contact'] as const).map((k) => <a href={routes[k][lang]}>{s.nav[k]}</a>)}
   </div>
   <div><h2>{s.footer.follow}</h2><a href={brand.social.linkedin} rel="noopener">LinkedIn</a><a href={brand.social.instagram} rel="noopener">Instagram</a></div>
-  <div><h2>{s.footer.also}</h2>{brand.sister.url && <a href={brand.sister.url}>{brand.sister.name}</a>}<a href={alt}>{s.otherLabel}</a></div>
+  <div><h2>{s.footer.also}</h2>{brand.sister.url && <a href={brand.sister.url}>{brand.sister.name}</a>}<a href={routes.privacy[lang]}>{s.nav.privacy}</a><a href={alt}>{s.otherLabel}</a></div>
 </div>
 <p class="w copy">© {new Date().getFullYear()} {brand.legalName} · Architecture · Interiors · Transformation</p>
 </footer>

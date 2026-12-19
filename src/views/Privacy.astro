@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import { routes, t, type Lang } from '../i18n/ui';
+import { brand } from '../brand.config';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const fi = lang === 'fi';
+const a = brand.address;
+// Update this text if analytics, a contact form or a newsletter is added to the site.
+const updated = fi ? '19.12.2026' : '19 December 2026';
+const sections: [string, string[]][] = fi ? [
+  ['1. Rekisterinpitäjä', [`${brand.legalName} (Y-tunnus ${brand.businessId}), ${a.street}, ${a.postalCode} ${a.city}. Yhteydenotot tietosuoja-asioissa: ${brand.email}, ${brand.phone}.`]],
+  ['2. Mitä tietoja käsittelemme ja miksi', [
+    'Sivustolla ei käytetä evästeitä eikä kävijäseurantaa, eikä sivusto kerää henkilötietoja lomakkeilla.',
+    'Kun otat meihin yhteyttä sähköpostitse tai puhelimitse, käsittelemme antamiasi tietoja (esimerkiksi nimi, yhteystiedot ja viestin sisältö) vastataksemme sinulle ja hoitaaksemme mahdollista asiakassuhdetta. Käsittelyn perusteena on oikeutettu etumme vastata yhteydenottoihin tai sopimus, jonka osapuoli olet.',
+  ]],
+  ['3. Sivuston tekninen ylläpito', [
+    'Sivusto toimii Cloudflare-palvelussa. Kuten kaikki verkkopalvelimet, se käsittelee sivua avattaessa teknisiä tietoja, kuten IP-osoitteen ja selaintiedot, sivun toimittamiseksi ja tietoturvan varmistamiseksi. Cloudflare voi käsitellä tietoja myös EU:n ja ETA:n ulkopuolella EU:n tietosuoja-asetuksen sallimilla siirtoperusteilla.',
+  ]],
+  ['4. Tietojen luovutus ja säilytys', [
+    'Emme myy tai luovuta tietojasi markkinointiin. Tietoja voivat käsitellä puolestamme vain palveluntarjoajat, joita tarvitsemme toimintaamme (esimerkiksi sähköposti, laskutus ja kirjanpito), ja ne ovat sitoutuneet tietosuojasääntelyn noudattamiseen. Säilytämme tietoja vain niin kauan kuin se on tarpeen yllä kuvattuihin tarkoituksiin tai lainsäädäntö sitä edellyttää.',
+  ]],
+  ['5. Tietoturva', [
+    'Tietoja käsitellään huolellisesti ja luottamuksellisesti, ja niihin on pääsy vain niillä, joiden työtehtävät sitä edellyttävät.',
+  ]],
+  ['6. Oikeutesi', [
+    'Sinulla on oikeus tarkastaa sinusta tallennetut tiedot, vaatia virheellisten tietojen korjaamista tai tietojen poistamista, rajoittaa tai vastustaa käsittelyä sekä kieltää tietojen käyttö suoramarkkinointiin. Lähetä pyyntö yllä olevaan osoitteeseen. Vastaamme pääsääntöisesti kuukauden kuluessa.',
+    'Voit myös tehdä valituksen tietosuojavaltuutetun toimistolle, jos katsot, että henkilötietojasi käsitellään lainvastaisesti.',
+  ]],
+] : [
+  ['1. Controller', [`${brand.legalName} (business ID ${brand.businessId}), ${a.street}, ${a.postalCode} ${a.city}, Finland. Privacy enquiries: ${brand.email}, ${brand.phone}.`]],
+  ['2. What we process and why', [
+    'This site uses no cookies and no visitor tracking, and it does not collect personal data through forms.',
+    'When you contact us by email or phone, we process the information you give us (such as your name, contact details and message) to reply to you and manage any client relationship. The legal basis is our legitimate interest in responding to enquiries, or a contract to which you are a party.',
+  ]],
+  ['3. Technical hosting', [
+    'The site runs on Cloudflare. Like any web server, it processes technical data such as IP address and browser details when a page is opened, in order to deliver the page and keep it secure. Cloudflare may process data outside the EU/EEA under transfer mechanisms permitted by the GDPR.',
+  ]],
+  ['4. Disclosure and retention', [
+    'We do not sell your data or share it for marketing. Data may be processed on our behalf only by service providers we need to operate (for example email, invoicing and accounting), who are bound by data protection law. We keep data only as long as needed for the purposes above or as required by law.',
+  ]],
+  ['5. Security', ['Data is handled with care and in confidence, and only people whose work requires it have access.']],
+  ['6. Your rights', [
+    'You have the right to access your data, have inaccurate data corrected or deleted, restrict or object to processing, and prohibit use of your data for direct marketing. Send your request to the address above; we normally reply within one month.',
+    'You may also lodge a complaint with the Finnish Data Protection Ombudsman if you believe your data is processed unlawfully.',
+  ]],
+];
+---
+<Base lang={lang} title={fi ? 'Tietosuojaseloste' : 'Privacy statement'} alt={routes.privacy[fi ? 'en' : 'fi']}
+  description={fi ? 'Kohina Oy:n tietosuojaseloste: sivusto ei käytä evästeitä eikä kävijäseurantaa.' : 'Kohina Oy privacy statement: this site uses no cookies and no visitor tracking.'}>
+  <article class="g pagehead"><div class="w">
+    <span class="kick">{s.nav.privacy}</span>
+    <h1>{fi ? 'Tietosuojaseloste' : 'Privacy statement'}</h1>
+    <p class="lead">{fi ? `EU:n yleisen tietosuoja-asetuksen (GDPR) ja tietosuojalain mukainen seloste. Päivitetty ${updated}.` : `Statement under the EU General Data Protection Regulation (GDPR) and the Finnish Data Protection Act. Updated ${updated}.`}</p>
+    <div class="txt">{sections.map(([h, ps]) => <section><h2>{h}</h2>{ps.map((p) => <p>{p}</p>)}</section>)}</div>
+  </div></article>
+</Base>
+<style>
+  h1{font-size:clamp(44px,6vw,88px)}
+  .txt{max-width:720px;margin-top:clamp(36px,5vw,64px)}
+  section{border-top:1px solid var(--line);padding:22px 0 8px}
+  h2{font-size:clamp(24px,2.2vw,30px);margin-bottom:12px}
+</style>

@@ -11,6 +11,7 @@ Astro static site, Finnish (default, no prefix) + English (`/en/`). Hosted on Cl
 - `src/data/site.ts`: pillar texts, services, questions, awards, jury quote, client list.
 - `src/i18n/ui.ts`: routes for both languages and UI strings.
 - `src/views/*.astro`: page templates; `src/pages/` only wires routes to views.
+- `src/views/Privacy.astro`: tietosuojaseloste / privacy statement. Update it if analytics, a contact form or newsletter is added.
 - `public/_redirects`: 301s from the old WordPress URLs. Keep when adding/removing pages.
 
 ## Content rules (from the client, Susanna Kallio)
@@ -18,7 +19,7 @@ Astro static site, Finnish (default, no prefix) + English (`/en/`). Hosted on Cl
 - **Never name Valtioneuvoston linna or K2-kortteli** anywhere on the site until Susanna allows it.
 - Tone: Warm Editorial. Senses and human moments first, facts after. No unverifiable superlatives.
 - Quotes: verbatim. English translations of quotes need the speaker's approval before launch.
-- Credit photographers when known (`photographer` field).
+- Photographer names are not published (Susanna 2026-12-19).
 
 ## Workflow
 1. Branch, edit, `npm run build` (must pass), push → Cloudflare preview URL → Susanna approves → merge to `main`.

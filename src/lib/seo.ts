@@ -34,6 +34,7 @@ export function organizationLd(lang: Lang) {
         : ['Workplace design', 'Retail design', 'Showrooms', 'Hotels and restaurants', 'Principal design', 'Architecture', 'Interior architecture', 'Property development', 'Adaptive reuse'],
     award: [
       'RAKLI Workplace Awards 2024, winner (Docrates)',
+      'Dezeen Awards 2024, finalist (Docrates)',
       'Vuoden Sisustusarkkitehtitoimisto 2025, SIO',
       'Vuoden kauppakeskusteko 2026 (REDI Food Port)',
       'RAKLI Workplace Awards 2026, finalist (Tampere City Hall)',

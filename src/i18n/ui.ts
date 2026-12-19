@@ -12,6 +12,7 @@ export const routes = {
   studio: { fi: '/studio/', en: '/en/studio/' },
   stories: { fi: '/tarinat/', en: '/en/stories/' },
   contact: { fi: '/yhteys/', en: '/en/contact/' },
+  privacy: { fi: '/tietosuoja/', en: '/en/privacy/' },
 } as const;
 export type RouteKey = keyof typeof routes;
 
@@ -33,6 +34,7 @@ export const ui = {
       studio: 'Studio',
       contact: 'Yhteys',
       approach: 'Toimintatapa',
+      privacy: 'Tietosuoja',
     },
     other: 'EN',
     otherLabel: 'In English',
@@ -65,6 +67,7 @@ export const ui = {
       studio: 'Studio',
       contact: 'Contact',
       approach: 'Approach',
+      privacy: 'Privacy',
     },
     other: 'FI',
     otherLabel: 'Suomeksi',

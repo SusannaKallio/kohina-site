@@ -97,7 +97,7 @@ export const awards: { year: string; fi: [string, string]; en: [string, string] 
   { year: '2026', fi: ['RAKLI Workplace Awards', 'Pääsarjan finalisti · Tampereen kaupungintalo'], en: ['RAKLI Workplace Awards', 'Finalist, main category · Tampere City Hall'] },
   { year: '2025', fi: ['Vuoden Sisustusarkkitehtitoimisto', 'SIO'], en: ['Interior Architecture Office of the Year', 'SIO, Finnish Association of Interior Architects'] },
   { year: '2024', fi: ['RAKLI Workplace Awards', 'Voittaja · Docrates'], en: ['RAKLI Workplace Awards', 'Winner · Docrates'] },
-  { year: '2024', fi: ['Dezeen Awards', 'Finalisti · Docrates'], en: ['Dezeen Awards', 'Shortlisted · Docrates'] },
+  { year: '2024', fi: ['Dezeen Awards', 'Finalisti · Docrates'], en: ['Dezeen Awards', 'Finalist · Docrates'] },
 ];
 
 export const jury = {
