@@ -1,6 +1,6 @@
 # KOHINA website (kohina.eu)
 
-Astro static site, Finnish (default, no prefix) + English (`/en/`). Hosted on Cloudflare Pages; `main` = production, other branches = preview URLs.
+Astro static site, Finnish (default, no prefix) + English (`/en/`). Hosted on Cloudflare Workers (static assets, Workers Builds connected to GitHub; config in `wrangler.jsonc`). `main` = production, other branches = preview URLs.
 
 ## Where things are
 - `src/brand.config.ts`: logo files, Adobe Fonts kit id, company facts, social links. **New logo/fonts go here + `public/brand/`.**

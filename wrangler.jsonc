@@ -1,0 +1,12 @@
+// Cloudflare Workers (static assets) config. The site is fully static: Astro builds to ./dist.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kohina-site",
+  "compatibility_date": "2026-06-01",
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
