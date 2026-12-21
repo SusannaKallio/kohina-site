@@ -9,10 +9,10 @@ export const brand = {
   businessId: '2087074-0',
   founded: '2007',
   logo: {
-    dark: '/brand/logo_dark.png', // on light backgrounds
-    light: '/brand/logo_white.png', // on dark backgrounds / photos
-    width: 640,
-    height: 118,
+    dark: '/brand/logo_dark.svg', // on light backgrounds (v2 'Ilmava' spacing, 2026-12-21 test; PNGs = original)
+    light: '/brand/logo_white.svg', // on dark backgrounds / photos
+    width: 556,
+    height: 89,
   },
   /**
    * Adobe Fonts (Typekit) web project id for IvyMode + Neue Haas Grotesk.
