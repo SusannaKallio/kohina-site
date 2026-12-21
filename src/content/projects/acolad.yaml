@@ -1,11 +1,11 @@
 # Lähde: kohina.eu/projekti/acolad
-order: 26
+order: 27
 year: "2022"
 place: { fi: "Fredriksberg, Helsinki", en: "Fredriksberg, Helsinki" }
 area: "200 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/acolad_kortti.jpg
-coverAlt: { fi: "Acolad", en: "Acolad" }
+cover: ../../assets/projects/acolad/03.jpg
+coverAlt: { fi: "Acolad, lämmin lounge ja verhot", en: "Acolad, a warm lounge and curtains" }
 wide: ../../assets/projects/acolad/01.jpg
 wideAlt: { fi: "Acolad, avauskuva", en: "Acolad, opening image" }
 gallery:

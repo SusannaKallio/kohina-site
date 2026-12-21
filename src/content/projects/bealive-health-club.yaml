@@ -4,8 +4,8 @@ year: "2018"
 place: { fi: "Töölö, Helsinki", en: "Töölö, Helsinki" }
 area: "500 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/bealive-health-club_kortti.jpg
-coverAlt: { fi: "BeAlive Health Club", en: "BeAlive Health Club" }
+cover: ../../assets/projects/bealive-health-club/03.jpg
+coverAlt: { fi: "BeAlive, valaistu peili ja pyyhehylly", en: "BeAlive, a lit mirror and towel shelf" }
 wide: ../../assets/projects/bealive-health-club/01.jpg
 wideAlt: { fi: "BeAlive Health Club, avauskuva", en: "BeAlive Health Club, opening image" }
 gallery:

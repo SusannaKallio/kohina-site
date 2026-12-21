@@ -1,11 +1,11 @@
 # Lähde: kohina.eu/projekti/viestimedia
-order: 27
+order: 30
 year: "2022"
 place: { fi: "Kamppi, Helsinki", en: "Kamppi, Helsinki" }
 area: "500 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/viestimedia_kortti.jpg
-coverAlt: { fi: "Viestimedia", en: "Viestimedia" }
+cover: ../../assets/projects/viestimedia/05.jpg
+coverAlt: { fi: "Viestimedia, nojatuoli ja puiset lokerikot", en: "Viestimedia, an armchair and wooden lockers" }
 wide: ../../assets/projects/viestimedia/01.jpg
 wideAlt: { fi: "Viestimedia, avauskuva", en: "Viestimedia, opening image" }
 gallery:
