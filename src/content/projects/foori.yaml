@@ -1,10 +1,10 @@
 # Lähde: kohina.eu/projekti/foori
-order: 33
+order: 21
 year: "2024"
 place: { fi: "Keilaniemi, Helsinki", en: "Keilaniemi, Helsinki" }
-pillars: [architecture]
+pillars: [workplaces]
 cover: ../../assets/projects/foori_kortti.jpg
-coverAlt: { fi: "Fööri", en: "Fööri" }
+coverAlt: { fi: "Fööri, vihreät sohvat ja merinäkymä", en: "Fööri, green sofas and a sea view" }
 wide: ../../assets/projects/foori/01.jpg
 wideAlt: { fi: "Fööri, avauskuva", en: "Fööri, opening image" }
 gallery:
@@ -16,7 +16,7 @@ gallery:
 fi:
   title: "Fööri"
   headline: "Kolme erilaista sisustuskonseptia kiinteistömarkkinoinnin tueksi"
-  kicker: "Arkkitehtuuri · Kiinteistökehitys"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Fööri tarjoaa kestävän kehityksen edelläkävijätason tiloja, joissa muuntojoustavuus ja kattopuutarhojen vehreys kohtaavat merellisen Keilaniemen maisemat."
   change:
     - "Fööri tarjoaa kestävän kehityksen edelläkävijätason tiloja, joissa muuntojoustavuus ja kattopuutarhojen vehreys kohtaavat merellisen Keilaniemen maisemat. Kolme erilaista sisustuskonseptia vahvistavat Föörin identiteettiä luoden inspiroivan työympäristön, jossa vastuullisuus ja kodikkuus kulkevat käsi kädessä."
@@ -31,11 +31,11 @@ fi:
     - "Föörille suunnitellut sisustuskonseptit vahvistavat kohteen houkuttelevuutta ja erottuvuutta kiinteistömarkkinoilla. Näyttävät 3D-mallinnukset tarjoavat selkeän visuaalisen tuen kiinteistömarkkinoinnille ja auttavat potentiaalisia vuokralaisia näkemään tilojen mahdollisuudet."
     - "Fööri tarjoaa käyttäjilleen inspiroivan, kestävän ympäristön, jossa vehreät kattopuutarhat ja vähäpäästöiset materiaalit tukevat sekä hyvinvointia että kestävää kehitystä."
     - "Tilojen joustavat ratkaisut vastaavat modernin työelämän tarpeisiin, parantaen käyttäjien tyytyväisyyttä ja sitoutumista. Näiden suunnitteluratkaisujen ansiosta Fööri on kilpailukykyinen ja pitkäikäinen työympäristö, jonka arvo säilyy tulevaisuudessakin."
-  tags: ["Kiinteistökehitys", "Helsinki", "2024"]
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2024"]
 en:
   title: "Fööri"
   headline: "Three interior concepts to support property marketing"
-  kicker: "Architecture · Property development"
+  kicker: "Workplaces · Headquarters and offices"
   summary: "Three interior concepts and 3D visualisations that strengthen Fööri’s identity and set it apart in the property market."
   before:
     - "The aim was to create pioneering interior concepts for Fööri that support the property owners’ business goals and make the spaces more attractive in a competitive market. The starting points were ecological and social sustainability and adaptability."
@@ -45,4 +45,4 @@ en:
   result:
     - "The concepts make Fööri more attractive and distinctive in the property market, and the 3D visualisations help potential tenants see what the spaces can be."
     - "Flexible solutions meet the needs of modern working life, making Fööri a competitive and long-lasting workplace that keeps its value."
-  tags: ["Property development", "Helsinki", "2024"]
+  tags: ["Headquarters and offices", "Helsinki", "2024"]
