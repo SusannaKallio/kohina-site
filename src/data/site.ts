@@ -7,7 +7,8 @@ import haikko from '../assets/projects/haikko.jpg';
  * The three focus areas (Susanna 2026-12-21: only three categories, subcategories under them;
  * showrooms and hospitality belong to commercial spaces). Wording and facts follow kohina.eu/palvelut.
  */
-export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<Lang, string>; fi: PillarText; en: PillarText }> = {
+export type PillarGroup = { fi: string; en: string; slugs: string[] };
+export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<Lang, string>; groups?: PillarGroup[]; fi: PillarText; en: PillarText }> = {
   workplaces: {
     image: orion,
     alt: { fi: 'Orionin kampus, puiset kaarevat työtilat', en: 'Orion campus, wooden arched workspaces' },
@@ -45,6 +46,12 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     },
   },
   commercial: {
+    /** Project groups on the pillar page, in this order (editorial sequence chosen 2026-12-21). */
+    groups: [
+      { fi: 'Hospitality: ravintolat, kahvilat ja hotellit', en: 'Hospitality: restaurants, cafés and hotels', slugs: ['food-port', 'street-food', 'haikon-kartano-spa', 'mirka-home', 'cafe-luoto', 'ek-tyoskentelykahvila'] },
+      { fi: 'Liiketilat ja myymälät', en: 'Retail and shops', slugs: ['studio-fro', 'skidi-port'] },
+      { fi: 'Showroomit', en: 'Showrooms', slugs: ['fortum-showroom', 'business-studio', 'koe-nae-tunne', 'metaverse-lab'] },
+    ],
     image: foodport,
     alt: { fi: 'Redin Food Port, aaltoileva katto', en: 'Redi Food Port, the wavy ceiling' },
     fi: {

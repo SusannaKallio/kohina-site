@@ -4,8 +4,8 @@ year: "2023"
 place: { fi: "Pääkaupunkiseutu", en: "Southern Finland" }
 area: "50 m²"
 pillars: [commercial]
-cover: ../../assets/projects/metaverse-lab_kortti.jpg
-coverAlt: { fi: "Metaverse Lab", en: "Metaverse Lab" }
+cover: ../../assets/projects/metaverse-lab/01.jpg
+coverAlt: { fi: "Metaverse Lab, oranssia ja sinistä valoa", en: "Metaverse Lab, orange and blue light" }
 wide: ../../assets/projects/metaverse-lab/01.jpg
 wideAlt: { fi: "Metaverse Lab, avauskuva", en: "Metaverse Lab, opening image" }
 gallery:

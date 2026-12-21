@@ -4,8 +4,8 @@ year: "2023"
 place: { fi: "Kauppakeskus Redi, Helsinki", en: "Mall Redi, Helsinki" }
 area: "300 m²"
 pillars: [commercial]
-cover: ../../assets/projects/street-food_kortti.jpg
-coverAlt: { fi: "Street Food", en: "Street Food" }
+cover: ../../assets/projects/street-food/03.jpg
+coverAlt: { fi: "Street Food, maalattu pylväs ja raidallinen sohva", en: "Street Food, a painted column and a striped sofa" }
 wide: ../../assets/projects/street-food/01.jpg
 wideAlt: { fi: "Street Food, avauskuva", en: "Street Food, opening image" }
 gallery:

@@ -36,7 +36,12 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
   {projects.length > 0 && (
     <section class="g sec"><div class="w">
       <div class="head"><div><span class="kick">{fi ? 'Valittuja töitä' : 'Selected work'}</span><h2 set:html={fi ? 'Valittuja <em>töitä</em>' : 'Selected <em>work</em>'} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
-      <div class="grid">{projects.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
+      {pc.groups ? pc.groups.map((g) => {
+        const ps = g.slugs.map((id) => projects.find((p) => p.id === id)).filter((p) => p !== undefined);
+        return ps.length > 0 && (
+          <div class="grp"><h3 class="gh">{g[lang]}</h3><div class:list={["grid", { four: ps.length === 4 }]}>{ps.map((p) => <ProjectCard project={p} lang={lang} />)}</div></div>
+        );
+      }) : <div class="grid">{projects.map((p) => <ProjectCard project={p} lang={lang} />)}</div>}
     </div></section>
   )}
   <section class="g sec stone"><div class="w two">
@@ -70,4 +75,7 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
   .h{font-size:clamp(36px,4.4vw,64px)}
   .qs{list-style:none;margin:0 0 1em;padding:0;font:italic var(--display-weight) clamp(21px,1.9vw,26px)/1.3 var(--font-display)}
   .qs li{padding:6px 0;border-bottom:1px solid var(--line)}
+  .grp + .grp{margin-top:clamp(56px,7vw,110px)}
+  .gh{font:400 12px/1.4 var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--accent);border-top:1px solid var(--line);padding-top:16px;margin:0 0 clamp(20px,2.4vw,32px)}
+  @media(min-width:1000px){.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>

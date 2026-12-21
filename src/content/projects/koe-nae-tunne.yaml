@@ -4,8 +4,8 @@ year: "2022"
 place: { fi: "kauppakeskus Redi, Helsinki", en: "Redi Shopping Center, Helsinki" }
 area: "100 m²"
 pillars: [commercial]
-cover: ../../assets/projects/koe-nae-tunne_kortti.jpg
-coverAlt: { fi: "Tilataideteos ”Koe, näe, tunne!”", en: "Installation art “Experience, see, feel!”" }
+cover: ../../assets/projects/koe-nae-tunne/01.jpg
+coverAlt: { fi: "Koe, näe, tunne! -tilataideteoksen kaaret", en: "The arches of the Experience, see, feel! installation" }
 wide: ../../assets/projects/koe-nae-tunne/01.jpg
 wideAlt: { fi: "Tilataideteos ”Koe, näe, tunne!”, avauskuva", en: "Installation art “Experience, see, feel!”, opening image" }
 gallery:

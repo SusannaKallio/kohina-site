@@ -3,8 +3,8 @@ order: 42
 year: "2017"
 place: { fi: "Keilaniemi, Espoo", en: "Keilaniemi, Espoo" }
 pillars: [commercial]
-cover: ../../assets/projects/fortum-showroom_kortti.jpg
-coverAlt: { fi: "Fortum Showroom", en: "Fortum Showroom" }
+cover: ../../assets/projects/fortum-showroom/02.jpg
+coverAlt: { fi: "Fortumin showroomin valotunneli", en: "The light tunnel of the Fortum showroom" }
 wide: ../../assets/projects/fortum-showroom/01.jpg
 wideAlt: { fi: "Fortum Showroom, avauskuva", en: "Fortum Showroom, opening image" }
 gallery:

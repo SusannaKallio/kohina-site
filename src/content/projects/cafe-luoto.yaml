@@ -4,8 +4,8 @@ year: "2022"
 place: { fi: "Suomi", en: "Finland" }
 area: "200 m²"
 pillars: [commercial]
-cover: ../../assets/projects/cafe-luoto_kortti.jpg
-coverAlt: { fi: "Cafe Luoto", en: "Cafe Luoto" }
+cover: ../../assets/projects/cafe-luoto/03.jpg
+coverAlt: { fi: "Cafe Luoto, kasveja, puuta ja valokyltti", en: "Cafe Luoto, plants, wood and a light sign" }
 wide: ../../assets/projects/cafe-luoto/01.jpg
 wideAlt: { fi: "Cafe Luoto, avauskuva", en: "Cafe Luoto, opening image" }
 gallery:

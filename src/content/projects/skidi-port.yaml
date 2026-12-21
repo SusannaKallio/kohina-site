@@ -4,8 +4,8 @@ year: "2023"
 place: { fi: "Kauppakeskus Redi, Helsinki", en: "Redi Mall, Helsinki" }
 area: "80 m²"
 pillars: [commercial]
-cover: ../../assets/projects/skidi-port_kortti.jpg
-coverAlt: { fi: "Skidi Port", en: "Skidi Port" }
+cover: ../../assets/projects/skidi-port/03.jpg
+coverAlt: { fi: "Skidi Port, pehmeät terrakotan sävyiset istuimet", en: "Skidi Port, soft terracotta-toned seating" }
 wide: ../../assets/projects/skidi-port/01.jpg
 wideAlt: { fi: "Skidi Port, avauskuva", en: "Skidi Port, opening image" }
 gallery:

@@ -4,8 +4,8 @@ year: "2014"
 place: { fi: "Helsinki, Eteläranta", en: "Helsinki, Eteläranta" }
 area: "200 m²"
 pillars: [commercial]
-cover: ../../assets/projects/ek-tyoskentelykahvila_kortti.jpg
-coverAlt: { fi: "Elinkeinoelämän Keskusliitto", en: "Confederation of Finnish Industries" }
+cover: ../../assets/projects/ek-tyoskentelykahvila/02.jpg
+coverAlt: { fi: "EK:n työskentelykahvila, baarituolit ikkunan ääressä", en: "The working café at EK, bar stools by the window" }
 wide: ../../assets/projects/ek-tyoskentelykahvila/01.jpg
 wideAlt: { fi: "Elinkeinoelämän Keskusliitto, avauskuva", en: "Confederation of Finnish Industries, opening image" }
 gallery:

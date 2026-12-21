@@ -4,8 +4,8 @@ year: "2021–2022"
 place: { fi: "Pääkaupunkiseutu", en: "Southern Finland" }
 area: "540 m²"
 pillars: [commercial]
-cover: ../../assets/projects/business-studio_kortti.jpg
-coverAlt: { fi: "Business Studio", en: "Business Studio" }
+cover: ../../assets/projects/business-studio/04.jpg
+coverAlt: { fi: "Business Studio, oranssit ja siniset nojatuolit", en: "Business Studio, orange and blue armchairs" }
 wide: ../../assets/projects/business-studio/01.jpg
 wideAlt: { fi: "Business Studio, avauskuva", en: "Business Studio, opening image" }
 gallery:
