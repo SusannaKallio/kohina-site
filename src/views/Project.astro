@@ -39,7 +39,7 @@ const q = (x: string) => (fi ? `”${x}”` : `“${x}”`);
     </div></header>
 
     <div class="g"><div class="w hero">
-      <Image src={d.wide ?? d.cover} alt={(d.wide ? d.wideAlt?.[lang] : undefined) ?? d.coverAlt[lang]} widths={[800, 1400, 2000]} sizes="100vw" loading="eager" fetchpriority="high" class:list={['heroimg', { tall: !d.wide }]} />
+      <Image src={d.wide ?? d.cover} alt={(d.wide ? d.wideAlt?.[lang] : undefined) ?? d.coverAlt[lang]} widths={[800, 1400, 2000]} sizes="100vw" loading="eager" fetchpriority="high" class:list={['heroimg', { tall: !d.wide }]} style={(d.wide ? d.wideFocus : d.coverFocus) ? `object-position:${d.wide ? d.wideFocus : d.coverFocus}` : undefined} />
     </div></div>
 
     <div class="g"><div class="w body">
@@ -67,7 +67,7 @@ const q = (x: string) => (fi ? `”${x}”` : `“${x}”`);
 
     {d.gallery.length > 0 && (
       <div class="g"><div class="w gal">
-        {d.gallery.map((g) => <Image src={g.src} alt={g.alt[lang]} widths={[600, 900, 1200]} sizes="(max-width:800px) 100vw, 50vw" />)}
+        {d.gallery.map((g, i) => <Image src={g.src} alt={g.alt?.[lang] ?? `${c.title}, ${fi ? 'kuva' : 'photo'} ${i + 1}`} widths={[600, 900, 1200]} sizes="(max-width:800px) 100vw, 50vw" />)}
       </div></div>
     )}
 
@@ -113,8 +113,8 @@ const q = (x: string) => (fi ? `”${x}”` : `“${x}”`);
   .chap h2,.lab{font:400 12px/1.4 var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--accent);margin-bottom:18px}
   .chap h2 span,.lab span{margin-right:14px}
   .chap p{font-size:18px}
-  .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(16px,2vw,28px);padding-bottom:clamp(48px,6vw,96px)}
-  .gal :global(img){width:100%;aspect-ratio:4/5;object-fit:cover}
+  .gal{columns:2 340px;column-gap:clamp(16px,2vw,28px);padding-bottom:clamp(48px,6vw,96px)}
+  .gal :global(img){width:100%;height:auto;margin-bottom:clamp(16px,2vw,28px);break-inside:avoid}
   .voice{background:var(--forest);color:var(--paper)}
   .voice .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px)}
   @media(max-width:900px){.voice .w{grid-template-columns:1fr}}

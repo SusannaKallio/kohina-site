@@ -6,13 +6,23 @@ year: "2026"
 place: { fi: "Tampere", en: "Tampere" }
 area: "18 200 brm²"
 pillars: [workplaces, architecture]
-cover: ../../assets/projects/kaupungintalo.jpg
-coverAlt: { fi: "Tampereen kaupungintalon kierreportaat ja puuverhoiltu aula", en: "Spiral staircase and wood-panelled lobby of Tampere City Hall" }
-wide: ../../assets/projects/kaupungintalo_wide.jpg
-wideAlt: { fi: "Tampereen kaupungintalon kierreportaat ja puuverhoiltu aula", en: "Spiral staircase and wood-panelled lobby of Tampere City Hall" }
+cover: ../../assets/projects/kaupungintalo_valtuustosali.jpg
+coverAlt: { fi: "Tampereen kaupungintalon valtuustosali, sininen taideteos ja korkeat puitteiset ikkunat", en: "Tampere City Hall council chamber, a blue artwork and tall framed windows" }
+coverFocus: "18% 50%"
+wide: ../../assets/projects/kaupungintalo_valtuustosali.jpg
+wideAlt: { fi: "Tampereen kaupungintalon valtuustosali, sininen taideteos ja korkeat puitteiset ikkunat", en: "Tampere City Hall council chamber, a blue artwork and tall framed windows" }
+wideFocus: "0% 50%"
 thenNow:
   then: { fi: "Keskusvirastotalo", en: "Municipal office building" }
   now: { fi: "Kaupungintalo", en: "City Hall" }
+gallery:
+  - src: ../../assets/projects/kaupungintalo.jpg
+  - src: ../../assets/projects/tampereen-kaupungintalo/01.jpg
+  - src: ../../assets/projects/tampereen-kaupungintalo/02.jpg
+  - src: ../../assets/projects/tampereen-kaupungintalo/03.jpg
+  - src: ../../assets/projects/tampereen-kaupungintalo/04.jpg
+  - src: ../../assets/projects/tampereen-kaupungintalo/05.jpg
+  - src: ../../assets/projects/tampereen-kaupungintalo/06.jpg
 fi:
   title: "Tampereen kaupungintalo"
   headline: "”Ennen piti pyytää lupaa päästä taloon. Nyt toivotetaan <em>lämpimästi tervetulleeksi</em>.”"

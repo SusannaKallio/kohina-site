@@ -8,10 +8,14 @@ pillars: [commercial]
 cover: ../../assets/projects/foodport_tall.jpg
 coverAlt: { fi: "Redin Food Port, aaltoileva katto ja veistokselliset valot", en: "Redi Food Port, a wavy ceiling and sculptural lights" }
 gallery:
-  - src: ../../assets/projects/foodport.jpg
-    alt: { fi: "Redin Food Port, aaltoileva katto", en: "Redi Food Port, the wavy ceiling" }
-  - src: ../../assets/projects/redi.jpg
-    alt: { fi: "Ravintolan sisäänkäynti aaltoilevan katon alla Food Portissa", en: "A restaurant entrance under the wavy ceiling at Food Port" }
+  - src: ../../assets/projects/food-port/01.jpg
+  - src: ../../assets/projects/food-port/02.jpg
+  - src: ../../assets/projects/food-port/03.jpg
+  - src: ../../assets/projects/food-port/04.jpg
+  - src: ../../assets/projects/food-port/05.jpg
+  - src: ../../assets/projects/food-port/06.jpg
+  - src: ../../assets/projects/food-port/07.jpg
+  - src: ../../assets/projects/food-port/08.jpg
 fi:
   title: "REDIn Food Port"
   headline: "Lähes tyhjä liiketila muuttui <em>Vuoden kauppakeskusteoksi</em>."

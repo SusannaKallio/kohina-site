@@ -7,7 +7,7 @@ const { project, lang } = Astro.props;
 const d = project.data; const c = d[lang];
 ---
 <a class="card" href={projectUrl(lang, project.id)} data-pillars={d.pillars.join(' ')}>
-  <div class="ph"><Image src={d.cover} alt={d.coverAlt[lang]} widths={[420, 640, 900]} sizes="(max-width:560px) 100vw, (max-width:900px) 50vw, 33vw" /></div>
+  <div class="ph"><Image src={d.cover} alt={d.coverAlt[lang]} style={d.coverFocus ? `object-position:${d.coverFocus}` : undefined} widths={[420, 640, 900]} sizes="(max-width:560px) 100vw, (max-width:900px) 50vw, 33vw" /></div>
   <h3>{c.title}</h3>
   <p>{c.summary}</p>
   <div class="tags">{c.tags.map((x) => <span>{x}</span>)}</div>

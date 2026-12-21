@@ -6,6 +6,20 @@ place: { fi: "Jätkäsaari, Helsinki", en: "Jätkäsaari, Helsinki" }
 pillars: [workplaces]
 cover: ../../assets/projects/docrates.jpg
 coverAlt: { fi: "Docrates Syöpäsairaala, vastaanottohuone, puupaneeliseinä ja pehmeä verho", en: "Docrates Cancer Center, a consultation room with a wood-panelled wall and soft curtain" }
+gallery:
+  - src: ../../assets/projects/docrates/01.jpg
+  - src: ../../assets/projects/docrates/02.jpg
+  - src: ../../assets/projects/docrates/03.jpg
+  - src: ../../assets/projects/docrates/04.jpg
+  - src: ../../assets/projects/docrates/05.jpg
+  - src: ../../assets/projects/docrates/06.jpg
+  - src: ../../assets/projects/docrates/07.jpg
+  - src: ../../assets/projects/docrates/08.jpg
+  - src: ../../assets/projects/docrates/09.jpg
+  - src: ../../assets/projects/docrates/10.jpg
+  - src: ../../assets/projects/docrates/11.jpg
+  - src: ../../assets/projects/docrates/12.jpg
+  - src: ../../assets/projects/docrates/13.jpg
 fi:
   title: "Docrates Syöpäsairaala"
   headline: "Sairaala, jossa ei tunne itseään <em>sairaaksi</em>."

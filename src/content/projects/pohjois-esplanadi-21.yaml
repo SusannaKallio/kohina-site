@@ -9,6 +9,11 @@ coverAlt: { fi: "Cavoniuksen talon uudistettu porrashuone, musta kaide ja pallov
 thenNow:
   then: { fi: "1819", en: "1819" }
   now: { fi: "2020", en: "2020" }
+gallery:
+  - src: ../../assets/projects/pohjois-esplanadi-21/01.jpg
+  - src: ../../assets/projects/pohjois-esplanadi-21/02.jpg
+  - src: ../../assets/projects/pohjois-esplanadi-21/03.jpg
+  - src: ../../assets/projects/pohjois-esplanadi-21/04.jpg
 fi:
   title: "Pohjois-Esplanadi 21"
   headline: "Engelin talo, jossa vuokralainen näkee <em>laadun omin silmin</em>."

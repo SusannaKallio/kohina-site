@@ -42,7 +42,10 @@ const projects = defineCollection({
       coverAlt: bi,
       wide: image().optional(),
       wideAlt: bi.optional(),
-      gallery: z.array(z.object({ src: image(), alt: bi })).default([]),
+      gallery: z.array(z.object({ src: image(), alt: bi.optional() })).default([]),
+      /** CSS object-position for cropping, e.g. "15% 50%" keeps the left side visible. */
+      coverFocus: z.string().optional(),
+      wideFocus: z.string().optional(),
       thenNow: z.object({ then: bi, now: bi }).optional(),
       photographer: z.string().optional(),
       fi: story,

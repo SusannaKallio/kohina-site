@@ -10,6 +10,13 @@ cover: ../../assets/projects/energia_sisa.jpg
 coverAlt: { fi: "Tampereen Energia, verhoin rajattu neuvottelutila", en: "Tampereen Energia, a meeting space framed by curtains" }
 wide: ../../assets/projects/energia_ulko.jpg
 wideAlt: { fi: "Tampereen Energian historiallinen punatiilinen pääkonttori kaarevine ikkunoineen", en: "The historic red-brick headquarters of Tampereen Energia with arched windows" }
+gallery:
+  - src: ../../assets/projects/tampereen-energia/01.jpg
+  - src: ../../assets/projects/tampereen-energia/02.jpg
+  - src: ../../assets/projects/tampereen-energia/03.jpg
+  - src: ../../assets/projects/tampereen-energia/04.jpg
+  - src: ../../assets/projects/tampereen-energia/05.jpg
+  - src: ../../assets/projects/tampereen-energia/06.jpg
 fi:
   title: "Tampereen Energia"
   headline: "Kolme kampusta täynnä tyhjiä huoneita. Nyt <em>yksi talo</em>, jossa kohdataan."

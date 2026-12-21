@@ -6,6 +6,14 @@ area: "50 m²"
 pillars: [commercial]
 cover: ../../assets/projects/fro.jpg
 coverAlt: { fi: "Studio Frö, leikkokukkia kivitasolla ja vaaleanpunainen seinä", en: "Studio Frö, cut flowers on a stone counter against a pink wall" }
+gallery:
+  - src: ../../assets/projects/studio-fro/01.jpg
+  - src: ../../assets/projects/studio-fro/02.jpg
+  - src: ../../assets/projects/studio-fro/03.jpg
+  - src: ../../assets/projects/studio-fro/04.jpg
+  - src: ../../assets/projects/studio-fro/05.jpg
+  - src: ../../assets/projects/studio-fro/06.jpg
+  - src: ../../assets/projects/studio-fro/07.jpg
 fi:
   title: "Studio Frö"
   headline: "50 neliötä kivijalassa, <em>kukkapilvi</em> joka muuttuu sesongin mukaan."
