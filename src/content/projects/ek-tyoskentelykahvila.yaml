@@ -5,7 +5,7 @@ place: { fi: "Helsinki, Eteläranta", en: "Helsinki, Eteläranta" }
 area: "200 m²"
 pillars: [workplaces]
 cover: ../../assets/projects/ek-tyoskentelykahvila_kortti.jpg
-coverAlt: { fi: "EK:n työskentelykahvila, pöydät ja penkki ikkunan ääressä", en: "The working café at EK, tables and a bench by the window" }
+coverAlt: { fi: "EK:n lounge, nahkainen nojatuoli, rahit ja sohva", en: "EK lounge, a leather armchair, poufs and a sofa" }
 wide: ../../assets/projects/ek-tyoskentelykahvila/01.jpg
 wideAlt: { fi: "Elinkeinoelämän Keskusliitto, avauskuva", en: "Confederation of Finnish Industries, opening image" }
 gallery:
