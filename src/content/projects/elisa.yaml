@@ -1,30 +1,31 @@
-# Lähde: kohina.eu/projekti/elisa, elisa-paakonttorin-henkilostoravintola, elisa-2
+# Lähde: kohina.eu/projekti/elisa, elisa-2 (henkilöstöravintola omana projektinaan: elisa-henkilostoravintola)
 order: 33
 year: "2016–2018"
 place: { fi: "Helsinki, Pasila", en: "Helsinki, Pasila" }
 pillars: [workplaces]
 cover: ../../assets/projects/elisa_kortti.jpg
-coverAlt: { fi: "Elisa", en: "Elisa" }
+coverAlt: { fi: "Elisan pääkonttori, sininen sohva ja valkoinen jalkalamppu", en: "Elisa headquarters, a blue sofa and a white floor lamp" }
 wide: ../../assets/projects/elisa/01.jpg
-wideAlt: { fi: "Elisa, avauskuva", en: "Elisa, opening image" }
+wideAlt: { fi: "Elisan pääkonttorin aula ja vastaanotto", en: "Elisa headquarters lobby and reception" }
 gallery:
   - src: ../../assets/projects/elisa/02.jpg
+    alt: { fi: "Lepotila, sininen sohva ja valkoinen jalkalamppu", en: "Lounge, a blue sofa and a white floor lamp" }
   - src: ../../assets/projects/elisa/03.jpg
+    alt: { fi: "Aulan kahvila", en: "The lobby café" }
+  - src: ../../assets/projects/elisa/19.jpg
+    alt: { fi: "Asiakastilan valaistu kaari", en: "A lit archway in the client space" }
   - src: ../../assets/projects/elisa/04.jpg
+    alt: { fi: "Showroom, mustat ja konjakinväriset tuolit", en: "Showroom, black and cognac chairs" }
   - src: ../../assets/projects/elisa/05.jpg
-  - src: ../../assets/projects/elisa/06.jpg
-  - src: ../../assets/projects/elisa/07.jpg
-  - src: ../../assets/projects/elisa/08.jpg
-  - src: ../../assets/projects/elisa/09.jpg
-  - src: ../../assets/projects/elisa/10.jpg
-  - src: ../../assets/projects/elisa/11.jpg
+    alt: { fi: "Valoisa käytävä", en: "A bright corridor" }
   - src: ../../assets/projects/elisa/12.jpg
-  - src: ../../assets/projects/elisa/13.jpg
+    alt: { fi: "Kotkan toimisto, neuvottelusohvat", en: "Kotka office, meeting booths" }
   - src: ../../assets/projects/elisa/14.jpg
+    alt: { fi: "Kotkan toimisto, pyöreä sohva", en: "Kotka office, a curved sofa" }
   - src: ../../assets/projects/elisa/15.jpg
-  - src: ../../assets/projects/elisa/16.jpg
-  - src: ../../assets/projects/elisa/17.jpg
+    alt: { fi: "Kotkan toimisto, keittiö", en: "Kotka office, kitchen" }
   - src: ../../assets/projects/elisa/18.jpg
+    alt: { fi: "Kotkan toimisto, kaksi työsoppea", en: "Kotka office, two work booths" }
 fi:
   title: "Elisa"
   headline: "Muuttuvat työn tekemisen tavat osaksi tilaratkaisua"
@@ -35,29 +36,24 @@ fi:
   result:
     - "Yhteistyössä Elisan kanssa kehitettiin erilaisia vyöhykkeitä sisältävä Elisa Ideal Work –toimitilakonsepti (EIW). Jatkuvasti kehittyvän EIW-konseptin tavoitteena on parantaa henkilöstön tyytyväisyyttä ja tukea prosesseja, jolloin sekä toiminnan tuottavuus että asiakastyytyväisyys paranevat. Nyt tilat tukevat näitä tavoitteita."
     - "Työn sisällön ja prosessien lisäksi suunnitteluvalintojen taustalla vaikutti vahvasti arvomaailma. Yrityksen arvot on kudottu sisään kerroksiin, joissa ne näyttäytyvät teemojen kautta. Teemat näkyvät toiminnassa, jota tilaratkaisut, värit, materiaalit ja korkealaatuiset kalusteet tukevat. Kerrokset on rakennettu tunnelmiltaan hyvin omaleimaisiksi, jotta tilat pysyvät käyttäjilleen kiinnostavina."
-    - "Monipuolinen henkilöstöravintola käytössä koko työpäivän ajan (1500 m², 2016, Helsinki, Pasila): Henkilöstöravintolan ja kokouskeskuksen osalta noudatettiin Elisa Ideal Work -konseptia: tilojen tuli mukautua monipuolisiin työtapoihin ja kohtaamisiin. Yhteistyö ravintolatoimintoja Elisan Pasilan Kampuksella pyörittävän Sodexon kanssa aloitettiin määrittelemällä asiakaspolku. Tilojen layout, palvelupisteiden, linjastojen ja kassapisteiden sijainnit, kahvilakalusteiden sijoittelu; kokonaisuus alkoi hahmottua toimivassa vuoropuhelussa. Lisäksi tulevaisuuden tavoitteet tilan käyttäjämäärille loivat haasteita tilan toimintojen sijoittumiselle. Käyttäjiä on nyt viitisensataa, tulevaisuudessa tilat palvelevat jopa tuhatta henkilöä."
-    - "Henkilöstöravintolan ja kokouskeskuksen osalta noudatettiin Elisa Ideal Work -konseptia: tilojen tuli mukautua monipuolisiin työtapoihin ja kohtaamisiin."
-    - "Henkilöstöravintola Juurakossa on huomioitu erilaiset ruokailijat ja mahdollisuudet hyödyntää tiloja myös työympäristönä. Juurakko ei ole aivan tyypillisin henkilöstöravintola; vaihtelevin kalustein, värein ja tilaa jakavin elementein syntyi kokonaisuus, joka luontuu monipuoliseen käyttöön läpi päivän. Henkilöstöravintolan sydän, tapahtumatori Assembly ja kahvila Kivi muodostavat olohuoneen, joka tarjoaa puitteet työskentelyyn ja virkistäytymiseen ravintola- ja kahvilapalveluista vastaavan Sodexon Coffice-ideologian hengessä. Tapahtumatoria ympäröi varattavien neuvottelutilojen kokonaisuus, joka palvelee sekä elisalaisia että yhteistyökumppaneita."
     - "EIW-konsepti jalkautettiin Kotkan toimistoon (350 m², 2018, Kotka): Elisan Kotkan toimiston työkulttuurin ja -käytäntöjen muutos vaati EIW-konseptin mukaista päivitystä. Koska vanhat tilat olivat liian suuret ja hankalasti muutettavissa, päädyttiin muuttamaan kokonaan uusiin tiloihin. Työympäristönsosiaalisen, digitaalisen ja fyysisen ulottuvuuden lisäksi uusissa tiloissa haluttiin korostaa myös paikkakunnan erityispiirteitä."
     - "Elisan Kotkan toimiston työkulttuurin ja -käytäntöjen muutos vaati EIW-konseptin mukaista päivitystä."
     - "Elisa Oyj:n Kotkan toimisto jatkaa Elisan Ideal Work -konseptia. EIW-konseptinäkyy elisalaisten työskentelytavoissa ja tilaratkaisuissa, jotka tukevat kohtaamisia sekä Elisan brändi-ilmettä ja arvoja."
   quotes:
     - { text: "Henkilöstömme tyytyväisyys ja palaute tiloista kertovat, että olemme onnistuneet.", who: "Työympäristön kehittämispäällikkö, Elisa Oyj" }
     - { text: "Kohinan tiimin yhteistyö Elisan avainhenkilöiden, rakennuttajakonsultin, TATE-suunnittelijoiden sekä urakoitsijoiden kanssa toimi erinomaisesti.", who: "Jari Salo, toimitilajohtaja, Elisa" }
-    - { text: "Kiitos Kohinan, pääsimme ajoissa mukaan hankkeeseen. Arvostan heidän ammattitaitoaan ravintolamaailman suunnittelussa. Kohinan projektipäälliköllä narut pysyivät tiukasti käsissä läpi projektin.", who: "Kristiina Ahopelto, Concept Manager, Sodexo" }
   roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Pasila", "2016–2018"]
 en:
   title: "Elisa"
   headline: "New ways of working built into the spaces"
   kicker: "Workplaces · Headquarters and offices"
-  summary: "Elisa’s headquarters in Pasila, its staff restaurant and its Kotka office, all designed around the Elisa Ideal Work concept."
+  summary: "Elisa’s headquarters in Pasila and its Kotka office, both designed around the Elisa Ideal Work concept."
   before:
     - "The spaces of Elisa’s headquarters no longer matched the changes in working culture. New ways of working, processes and digitalisation were to become part of the space, and the spaces were to encourage both planned and spontaneous encounters."
   change:
     - "Together with Elisa, Kohina developed the Elisa Ideal Work (EIW) workplace concept with different zones. Its aim is to improve staff satisfaction and support processes, so that both productivity and customer satisfaction improve."
     - "The company’s values are woven into the floors through themes, supported by layouts, colours, materials and high-quality furniture. Each floor has its own atmosphere, so the spaces stay interesting for their users."
   result:
-    - "Staff restaurant (1,500 m², 2016): Juurakko, the staff restaurant on the Pasila campus, is designed for different diners and for working throughout the day. With the Assembly event square and Kivi café it forms a living room for work and refreshment, surrounded by bookable meeting rooms."
     - "Kotka office (350 m², 2018): the EIW concept was taken to Elisa’s new Kotka office. The main theme comes from Kotka’s sea and harbours: meeting rooms are named after harbour areas, and containers became ad hoc meeting spaces with unique fixed furniture."
   tags: ["Headquarters and offices", "Pasila", "2016–2018"]

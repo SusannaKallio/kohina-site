@@ -1,0 +1,50 @@
+# Lähde: kohina.eu/projekti/elisa-paakonttorin-henkilostoravintola
+order: 44
+year: "2016"
+place: { fi: "Helsinki, Pasila", en: "Helsinki, Pasila" }
+area: "1500 m²"
+pillars: [commercial]
+cover: ../../assets/projects/elisa-henkilostoravintola_kortti.jpg
+coverAlt: { fi: "Henkilöstöravintola Juurakko, vihersein ja puiset pöydät", en: "Juurakko staff restaurant, a green wall and wooden tables" }
+wide: ../../assets/projects/elisa-henkilostoravintola/01.jpg
+wideAlt: { fi: "Elisan henkilöstöravintola, kahvilatiski ja viherkatto", en: "Elisa staff restaurant, café counter and green ceiling" }
+gallery:
+  - src: ../../assets/projects/elisa-henkilostoravintola/02.jpg
+    alt: { fi: "Viininpunainen sohvaryhmä ja valkoiset valaisimet", en: "A burgundy booth and white pendant lights" }
+  - src: ../../assets/projects/elisa-henkilostoravintola/03.jpg
+    alt: { fi: "Ravintolasali puurimakatolla", en: "Dining hall with a wooden slatted ceiling" }
+  - src: ../../assets/projects/elisa-henkilostoravintola/04.jpg
+    alt: { fi: "Juurakko-viherseinä", en: "The Juurakko green wall" }
+  - src: ../../assets/projects/elisa-henkilostoravintola/05.jpg
+    alt: { fi: "Vihreät sohvat ja raidallinen seinä", en: "Green sofas and a striped wall" }
+  - src: ../../assets/projects/elisa-henkilostoravintola/06.jpg
+    alt: { fi: "Valoisa linjasto", en: "The bright serving line" }
+fi:
+  title: "Elisan henkilöstöravintola"
+  headline: "Monipuolinen henkilöstöravintola käytössä koko työpäivän ajan"
+  kicker: "Liiketilat ja hospitality · Hospitality"
+  summary: "Henkilöstöravintolan ja kokouskeskuksen osalta noudatettiin Elisa Ideal Work -konseptia: tilojen tuli mukautua monipuolisiin työtapoihin ja kohtaamisiin."
+  before:
+    - "Henkilöstöravintolan ja kokouskeskuksen osalta noudatettiin Elisa Ideal Work -konseptia: tilojen tuli mukautua monipuolisiin työtapoihin ja kohtaamisiin. Lisäksi tulevaisuuden tavoitteet tilan käyttäjämäärille loivat haasteita tilan toimintojen sijoittumiselle. Käyttäjiä on nyt viitisensataa, tulevaisuudessa tilat palvelevat jopa tuhatta henkilöä."
+  change:
+    - "Yhteistyö ravintolatoimintoja Elisan Pasilan Kampuksella pyörittävän Sodexon kanssa aloitettiin määrittelemällä asiakaspolku. Tilojen layout, palvelupisteiden, linjastojen ja kassapisteiden sijainnit, kahvilakalusteiden sijoittelu; kokonaisuus alkoi hahmottua toimivassa vuoropuhelussa."
+  result:
+    - "Henkilöstöravintola Juurakossa on huomioitu erilaiset ruokailijat ja mahdollisuudet hyödyntää tiloja myös työympäristönä. Juurakko ei ole aivan tyypillisin henkilöstöravintola; vaihtelevin kalustein, värein ja tilaa jakavin elementein syntyi kokonaisuus, joka luontuu monipuoliseen käyttöön läpi päivän. Henkilöstöravintolan sydän, tapahtumatori Assembly ja kahvila Kivi muodostavat olohuoneen, joka tarjoaa puitteet työskentelyyn ja virkistäytymiseen ravintola- ja kahvilapalveluista vastaavan Sodexon Coffice-ideologian hengessä. Tapahtumatoria ympäröi varattavien neuvottelutilojen kokonaisuus, joka palvelee sekä elisalaisia että yhteistyökumppaneita."
+    - "Elisan Pasilan Kampuksen ravintolamaailmassa yhdistyvät neuvottelut ja muut kohtaamiset, tapahtumat, hyvä ruoka ja kahvilakulttuuri. Tilat muodostavat vetovoimaisen keskuksen, jonka laadukas ravintola ja kahvila toimivat kohtaamispaikkana ja houkuttelevat työntekijöitä yhteistyökumppaneineen syömään, virkistäytymään, tapaamaan toisiaan ja tekemään töitä yksin tai yhdessä."
+  quotes:
+    - { text: "Kiitos Kohinan, pääsimme ajoissa mukaan hankkeeseen. Arvostan heidän ammattitaitoaan ravintolamaailman suunnittelussa. Kohinan projektipäälliköllä narut pysyivät tiukasti käsissä läpi projektin.", who: "Kristiina Ahopelto, Concept Manager, Sodexo" }
+  roles: ["Pääsuunnittelu", "Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Valaistussuunnittelu", "Akustiikkasuunnittelu", "Kiintokalustesuunnittelu", "Graafinen suunnittelu", "Palvelumuotoilu", "Projektinhallinta"]
+  tags: ["Hospitality", "Henkilöstöravintola", "Pasila", "2016"]
+en:
+  title: "Elisa staff restaurant"
+  headline: "A staff restaurant in use all through the working day"
+  kicker: "Retail & Hospitality · Hospitality"
+  summary: "The staff restaurant and meeting centre follow the Elisa Ideal Work concept: the spaces had to adapt to many ways of working and meeting."
+  before:
+    - "The staff restaurant and meeting centre follow the Elisa Ideal Work concept: the spaces had to adapt to many ways of working and meeting. Future user numbers also shaped where each function could go. Around 500 people use the spaces now; in future they will serve up to a thousand."
+  change:
+    - "Work with Sodexo, which runs the restaurants on Elisa’s Pasila campus, began by defining the customer journey. The layout, the positions of service points, serving lines and tills, and the placing of café furniture took shape in close dialogue."
+  result:
+    - "Juurakko is designed for different diners and for working as well as eating. Varied furniture, colours and space-dividing elements make it suit many uses through the day. Its heart, the Assembly event square and Kivi café, forms a living room for work and refreshment in the spirit of Sodexo’s Coffice idea, surrounded by bookable meeting rooms for Elisa staff and partners."
+  roles: ["Lead Design", "Architectural Design", "Interior Architecture", "Lighting Design", "Acoustic Design", "Fixed Furniture Design", "Graphic Design", "Service Design", "Project Management"]
+  tags: ["Hospitality", "Staff restaurant", "Pasila", "2016"]

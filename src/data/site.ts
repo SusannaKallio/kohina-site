@@ -48,7 +48,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
   commercial: {
     /** Project groups on the pillar page, in this order (editorial sequence chosen 2026-12-21). */
     groups: [
-      { fi: 'Hospitality: ravintolat, kahvilat ja hotellit', en: 'Hospitality: restaurants, cafés and hotels', slugs: ['food-port', 'street-food', 'haikon-kartano-spa', 'mirka-home', 'cafe-luoto', 'ek-tyoskentelykahvila'] },
+      { fi: 'Hospitality: ravintolat, kahvilat ja hotellit', en: 'Hospitality: restaurants, cafés and hotels', slugs: ['food-port', 'street-food', 'haikon-kartano-spa', 'mirka-home', 'elisa-henkilostoravintola', 'cafe-luoto', 'ek-tyoskentelykahvila'] },
       { fi: 'Liiketilat ja myymälät', en: 'Retail and shops', slugs: ['studio-fro', 'skidi-port'] },
       { fi: 'Showroomit', en: 'Showrooms', slugs: ['fortum-showroom', 'koe-nae-tunne', 'metaverse-lab'] },
     ],
