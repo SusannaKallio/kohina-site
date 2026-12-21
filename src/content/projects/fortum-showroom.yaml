@@ -4,7 +4,7 @@ year: "2017"
 place: { fi: "Keilaniemi, Espoo", en: "Keilaniemi, Espoo" }
 pillars: [commercial]
 cover: ../../assets/projects/fortum-showroom_kortti.jpg
-coverAlt: { fi: "Fortumin showroom, kosketusnäytöllinen maapallo sinisessä valossa", en: "Fortum showroom, a touch-screen globe in blue light" }
+coverAlt: { fi: "Fortumin showroom, valaistu maapallo ja näyttöseinät", en: "Fortum showroom, a lit globe and screen walls" }
 wide: ../../assets/projects/fortum-showroom/01.jpg
 wideAlt: { fi: "Fortum Showroom, avauskuva", en: "Fortum Showroom, opening image" }
 gallery:
@@ -12,7 +12,6 @@ gallery:
   - src: ../../assets/projects/fortum-showroom/03.jpg
   - src: ../../assets/projects/fortum-showroom/04.jpg
   - src: ../../assets/projects/fortum-showroom/05.jpg
-  - src: ../../assets/projects/fortum-showroom/06.jpg
 fi:
   title: "Fortum Showroom"
   headline: "Tervetuloa energian maailmaan!"
