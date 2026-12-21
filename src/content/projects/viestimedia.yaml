@@ -1,11 +1,11 @@
 # Lähde: kohina.eu/projekti/viestimedia
-order: 24
+order: 32
 year: "2022"
 place: { fi: "Kamppi, Helsinki", en: "Kamppi, Helsinki" }
 area: "500 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/viestimedia_lounge.jpg
-coverAlt: { fi: "Viestimedia, lämmin lounge, puuverhoilu ja nojatuolit", en: "Viestimedia, a warm lounge, wood panelling and armchairs" }
+cover: ../../assets/projects/viestimedia_kortti.jpg
+coverAlt: { fi: "Viestimedia, Skutsi-ovi ja oranssi grafiikka", en: "Viestimedia, the Skutsi door and orange graphics" }
 wide: ../../assets/projects/viestimedia/01.jpg
 wideAlt: { fi: "Viestimedia, avauskuva", en: "Viestimedia, opening image" }
 gallery:

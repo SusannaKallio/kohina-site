@@ -1,5 +1,5 @@
 # Lähde: kohina.eu/projekti/elinkeinoelaman-keskusliitto
-order: 39
+order: 37
 year: "2014"
 place: { fi: "Helsinki, Eteläranta", en: "Helsinki, Eteläranta" }
 area: "200 m²"
@@ -26,7 +26,7 @@ fi:
   result:
     - "Huolellisen layout- ja kiintokalustesuunnittelun ansiosta uudessa työskentelykahvilassa toteutuvat samanaikaisesti sekä yksityisyys että vuorovaikutus. Tila toimii joustavasti henkilökunnan olohuoneena, erilaisissa tilaisuuksissa sekä monipuolisena kohtaamis- ja kokoustamistilana."
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri"]
-  tags: ["Hospitality", "Eteläranta", "2014"]
+  tags: ["Pääkonttorit ja toimistot", "Eteläranta", "2014"]
 en:
   title: "Confederation of Finnish Industries"
   headline: "A homely working café"
@@ -38,4 +38,4 @@ en:
     - "Different seating groups bring variety to a space where the different tenants gather. The café offers a relaxed setting for many kinds of events."
   result:
     - "Careful layout and fixed furniture design give the café both privacy and interaction. It works as the staff’s living room, for events and as a place to meet and hold meetings."
-  tags: ["Hospitality", "Eteläranta", "2014"]
+  tags: ["Headquarters and offices", "Eteläranta", "2014"]

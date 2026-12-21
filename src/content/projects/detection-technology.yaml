@@ -1,11 +1,11 @@
 # Lähde: kohina.eu/projekti/detection-technology
-order: 30
+order: 36
 year: "2024"
 place: { fi: "Oulu", en: "Oulu" }
 area: "1500 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/detection-technology/04.jpg
-coverAlt: { fi: "Detection Technology, ruokailutila ja puiset tuolit", en: "Detection Technology, dining area and wooden chairs" }
+cover: ../../assets/projects/detection-technology_kortti.jpg
+coverAlt: { fi: "Detection Technology, sininen sohva ja puinen pöytä", en: "Detection Technology, a blue sofa and a wooden table" }
 wide: ../../assets/projects/detection-technology/01.jpg
 wideAlt: { fi: "Detection Technology, avauskuva", en: "Detection Technology, opening image" }
 gallery:
