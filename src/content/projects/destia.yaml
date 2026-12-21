@@ -5,15 +5,13 @@ place: { fi: "Tripla, Helsinki", en: "Tripla, Helsinki" }
 pillars: [workplaces]
 cover: ../../assets/projects/destia_kortti.jpg
 coverAlt: { fi: "Destia", en: "Destia" }
-wide: ../../assets/projects/destia/01.jpg
-wideAlt: { fi: "Destia, avauskuva", en: "Destia, opening image" }
+wide: ../../assets/projects/destia/05.jpg
+wideAlt: { fi: "Destian henkilöstöravintola, viherseinä, pallovalaisimet ja puu", en: "Destia staff restaurant, a green wall, globe pendant lights and wood" }
 gallery:
+  - src: ../../assets/projects/destia/01.jpg
   - src: ../../assets/projects/destia/02.jpg
   - src: ../../assets/projects/destia/03.jpg
   - src: ../../assets/projects/destia/04.jpg
-  - src: ../../assets/projects/destia/05.jpg
-  - src: ../../assets/projects/destia/06.jpg
-  - src: ../../assets/projects/destia/07.jpg
   - src: ../../assets/projects/destia/08.jpg
   - src: ../../assets/projects/destia/09.jpg
 fi:
