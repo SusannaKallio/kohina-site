@@ -16,16 +16,16 @@ const fi = lang === 'fi';
 
 const projects = (await getCollection('projects', (p) => p.data.published)).sort((a, b) => a.data.order - b.data.order);
 const featured = projects.filter((p) => p.data.featured);
-const others = projects.filter((p) => !p.data.featured);
+const others = projects.filter((p) => !p.data.featured && p.data.order < 20).slice(0, 6);
 const archive = (await getCollection('archive')).sort((a, b) => a.data.order - b.data.order);
 const stories = (await getCollection('stories', (x) => x.data.lang === lang)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
 
 // Cover slides: projects with a wide image and coverSlide set, in that order.
 const slides = await Promise.all(
-  projects.filter((p) => p.data.wide && p.data.coverSlide).sort((a, b) => a.data.coverSlide! - b.data.coverSlide!).map(async (p) => ({
-    img: await getImage({ src: p.data.wide!, widths: [960, 1600, 2400], sizes: '100vw', format: 'webp' }),
-    alt: p.data.wideAlt?.[lang] ?? '',
-    focus: p.data.wideFocus ?? '50% 50%',
+  projects.filter((p) => (p.data.homeImage ?? p.data.wide) && p.data.coverSlide).sort((a, b) => a.data.coverSlide! - b.data.coverSlide!).map(async (p) => ({
+    img: await getImage({ src: (p.data.homeImage ?? p.data.wide)!, widths: [960, 1600, 2400], sizes: '100vw', format: 'webp' }),
+    alt: (p.data.homeImage ? p.data.homeImageAlt?.[lang] : p.data.wideAlt?.[lang]) ?? '',
+    focus: (p.data.homeImage ? undefined : p.data.wideFocus) ?? '50% 50%',
     cap: `${fi ? 'Kannessa' : 'Cover'}: ${p.data[lang].title}, ${p.data.place[lang]}.`,
   }))
 );
@@ -100,7 +100,7 @@ const copy = fi
     return (
       <section class:list={['g', { 'stone sec': i % 2 === 1 }]}>
         <div class:list={['w feat', { rev: i % 2 === 1 }]}>
-          <Image src={d.cover} alt={d.coverAlt[lang]} widths={[600, 900, 1200]} sizes="(max-width:900px) 100vw, 55vw" class:list={["featimg", { land: d.cover.width > d.cover.height * 1.2 }]} style={d.coverFocus ? `object-position:${d.coverFocus}` : undefined} />
+          <Image src={d.homeCard ?? d.cover} alt={d.coverAlt[lang]} widths={[600, 900, 1200]} sizes="(max-width:900px) 100vw, 55vw" class:list={["featimg", { land: (d.homeCard ?? d.cover).width > (d.homeCard ?? d.cover).height * 1.2 }]} style={d.coverFocus ? `object-position:${d.coverFocus}` : undefined} />
           <div>
             <span class="kick">{fi ? 'Nosto' : 'Feature'} · {d.place[lang]}</span>
             {d.thenNow && <div class="thennow"><span>{d.thenNow.then[lang]}</span><i /><span>{d.thenNow.now[lang]}</span></div>}
@@ -158,7 +158,7 @@ const copy = fi
 
   <section class="g sec"><div class="w">
     <div class="head"><div><span class="kick">{fi ? 'Valittuja töitä' : 'Selected work'}</span><h2 set:html={copy.selected} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
-    <div class="cards6">{others.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
+    <div class="cards6">{others.map((p) => <ProjectCard project={p} lang={lang} home />)}</div>
     <div class="idx">
       <span class="kick">{fi ? 'Hakemisto' : 'Index'}</span>
       <div class="idxl">

@@ -51,14 +51,18 @@ const hero = d.wide ?? heroG?.src ?? d.cover;
 const heroAlt = d.wide ? (d.wideAlt?.[lang] ?? d.coverAlt[lang]) : heroG ? alt(heroG, d.gallery.indexOf(heroG)) : d.coverAlt[lang];
 const heroFocus = d.wide ? d.wideFocus : heroG ? undefined : d.coverFocus;
 const rest = gal.filter((x) => x.g !== heroG);
-const inStory = rest.slice(0, 2);
-const rows: { kind: 'full' | 'pair' | 'single'; items: typeof gal }[] = [];
-let buf: typeof gal = [];
-for (const x of rest.slice(2)) {
-  if (land(x.g)) { if (buf.length) { rows.push({ kind: buf.length === 2 ? 'pair' : 'single', items: buf }); buf = []; } rows.push({ kind: 'full', items: [x] }); }
-  else { buf.push(x); if (buf.length === 2) { rows.push({ kind: 'pair', items: buf }); buf = []; } }
+// Editorial gallery: every image is cropped to a fixed ratio on a 12-column grid, in kohina.eu order.
+// Landscapes alternate full width and a wide inset (left/right); two portraits in a row become an aligned pair;
+// a lone portrait sits as a tall inset, alternating sides.
+type Row = { kind: 'full' | 'wide' | 'pair' | 'tall'; side?: 'l' | 'r'; items: typeof gal };
+const rows: Row[] = [];
+let li = 0; let ti = 0;
+for (let k = 0; k < rest.length; k++) {
+  const x = rest[k];
+  if (land(x.g)) { rows.push(li % 2 === 0 ? { kind: 'full', items: [x] } : { kind: 'wide', side: li % 4 === 1 ? 'l' : 'r', items: [x] }); li++; }
+  else if (rest[k + 1] && !land(rest[k + 1].g)) { rows.push({ kind: 'pair', items: [x, rest[k + 1]] }); k++; }
+  else { rows.push({ kind: 'tall', side: ti++ % 2 === 0 ? 'r' : 'l', items: [x] }); }
 }
-if (buf.length) rows.push({ kind: 'single', items: buf });
 ---
 <Base lang={lang} title={c.title} description={c.summary} alt={projectUrl(other, project.id)} image={d.wide ?? d.cover} jsonld={[ld, crumbs]} type="article">
   <article>
@@ -98,14 +102,8 @@ if (buf.length) rows.push({ kind: 'single', items: buf });
               {ch.body.map((para, j) => <p class:list={{ drop: ch.n === '1.0' && j === 0 }}>{para}</p>)}
               {ch.n === '3.0' && c.nums.length > 0 && <div class="nums">{c.nums.map((n) => <div><b>{n.value}</b><span>{n.label}</span></div>)}</div>}
             </section>
-            {k === 0 && inStory[0] && (
-              <figure class="inset"><Image src={inStory[0].g.src} alt={alt(inStory[0].g, inStory[0].i)} widths={[600, 900, 1300]} sizes="(max-width:900px) 100vw, 60vw" /></figure>
-            )}
             {k === 1 && pull && (
               <figure class="pull"><blockquote>{q(pull.text)}</blockquote><figcaption>{pull.who}</figcaption></figure>
-            )}
-            {k === 1 && inStory[1] && (
-              <figure class="inset offset"><Image src={inStory[1].g.src} alt={alt(inStory[1].g, inStory[1].i)} widths={[600, 900, 1300]} sizes="(max-width:900px) 100vw, 45vw" /></figure>
             )}
           </>
         ))}
@@ -115,8 +113,8 @@ if (buf.length) rows.push({ kind: 'single', items: buf });
     {rows.length > 0 && (
       <div class="g"><div class="w gal">
         {rows.map((r) => (
-          <div class:list={['row', r.kind]}>
-            {r.items.map((x) => <Image src={x.g.src} alt={alt(x.g, x.i)} widths={r.kind === 'full' ? [900, 1600, 2200] : [600, 900, 1200]} sizes={r.kind === 'full' ? '100vw' : '(max-width:800px) 100vw, 50vw'} />)}
+          <div class:list={['row', r.kind, r.side]}>
+            {r.items.map((x) => <figure><Image src={x.g.src} alt={alt(x.g, x.i)} widths={r.kind === 'full' ? [900, 1600, 2200] : [600, 900, 1300]} sizes={r.kind === 'full' ? '100vw' : r.kind === 'wide' ? '(max-width:800px) 100vw, 75vw' : '(max-width:800px) 100vw, 50vw'} /></figure>)}
           </div>
         ))}
       </div></div>
@@ -180,20 +178,22 @@ if (buf.length) rows.push({ kind: 'single', items: buf });
   .chap h2,.lab{font:400 12px/1.4 var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--accent);margin-bottom:18px}
   .chap h2 span,.lab span{margin-right:14px}
   .chap p{font-size:18px;line-height:1.7}
-  .inset{margin:0 0 clamp(48px,6vw,96px)}
-  .inset :global(img){width:100%;height:auto}
-  .inset.offset{width:72%;margin-left:auto}
-  @media(max-width:700px){.inset.offset{width:100%}}
   .pull{margin:clamp(8px,2vw,24px) 0 clamp(48px,6vw,96px);padding-left:clamp(0px,4vw,64px)}
   .pull blockquote{font:var(--display-weight) italic clamp(30px,3.6vw,54px)/1.12 var(--font-display);color:var(--forest)}
   .pull figcaption{margin-top:20px;font:400 12px var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--muted)}
-  .gal{padding-bottom:clamp(56px,7vw,120px);display:grid;gap:clamp(16px,2.4vw,36px)}
-  .row :global(img){display:block;width:100%;height:auto}
-  .row.full :global(img){max-height:90vh;object-fit:cover}
-  .row.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,36px);align-items:start}
-  .row.pair :global(img:nth-child(2)){margin-top:clamp(40px,8vw,140px)}
-  .row.single{width:min(560px,100%);margin-inline:auto}
-  @media(max-width:700px){.row.pair{grid-template-columns:1fr}.row.pair :global(img:nth-child(2)){margin-top:0}}
+  .gal{padding-bottom:clamp(64px,8vw,140px);display:grid;row-gap:clamp(40px,6vw,104px)}
+  .row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.2vw,32px)}
+  .row figure{margin:0}
+  .row :global(img){display:block;width:100%;height:100%;object-fit:cover}
+  .row.full figure{grid-column:1/-1;aspect-ratio:3/2;max-height:92vh}
+  .row.wide figure{grid-column:1/span 9;aspect-ratio:3/2}
+  .row.wide.r figure{grid-column:4/span 9}
+  .row.pair figure{aspect-ratio:4/5}
+  .row.pair figure:first-child{grid-column:1/span 6}
+  .row.pair figure:last-child{grid-column:7/span 6}
+  .row.tall figure{grid-column:7/span 5;aspect-ratio:4/5}
+  .row.tall.l figure{grid-column:2/span 5}
+  @media(max-width:700px){.row figure,.row.wide.r figure,.row.tall.l figure,.row.pair figure:first-child,.row.pair figure:last-child{grid-column:1/-1}.row.pair{row-gap:16px}.row.full figure,.row.wide figure{aspect-ratio:4/3}}
   .voice{background:var(--forest);color:var(--paper)}
   .voice .w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(28px,6vw,110px)}
   @media(max-width:900px){.voice .w{grid-template-columns:1fr}}

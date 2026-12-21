@@ -10,6 +10,7 @@ gallery:
   - src: ../../assets/projects/haikon-kartano-spa/02.jpg
   - src: ../../assets/projects/haikon-kartano-spa/03.jpg
   - src: ../../assets/projects/haikon-kartano-spa/04.jpg
+homeCard: ../../assets/projects/haikko.jpg
 fi:
   title: "Haikon Kartano & Spa"
   headline: "Uusi hissi suojeltuun kartanoon, <em>talon arvokkuus</em> säilyi."

@@ -46,6 +46,10 @@ const projects = defineCollection({
       /** CSS object-position for cropping, e.g. "15% 50%" keeps the left side visible. */
       coverFocus: z.string().optional(),
       wideFocus: z.string().optional(),
+      /** Home page only: cover slide image and card image, if they differ from wide/cover. */
+      homeImage: image().optional(),
+      homeImageAlt: bi.optional(),
+      homeCard: image().optional(),
       thenNow: z.object({ then: bi, now: bi }).optional(),
       photographer: z.string().optional(),
       fi: story,

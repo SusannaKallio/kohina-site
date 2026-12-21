@@ -22,6 +22,9 @@ gallery:
 thenNow:
   then: { fi: "1830-luku", en: "1830s" }
   now: { fi: "2021", en: "2021" }
+homeImage: ../../assets/projects/ilmatar_wide.jpg
+homeImageAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }
+homeCard: ../../assets/projects/ilmatar.jpg
 fi:
   title: "Ilmatar"
   headline: "”Meillä on <em>Helsingin viihtyisin</em> toimisto.”"
