@@ -6,10 +6,12 @@ area: "620 m²"
 pillars: [workplaces]
 cover: ../../assets/projects/orion_kortti.jpg
 coverAlt: { fi: "Orionin kampus, puiset kaarevat työtilat ja terrakotan sävyiset rahit", en: "Orion campus, wooden arched work booths and terracotta poufs" }
-wide: ../../assets/projects/orionin-kampus/01.jpg
+wide: ../../assets/projects/orionin-kampus_hero.jpg
+wideFocus: "50% 35%"
+wideAlt: { fi: "Orionin kampus, puiset kaaret ja pehmeät istuinsopet", en: "Orion campus, wooden arches and soft seating booths" }
 gallery:
+  - src: ../../assets/projects/orionin-kampus/01.jpg
   - src: ../../assets/projects/orionin-kampus/02.jpg
-  - src: ../../assets/projects/orionin-kampus/03.jpg
   - src: ../../assets/projects/orionin-kampus/04.jpg
   - src: ../../assets/projects/orionin-kampus/05.jpg
   - src: ../../assets/projects/orionin-kampus/08.jpg
