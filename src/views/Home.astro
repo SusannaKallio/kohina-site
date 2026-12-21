@@ -79,7 +79,7 @@ const copy = fi
       <img class:list={['slide', { on: i === 0 }]} src={sl.img.src} srcset={sl.img.srcSet.attribute} sizes="100vw" alt={sl.alt} style={`object-position:${sl.focus}`} data-cap={sl.cap} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
     ))}
     <div class="g covtxt"><div class="w">
-      <span class="kick light">Architecture · Interiors · Transformation</span>
+      <span class="kick light">{fi ? 'Arkkitehtuuri · Sisustusarkkitehtuuri · Muutos' : 'Architecture · Interiors · Transformation'}</span>
       <h1 set:html={copy.h1} />
       <div class="covrow">
         <p>{copy.sub}</p>
@@ -92,7 +92,7 @@ const copy = fi
   </section>
 
   <section class="g intro"><div class="w">
-    <p class="dek"><span class="kick">Kohina, Helsinki · since {brand.founded}</span>{copy.dek}</p>
+    <p class="dek"><span class="kick">Kohina, Helsinki · {fi ? 'vuodesta' : 'since'} {brand.founded}</span>{copy.dek}</p>
   </div></section>
 
   {featured.map((p, i) => {
@@ -102,7 +102,7 @@ const copy = fi
         <div class:list={['w feat', { rev: i % 2 === 1 }]}>
           <Image src={d.cover} alt={d.coverAlt[lang]} widths={[600, 900, 1200]} sizes="(max-width:900px) 100vw, 55vw" class:list={["featimg", { land: d.cover.width > d.cover.height * 1.2 }]} style={d.coverFocus ? `object-position:${d.coverFocus}` : undefined} />
           <div>
-            <span class="kick">Feature · {d.place[lang]}</span>
+            <span class="kick">{fi ? 'Nosto' : 'Feature'} · {d.place[lang]}</span>
             {d.thenNow && <div class="thennow"><span>{d.thenNow.then[lang]}</span><i /><span>{d.thenNow.now[lang]}</span></div>}
             <div class="meta">{c.title} · {c.kicker}</div>
             <h2 set:html={c.headline ?? c.title} />
@@ -119,7 +119,7 @@ const copy = fi
   })}
 
   <section class="g sec" id="practice"><div class="w">
-    <div class="head"><div><span class="kick">Practice</span><h2 set:html={copy.practice} /></div></div>
+    <div class="head"><div><span class="kick">{fi ? 'Osaaminen' : 'Practice'}</span><h2 set:html={copy.practice} /></div></div>
     <div class="pill3">
       {pillars.map((k) => {
         const pc = pillarContent[k]; const x = pc[lang];
@@ -150,17 +150,17 @@ const copy = fi
   <section class="night">
     <Image src={avia} alt={fi ? 'Avia Pilot, uurrettu vaalea pinta ja konjakinsävyinen nojatuoli' : 'Avia Pilot, a fluted pale surface and a cognac-toned armchair'} widths={[960, 1600, 1920]} sizes="100vw" />
     <div class="g nighttxt"><div class="w">
-      <span class="kick light">Materials</span>
+      <span class="kick light">{fi ? 'Materiaalit' : 'Materials'}</span>
       <p class="big" set:html={copy.night} />
       <span class="covcap">Avia Pilot</span>
     </div></div>
   </section>
 
   <section class="g sec"><div class="w">
-    <div class="head"><div><span class="kick">Selected work</span><h2 set:html={copy.selected} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
+    <div class="head"><div><span class="kick">{fi ? 'Valittuja töitä' : 'Selected work'}</span><h2 set:html={copy.selected} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
     <div class="cards6">{others.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
     <div class="idx">
-      <span class="kick">Index</span>
+      <span class="kick">{fi ? 'Hakemisto' : 'Index'}</span>
       <div class="idxl">
         {index.map((r) => {
           const Tag = r.href ? 'a' : 'div';
@@ -171,7 +171,7 @@ const copy = fi
   </div></section>
 
   <section class="g voice sec"><div class="w">
-    <div class="lab2"><span class="kick light">Voices</span>{copy.voicesLab}</div>
+    <div class="lab2"><span class="kick light">{fi ? 'Äänet' : 'Voices'}</span>{copy.voicesLab}</div>
     <div>
       <blockquote>{copy.voice}</blockquote>
       <div class="meta">{copy.voiceWho}</div>
@@ -179,7 +179,7 @@ const copy = fi
   </div></section>
 
   <section class="g sec"><div class="w">
-    <div class="head"><div><span class="kick">Recognition</span><h2 set:html={copy.recog} /></div><a class="more" href={routes.studio[lang]}>{s.nav.studio}</a></div>
+    <div class="head"><div><span class="kick">{fi ? 'Tunnustukset' : 'Recognition'}</span><h2 set:html={copy.recog} /></div><a class="more" href={routes.studio[lang]}>{s.nav.studio}</a></div>
     <div class="aw">{awards.map((a) => <div><b>{a.year}</b><h3>{a[lang][0]}</h3><p>{a[lang][1]}</p></div>)}</div>
     <figure class="jury"><blockquote>{jury[lang]}</blockquote><figcaption class="meta">{jury.who[lang]}</figcaption></figure>
     <p class="clients"><span class="meta">{copy.trusted}</span><br />{clients}</p>
@@ -187,7 +187,7 @@ const copy = fi
 
   {stories.length > 0 && (
     <section class="g stone sec"><div class="w">
-      <div class="head"><div><span class="kick">Journal</span><h2><em>{s.nav.stories}</em></h2></div><a class="more" href={routes.stories[lang]}>{s.allStories}</a></div>
+      <div class="head"><div><span class="kick">{fi ? 'Tarinat' : 'Journal'}</span><h2><em>{s.nav.stories}</em></h2></div><a class="more" href={routes.stories[lang]}>{s.allStories}</a></div>
       <div class="jr">{stories.map((x) => <a href={`${routes.stories[lang]}${x.id.replace(/^(fi|en)-/, '')}/`}><span class="meta">{x.data.topic}</span><h3>{x.data.title}</h3></a>)}</div>
     </div></section>
   )}

@@ -11,7 +11,7 @@ const tel = brand.phone.replace(/\s/g, '');
 <Base lang={lang} title={s.nav.contact} alt={routes.contact[fi ? 'en' : 'fi']}
   description={fi ? `Ota yhteyttä Kohinaan: ${brand.founder.name}, ${brand.email}, ${brand.phone}. ${brand.address.street}, ${brand.address.city}.` : `Contact Kohina: ${brand.founder.name}, ${brand.email}, ${brand.phone}. ${brand.address.street}, ${brand.address.city}, Finland.`}>
   <header class="g pagehead"><div class="w">
-    <span class="kick">Contact</span>
+    <span class="kick">{fi ? 'Yhteys' : 'Contact'}</span>
     <h1 set:html={s.cta.title} />
     <p class="lead">{fi ? 'Kerro meille paikasta, tavoitteesta tai pelkästä aavistuksesta, että jokin voisi olla paremmin. Aloitetaan kahvikupin ääressä.' : 'Tell us about the place, the goal, or just a hunch that something could be better. Let’s start over a cup of coffee.'}</p>
   </div></header>

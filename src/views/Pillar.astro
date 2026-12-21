@@ -17,7 +17,7 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
 <Base lang={lang} title={s.nav[pillar]} description={x.description} alt={routes[pillar][fi ? 'en' : 'fi']} image={pc.image}>
   <header class="g pagehead"><div class="w top">
     <div>
-      <span class="kick">Practice</span>
+      <span class="kick">{fi ? 'Osaaminen' : 'Practice'}</span>
       <h1 set:html={x.title} />
       <p class="prom">{x.promise}</p>
     </div>
@@ -35,7 +35,7 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
   )}
   {projects.length > 0 && (
     <section class="g sec"><div class="w">
-      <div class="head"><div><span class="kick">Selected work</span><h2 set:html={fi ? 'Valittuja <em>töitä</em>' : 'Selected <em>work</em>'} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
+      <div class="head"><div><span class="kick">{fi ? 'Valittuja töitä' : 'Selected work'}</span><h2 set:html={fi ? 'Valittuja <em>töitä</em>' : 'Selected <em>work</em>'} /></div><a class="more" href={routes.work[lang]}>{s.allWork}</a></div>
       <div class="grid">{projects.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
     </div></section>
   )}

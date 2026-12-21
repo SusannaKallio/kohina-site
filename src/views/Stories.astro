@@ -14,7 +14,7 @@ const fmt = new Intl.DateTimeFormat(fi ? 'fi-FI' : 'en-GB', { day: 'numeric', mo
 <Base lang={lang} title={s.nav.stories} alt={routes.stories[fi ? 'en' : 'fi']}
   description={fi ? 'Kohinan tarinat: näkökulmia työympäristöihin, kaupallisiin tiloihin ja rakennusten uuteen elämään.' : 'Kohina stories: perspectives on workplaces, commercial spaces and new life for buildings.'}>
   <header class="g pagehead"><div class="w">
-    <span class="kick">Journal</span>
+    <span class="kick">{fi ? 'Tarinat' : 'Journal'}</span>
     <h1><em>{s.nav.stories}</em></h1>
     <p class="lead">{fi ? 'Näkökulmia tiloihin, ihmisiin ja muutokseen. Lyhyemmät versiot julkaisemme LinkedInissä.' : 'Perspectives on spaces, people and change. Shorter versions appear on LinkedIn.'}</p>
   </div></header>

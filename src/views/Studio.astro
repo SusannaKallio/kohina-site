@@ -20,7 +20,7 @@ const values = fi
 <Base lang={lang} title={s.nav.studio} alt={routes.studio[fi ? 'en' : 'fi']}
   description={fi ? `Kohina on arkkitehti ${brand.founder.name}n vuonna ${brand.founded} perustama arkkitehti- ja designtoimisto Helsingissä. Vuoden 2025 Sisustusarkkitehtitoimisto.` : `Kohina is an architecture and design studio in Helsinki, founded in ${brand.founded} by architect ${brand.founder.name}. Interior Architecture Office of the Year 2025.`}>
   <header class="g pagehead"><div class="w">
-    <span class="kick">Studio · since {brand.founded}</span>
+    <span class="kick">Studio · {fi ? 'vuodesta' : 'since'} {brand.founded}</span>
     <h1 set:html={fi ? 'Uutta elämää <em>merkittäville</em> paikoille.' : 'New life for <em>significant</em> places.'} />
     <p class="lead">{fi ? `Kohina on arkkitehti ${brand.founder.name}n vuonna ${brand.founded} perustama arkkitehti- ja designtoimisto. Kohina valittiin vuoden 2025 Sisustusarkkitehtitoimistoksi, tunnustuksena pitkäjänteisestä työstä, rohkeasta suunnittelusta ja tiimin vahvasta osaamisesta.` : `Kohina is an architecture and design studio founded in ${brand.founded} by architect ${brand.founder.name}. Kohina was named Interior Architecture Office of the Year 2025, in recognition of long-term work, bold design and the team’s strong expertise.`}</p>
   </div></header>
@@ -33,12 +33,12 @@ const values = fi
   </div></section>
 
   <section class="g sec"><div class="w">
-    <div class="head"><div><span class="kick">Values</span><h2 set:html={fi ? 'Mikä meitä <em>ohjaa</em>' : 'What <em>guides</em> us'} /></div></div>
+    <div class="head"><div><span class="kick">{fi ? 'Arvot' : 'Values'}</span><h2 set:html={fi ? 'Mikä meitä <em>ohjaa</em>' : 'What <em>guides</em> us'} /></div></div>
     <div class="vals">{values.map(([h, x]) => <div><h3>{h}</h3><p>{x}</p></div>)}</div>
   </div></section>
 
   <section class="g sec stone"><div class="w">
-    <div class="head"><div><span class="kick">Recognition</span><h2 set:html={fi ? 'Palkinnot ja <em>tunnustukset</em>' : 'Awards and <em>recognition</em>'} /></div></div>
+    <div class="head"><div><span class="kick">{fi ? 'Tunnustukset' : 'Recognition'}</span><h2 set:html={fi ? 'Palkinnot ja <em>tunnustukset</em>' : 'Awards and <em>recognition</em>'} /></div></div>
     <div class="aw">{awards.map((a) => <div><b>{a.year}</b><h3>{a[lang][0]}</h3><p>{a[lang][1]}</p></div>)}</div>
     <figure class="jury">
       <blockquote>{fi ? '”Jury kiittää erityisesti Kohinan toteutuskohteiden moninaisuutta sekä luonnetta ja laatua asiakasta kuuntelevaksi. Erityisesti valon, värin ja materiaalisuuden taitava hyödyntäminen on saanut kiitosta. Kohinan suunnittelemien tilojen tunnelma on erinomaisesti linjassa suunnittelutavoitteiden kanssa, ja valaistus- ja akustiikkaosaaminen on toteutettu ammattimaisesti. Kokonaisvaltainen ote ja vastuullisuus ovat toimiston suunnittelun keskiössä.”' : '“The jury especially commends the diversity of Kohina’s projects and its character and quality as a studio that listens to its clients. The skilful use of light, colour and materiality in particular has been praised. The atmosphere of the spaces designed by Kohina is excellently aligned with the design goals, and lighting and acoustics expertise has been applied professionally. A holistic approach and sustainability are at the heart of the studio’s design.”'}</blockquote>

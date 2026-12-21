@@ -27,7 +27,7 @@ const fourD = fi
 <Base lang={lang} title={s.nav.approach} alt={routes.approach[fi ? 'en' : 'fi']}
   description={fi ? 'Näin Kohina työskentelee: kuuntelu ja kirkastaminen, koko hanke samalla tiimillä, ja vastuullisuus mitattuna 4D-prosessilla ja hiilijalanjäljen laskennalla.' : 'How Kohina works: listening and clarifying, one team for the whole project, and sustainability measured with a 4D process and carbon footprint calculation.'}>
   <header class="g pagehead"><div class="w">
-    <span class="kick">Approach</span>
+    <span class="kick">{fi ? 'Toimintatapa' : 'Approach'}</span>
     <h1 set:html={fi ? 'Ensin kuunnellaan. Sitten <em>piirretään</em>.' : 'First we listen. Then we <em>draw</em>.'} />
     <p class="lead">{fi ? 'Kun uusi projekti alkaa, tärkein työmme ei ole suunnitella. Se on kuunnella ja kirkastaa.' : 'When a new project begins, our most important work is not designing. It is listening and clarifying.'}</p>
   </div></header>
@@ -39,13 +39,13 @@ const fourD = fi
     </div>
   </div></section>
   <section class="g sec"><div class="w">
-    <div class="head"><div><span class="kick">Practice</span><h2 set:html={fi ? 'Kolme osaamisaluetta, <em>yksi tiimi</em>' : 'Three areas, <em>one team</em>'} /></div></div>
+    <div class="head"><div><span class="kick">{fi ? 'Osaaminen' : 'Practice'}</span><h2 set:html={fi ? 'Kolme osaamisaluetta, <em>yksi tiimi</em>' : 'Three areas, <em>one team</em>'} /></div></div>
     <div class="svc">{pillars.map((k) => { const x = pillarContent[k][lang]; return (
       <a href={routes[k][lang]}><h3 set:html={x.title} /><p class="pr">{x.promise}</p><ul>{x.subs.map(([h]) => <li>{h}</li>)}</ul><span class="more">{s.nav[k]}</span></a>
     ); })}</div>
   </div></section>
   <section class="g sec stone"><div class="w">
-    <div class="head"><div><span class="kick">Sustainability</span><h2 set:html={fi ? 'Vastuullisuus <em>mitattuna</em>' : 'Sustainability, <em>measured</em>'} /></div></div>
+    <div class="head"><div><span class="kick">{fi ? 'Vastuullisuus' : 'Sustainability'}</span><h2 set:html={fi ? 'Vastuullisuus <em>mitattuna</em>' : 'Sustainability, <em>measured</em>'} /></div></div>
     <div class="four">{fourD.map(([k, h, x]) => <div><b>{k}</b><h3>{h}</h3><p>{x}</p></div>)}</div>
     <div class="two co2">
       <p>{fi ? 'Laskemme projektin hiilijalanjäljen ympäristöministeriön rakennuksen vähähiilisyyden arviointimenetelmällä ja FIGBC:n tilasuunnittelun hiilijalanjäljen arviointiohjeilla. Se tekee päätöksistä datalähtöisiä ja kustannustehokkaita.' : 'We calculate each project’s carbon footprint using the Finnish Ministry of the Environment’s low-carbon assessment method for buildings and FIGBC’s guidelines for interior design. It makes decisions data-driven and cost-effective.'}</p>

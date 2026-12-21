@@ -14,7 +14,7 @@ const projects = (await getCollection('projects', (p) => p.data.published)).sort
 <Base lang={lang} title={s.nav.work} alt={routes.work[fi ? 'en' : 'fi']}
   description={fi ? 'Kohinan työt: työympäristöt, liiketilat, showroomit, hotellit ja historiallisten rakennusten uusi elämä. Jokainen referenssi on tarina muutoksesta.' : 'Kohina’s work: workplaces, shops, showrooms, hotels and new life for historic buildings. Every reference is a story of change.'}>
   <header class="g pagehead"><div class="w">
-    <span class="kick">Selected work</span>
+    <span class="kick">{fi ? 'Valittuja töitä' : 'Selected work'}</span>
     <h1 set:html={fi ? 'Tarinoita <em>muutoksesta</em>.' : 'Stories of <em>change</em>.'} />
     <p class="lead">{fi ? 'Jokainen tila alkaa kysymyksestä: mitä täällä pitäisi tuntea? Tässä muutamia vastauksia.' : 'Every space begins with a question: what should it feel like to be here? Here are some of our answers.'}</p>
   </div></header>
