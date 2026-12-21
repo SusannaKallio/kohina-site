@@ -4,7 +4,7 @@ year: "2022"
 place: { fi: "Masala, Kirkkonummi", en: "Masala, Kirkkonummi" }
 pillars: [workplaces]
 cover: ../../assets/projects/kito-erikkila_kortti.jpg
-coverAlt: { fi: "Kito Erikkilä", en: "Kito Erikkilä" }
+coverAlt: { fi: "Kito Erikkilän neuvotteluhuone, kultaiset verhot ja paperivalaisimet", en: "Kito Erikkilä meeting room, golden curtains and paper lanterns" }
 wide: ../../assets/projects/kito-erikkila/01.jpg
 wideAlt: { fi: "Kito Erikkilä, avauskuva", en: "Kito Erikkilä, opening image" }
 gallery:
