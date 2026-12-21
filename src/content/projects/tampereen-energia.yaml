@@ -1,4 +1,5 @@
 # Lähteet: kohina.eu/projekti/tampereen-energia, Kohinan referenssilista (roolit).
+# RAKLI 2026 finalisti: Susanna vahvisti 21.12.2026.
 # Pinta-ala jätetty pois: kohina.eu 320 m² vs. referenssilista 3 779 m², tarkistettava.
 order: 2
 featured: true
@@ -38,6 +39,7 @@ fi:
     - { text: "Toimintatapojen muutos on ollut järisyttävä ja kiihtyvä!", who: "Jyri Parpola, tilaturvallisuusvastaava, Tampereen Energia" }
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys", "Hiilijalanjäljen laskenta"]
   tags: ["Työympäristö", "Pääsuunnittelu", "2023"]
+  recognition: ["RAKLI Workplace Awards 2026, finalisti"]
 en:
   title: "Tampereen Energia"
   headline: "Three campuses full of empty rooms. Now <em>one house</em> where people meet."
@@ -59,3 +61,4 @@ en:
     - { text: "The change in our ways of working has been staggering, and it keeps accelerating!", who: "Jyri Parpola, Premises Security Officer, Tampereen Energia" }
   roles: ["Architecture", "Furniture design", "Concept", "Project management", "Principal design", "Interior architecture", "Workplace development", "Carbon footprint calculation"]
   tags: ["Workplace", "Principal design", "2023"]
+  recognition: ["RAKLI Workplace Awards 2026, finalist"]

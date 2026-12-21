@@ -122,7 +122,7 @@ export const questions: Record<Lang, string[]> = {
 
 export const awards: { year: string; fi: [string, string]; en: [string, string] }[] = [
   { year: '2026', fi: ['Vuoden kauppakeskusteko', 'Voittaja · REDIn Food Port'], en: ['Shopping Centre Act of the Year', 'Winner · REDI Food Port'] },
-  { year: '2026', fi: ['RAKLI Workplace Awards', 'Pääsarjan finalisti · Tampereen kaupungintalo'], en: ['RAKLI Workplace Awards', 'Finalist, main category · Tampere City Hall'] },
+  { year: '2026', fi: ['RAKLI Workplace Awards', 'Finalistit · Tampereen kaupungintalo ja Tampereen Energia'], en: ['RAKLI Workplace Awards', 'Finalists · Tampere City Hall and Tampereen Energia'] },
   { year: '2025', fi: ['Vuoden Sisustusarkkitehtitoimisto', 'SIO'], en: ['Interior Architecture Office of the Year', 'SIO, Finnish Association of Interior Architects'] },
   { year: '2024', fi: ['RAKLI Workplace Awards', 'Voittaja · Docrates'], en: ['RAKLI Workplace Awards', 'Winner · Docrates'] },
   { year: '2024', fi: ['Dezeen Awards', 'Finalisti · Docrates'], en: ['Dezeen Awards', 'Finalist · Docrates'] },

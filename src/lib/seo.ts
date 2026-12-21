@@ -38,6 +38,7 @@ export function organizationLd(lang: Lang) {
       'Vuoden Sisustusarkkitehtitoimisto 2025, SIO',
       'Vuoden kauppakeskusteko 2026 (REDI Food Port)',
       'RAKLI Workplace Awards 2026, finalist (Tampere City Hall)',
+      'RAKLI Workplace Awards 2026, finalist (Tampereen Energia)',
     ],
     sameAs: [brand.social.linkedin, brand.social.instagram],
   };
