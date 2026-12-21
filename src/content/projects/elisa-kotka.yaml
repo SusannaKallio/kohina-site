@@ -4,17 +4,17 @@ year: "2018"
 place: { fi: "Kotka", en: "Kotka" }
 area: "350 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/elisa-kotka/04.jpg
-coverAlt: { fi: "Elisan Kotkan toimisto, kaksi työsoppea", en: "Elisa Kotka office, two work booths" }
-wide: ../../assets/projects/elisa-kotka/02.jpg
-wideAlt: { fi: "Elisan Kotkan toimisto, pyöreä sohva ja ikkunat", en: "Elisa Kotka office, a curved sofa and windows" }
+cover: ../../assets/projects/elisa-kotka_kortti.jpg
+coverAlt: { fi: "Elisan Kotkan toimisto, kontista muotoiltu neuvottelusoppi", en: "Elisa Kotka office, a container-inspired meeting booth" }
+wide: ../../assets/projects/elisa-kotka/01.jpg
+wideAlt: { fi: "Elisan Kotkan toimisto, neuvottelusohvat ja lasiseinät", en: "Elisa Kotka office, meeting booths and glass walls" }
 gallery:
-  - src: ../../assets/projects/elisa-kotka/01.jpg
-    alt: { fi: "Neuvottelusohvat ja lasiseinät", en: "Meeting booths and glass walls" }
+  - src: ../../assets/projects/elisa-kotka/02.jpg
+    alt: { fi: "Pyöreä sohva ja ikkunat", en: "A curved sofa and windows" }
   - src: ../../assets/projects/elisa-kotka/03.jpg
     alt: { fi: "Keittiö ja biljardipöytä", en: "Kitchen and a pool table" }
   - src: ../../assets/projects/elisa-kotka/04.jpg
-    alt: { fi: "Kaksi työsoppea", en: "Two work booths" }
+    alt: { fi: "Kaksi neuvottelusoppea", en: "Two meeting booths" }
 fi:
   title: "Elisa Kotka"
   headline: "EIW-konsepti jalkautettiin Kotkan toimistoon"
