@@ -3,9 +3,9 @@ order: 46
 year: "2014"
 place: { fi: "Helsinki, Eteläranta", en: "Helsinki, Eteläranta" }
 area: "200 m²"
-pillars: [commercial]
-cover: ../../assets/projects/ek-tyoskentelykahvila/02.jpg
-coverAlt: { fi: "EK:n työskentelykahvila, baarituolit ikkunan ääressä", en: "The working café at EK, bar stools by the window" }
+pillars: [workplaces]
+cover: ../../assets/projects/ek-tyoskentelykahvila_kortti.jpg
+coverAlt: { fi: "EK:n työskentelykahvila, pöydät ja penkki ikkunan ääressä", en: "The working café at EK, tables and a bench by the window" }
 wide: ../../assets/projects/ek-tyoskentelykahvila/01.jpg
 wideAlt: { fi: "Elinkeinoelämän Keskusliitto, avauskuva", en: "Confederation of Finnish Industries, opening image" }
 gallery:
@@ -16,7 +16,7 @@ gallery:
 fi:
   title: "Elinkeinoelämän Keskusliitto"
   headline: "Kotoisa työskentelykahvila"
-  kicker: "Liiketilat ja hospitality · Hospitality"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Elinkeinoelämän keskusliiton kahvila palvelee monipuolisesti tilojen kaikkia vuokralaisia."
   before:
     - "Työskentelykahvilasta haluttiin samassa kerroksessa toimivien vuokralaisten monipuolinen, kotoisa työympäristö ja kohtaamispaikka."
@@ -30,7 +30,7 @@ fi:
 en:
   title: "Confederation of Finnish Industries"
   headline: "A homely working café"
-  kicker: "Retail & Hospitality · Hospitality"
+  kicker: "Workplaces · Headquarters and offices"
   summary: "The café of the Confederation of Finnish Industries serves all the tenants on the floor: coffee, meetings and contacts."
   before:
     - "The working café was meant to be a versatile, homely workplace and meeting place for the tenants on the same floor."

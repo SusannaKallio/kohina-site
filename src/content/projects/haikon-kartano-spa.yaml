@@ -3,8 +3,8 @@ order: 8
 year: "2013"
 place: { fi: "Porvoo", en: "Porvoo" }
 pillars: [architecture, commercial]
-cover: ../../assets/projects/haikon-kartano-spa/02.jpg
-coverAlt: { fi: "Haikon Kartanon aula: kaariovet, portaikko ja kattokruunu", en: "Haikko Manor lobby: arched doorways, a staircase and a chandelier" }
+cover: ../../assets/projects/haikko_kortti.jpg
+coverAlt: { fi: "Haikon Kartanon valkoinen päärakennus puiston keskellä", en: "The white main building of Haikko Manor in its park" }
 wide: ../../assets/projects/haikon-kartano-spa/01.jpg
 gallery:
   - src: ../../assets/projects/haikon-kartano-spa/02.jpg
@@ -14,7 +14,7 @@ homeCard: ../../assets/projects/haikko.jpg
 fi:
   title: "Haikon Kartano & Spa"
   headline: "Uusi hissi suojeltuun kartanoon, <em>talon arvokkuus</em> säilyi."
-  kicker: "Hotelli · Suojeltu rakennus"
+  kicker: "Liiketilat ja hospitality · Hotellit"
   summary: "Rakennushistoriallisesti arvokkaan hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään."
   before:
     - "Rakennussuojelun alainen hotellirakennus kaipasi uudistusta: aulatilojen ja toimintojen uudelleenjärjestelyä, uuden henkilöhissin, uusia huonetyyppejä ja paremmin toimivan ilmastoinnin."
@@ -29,7 +29,7 @@ fi:
 en:
   title: "Haikko Manor & Spa"
   headline: "A new lift in a protected manor, <em>its dignity intact</em>."
-  kicker: "Hotel · Protected building"
+  kicker: "Retail & Hospitality · Hotels"
   summary: "The guest journey and functionality of a historically valuable hotel were brought up to date."
   before:
     - "The protected hotel building needed renewal: a reorganised lobby and functions, a new passenger lift, new room types and better ventilation."

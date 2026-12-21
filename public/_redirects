@@ -178,10 +178,12 @@
 /en/project/ict-company-headquarters-showroom /en/retail-hospitality/ 301
 /projekti/fortum-showroom/ /tyo/fortum-showroom/ 301
 /projekti/fortum-showroom /tyo/fortum-showroom/ 301
-/projekti/street-food/ /tyo/street-food/ 301
-/projekti/street-food /tyo/street-food/ 301
-/en/project/street-food/ /en/work/street-food/ 301
-/en/project/street-food /en/work/street-food/ 301
+/projekti/street-food/ /tyo/food-port/ 301
+/projekti/street-food /tyo/food-port/ 301
+/en/project/street-food/ /en/work/food-port/ 301
+/en/project/street-food /en/work/food-port/ 301
+/tyo/street-food/ /tyo/food-port/ 301
+/en/work/street-food/ /en/work/food-port/ 301
 /projekti/cafe-luoto/ /tyo/cafe-luoto/ 301
 /projekti/cafe-luoto /tyo/cafe-luoto/ 301
 /en/project/eng-cafe-luoto/ /en/work/cafe-luoto/ 301

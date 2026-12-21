@@ -4,17 +4,16 @@ year: "2023"
 place: { fi: "Kauppakeskus Redi, Helsinki", en: "Redi Mall, Helsinki" }
 area: "80 m²"
 pillars: [commercial]
-cover: ../../assets/projects/skidi-port/03.jpg
-coverAlt: { fi: "Skidi Port, pehmeät terrakotan sävyiset istuimet", en: "Skidi Port, soft terracotta-toned seating" }
-wide: ../../assets/projects/skidi-port/01.jpg
-wideAlt: { fi: "Skidi Port, avauskuva", en: "Skidi Port, opening image" }
+cover: ../../assets/projects/skidi-port_kortti.jpg
+coverAlt: { fi: "Skidi Port, karuselli ja raidalliset seinät", en: "Skidi Port, the carousel and striped walls" }
+wide: ../../assets/projects/skidi-port/05.jpg
+wideAlt: { fi: "Skidi Portin karuselli", en: "The Skidi Port carousel" }
 gallery:
+  - src: ../../assets/projects/skidi-port/01.jpg
   - src: ../../assets/projects/skidi-port/02.jpg
   - src: ../../assets/projects/skidi-port/03.jpg
   - src: ../../assets/projects/skidi-port/04.jpg
-  - src: ../../assets/projects/skidi-port/05.jpg
   - src: ../../assets/projects/skidi-port/06.jpg
-  - src: ../../assets/projects/skidi-port/07.jpg
 fi:
   title: "Skidi Port"
   headline: "Merellinen lasten leikkipaikka Food Port ravintolamaailman läheisyydessä"
