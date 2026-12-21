@@ -22,14 +22,14 @@ fi:
     - "Ensin kuuntelimme ja laskimme. Tilamallinnukset ja kustannuslaskelmat näyttivät, mitkä tilat kannattaa kehittää ja mistä voi luopua. Ulosvuokrattaville tiloille tehtiin markkinointimateriaali."
     - "Sitten pilottitoimisto ja hybridityön pelisäännöt, Kohinan Hybrid Work pocket book. Talon oma historia ja uusi brändi-ilme ovat sisustusarkkitehtuurin inspiraatio, ja vanhat kalusteet restauroitiin osaksi uutta."
   result:
-    - "Organisaatio sai selkeän käsityksen tulevista tilatarpeistaan, ja koko kokonaisuus syntyi samalla tiimillä: projektinjohdosta ja hankekehityksestä pääsuunnitteluun, sisustukseen ja työympäristön kehittämiseen."
+    - "Organisaatio sai selkeän käsityksen tulevista tilatarpeistaan, ja koko kokonaisuus syntyi samalla tiimillä: konseptista ja pääsuunnittelusta sisustusarkkitehtuuriin ja työympäristön kehittämiseen."
   nums:
     - { value: "3", label: "kampusta tyhjine tiloineen lähtötilanteessa" }
     - { value: "51", label: "kg CO2e/m², hiilijalanjälki laskettu" }
     - { value: "2023", label: "valmistui" }
   quotes:
     - { text: "Toimintatapojen muutos on ollut järisyttävä ja kiihtyvä!", who: "Jyri Parpola, tilaturvallisuusvastaava, Tampereen Energia" }
-  roles: ["Projektinjohto", "Kiinteistö- ja hankekehitys", "Pääsuunnittelu", "Arkkitehtuuri", "Sisustus- ja irtokalustesuunnittelu", "Työympäristökehitys", "Kalusteiden restauroinnin suunnittelu", "Hiilijalanjäljen laskenta"]
+  roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys", "Hiilijalanjäljen laskenta"]
   tags: ["Työympäristö", "Pääsuunnittelu", "2023"]
 en:
   title: "Tampereen Energia"
@@ -43,12 +43,12 @@ en:
     - "First we listened and calculated. Space modelling and cost calculations showed which spaces were worth developing and which could be given up. Marketing material was produced for the spaces to be let."
     - "Then came a pilot office and ground rules for hybrid work, Kohina’s Hybrid Work pocket book. The building’s own history and the new brand inspired the interior architecture, and old furniture was restored as part of the new."
   result:
-    - "The organisation gained a clear view of its future space needs, and the whole project was delivered by one team: from project management and development to principal design, interiors and workplace development."
+    - "The organisation gained a clear view of its future space needs, and the whole project was delivered by one team: from concept and principal design to interior architecture and workplace development."
   nums:
     - { value: "3", label: "campuses with empty space at the start" }
     - { value: "51", label: "kg CO2e/m², carbon footprint calculated" }
     - { value: "2023", label: "completed" }
   quotes:
     - { text: "The change in our ways of working has been staggering, and it keeps accelerating!", who: "Jyri Parpola, Premises Security Officer, Tampereen Energia" }
-  roles: ["Project management", "Property and project development", "Principal design", "Architecture", "Interior and loose furniture design", "Workplace development", "Furniture restoration planning", "Carbon footprint calculation"]
+  roles: ["Architecture", "Furniture design", "Concept", "Project management", "Principal design", "Interior architecture", "Workplace development", "Carbon footprint calculation"]
   tags: ["Workplace", "Principal design", "2023"]

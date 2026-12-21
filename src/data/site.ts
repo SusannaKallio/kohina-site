@@ -3,24 +3,45 @@ import orion from '../assets/projects/orion.jpg';
 import foodport from '../assets/projects/foodport.jpg';
 import haikko from '../assets/projects/haikko.jpg';
 
-/** The three focus areas. Used on the home page and on each pillar page. */
+/**
+ * The three focus areas (Susanna 2026-12-21: only three categories, subcategories under them;
+ * showrooms and hospitality belong to commercial spaces). Wording and facts follow kohina.eu/palvelut.
+ */
 export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<Lang, string>; fi: PillarText; en: PillarText }> = {
   workplaces: {
     image: orion,
     alt: { fi: 'Orionin kampus, puiset kaarevat työtilat', en: 'Orion campus, wooden arched workspaces' },
     fi: {
       title: '<em>Työ</em>ympäristöt',
-      promise: 'Muutamme työympäristöt kilpailueduksi.',
-      text: 'Pääkonttorit, toimistot ja hybridityö, lähes kahden vuosikymmenen kokemuksella, muun muassa Fortumille, Elisalle ja KONEelle. Ennen ensimmäistä piirustusta teemme työympäristökyselyn, tilaohjelman ja yhteiset pelisäännöt. Tuloksen huomaa rekrytoinnissa ja siinä, miten ihmiset puhuvat työpaikastaan.',
-      items: ['Pääkonttorit ja toimistot', 'Työympäristökyselyt ja tilaohjelmat', 'Hybridityön pelisäännöt ja pilotit', 'Osallistaminen ja muutoksen tuki'],
-      description: 'Työympäristöt, joihin ihmiset haluavat tulla: pääkonttorit, toimistot ja hybridityö. Kohina, Helsinki.',
+      promise: 'Työpaikkoja, joissa on ilo työskennellä.',
+      text: 'Hyvä työympäristö lisää tuottavuutta, yhteistyötä ja hyvinvointia. Suunnittelemme tiloja, jotka tukevat yrityskulttuuria ja liiketoiminnan kasvua. Olemme työympäristökehityksen pioneereja: työtä lähes kahden vuosikymmenen ajan muun muassa Fortumille, Elisalle ja KONEelle.',
+      subs: [
+        ['Pääkonttorit ja toimistot', 'Tilat, jotka ovat selkeä kilpailuetu myös rekrytoinnissa.'],
+        ['Työympäristökehitys', 'Nykytilan analyysi, tarpeet ja tavoitteet, hybridityön pelisäännöt ja muutoksen johtaminen.'],
+        ['Hyvinvointi- ja terveystilat', 'Sairaala- ja hyvinvointitiloja, jotka parantavat asiakkaiden ja työntekijöiden hyvinvointia.'],
+      ],
+      process: [
+        ['Kehitys', 'Analysoimme nykytilan, kartoitamme tarpeet ja määrittelemme tavoitteet. Osallistavat työpajat ja datalähtöiset työkalut varmistavat, että suunta on oikea.'],
+        ['Konseptointi', 'Kiteytämme tilakonseptin, visuaalisen ilmeen ja toimintamallit, jotka tekevät arjesta sujuvaa.'],
+        ['Toteutus', 'Johdamme muutoksen hallitusti ja osallistavasti, jotta uusi työympäristö toimii heti ensimmäisestä päivästä.'],
+      ],
+      description: 'Työympäristöt, jotka lisäävät tuottavuutta, yhteistyötä ja hyvinvointia: pääkonttorit, työympäristökehitys sekä hyvinvointi- ja terveystilat. Kohina, Helsinki.',
     },
     en: {
       title: '<em>Work</em>places',
-      promise: 'We turn workplaces into a competitive advantage.',
-      text: 'Headquarters, offices and hybrid work, with almost two decades of experience, for clients including Fortum, Elisa and KONE. Before the first drawing we run a workplace survey, write a space programme and agree on shared ground rules. You see the result in recruitment, and in how people talk about where they work.',
-      items: ['Headquarters and offices', 'Workplace surveys and space programmes', 'Hybrid work ground rules and pilots', 'User involvement and change support'],
-      description: 'Workplaces people want to come to: headquarters, offices and hybrid work. Kohina, Helsinki.',
+      promise: 'Workplaces where it is a joy to work.',
+      text: 'A good workplace increases productivity, collaboration and wellbeing. We design spaces that support company culture and business growth. We are pioneers in workplace development, with almost two decades of work for clients including Fortum, Elisa and KONE.',
+      subs: [
+        ['Headquarters and offices', 'Spaces that are a clear competitive advantage, in recruitment too.'],
+        ['Workplace development', 'Current-state analysis, needs and goals, hybrid work ground rules and change management.'],
+        ['Healthcare and wellbeing spaces', 'Hospital and wellbeing spaces that improve the wellbeing of patients and staff.'],
+      ],
+      process: [
+        ['Development', 'We analyse the current state, map needs and set goals. Participatory workshops and data-driven tools make sure the direction is right.'],
+        ['Concept', 'We crystallise the space concept, visual identity and ways of working that make everyday life run smoothly.'],
+        ['Delivery', 'We lead the change in a controlled, participatory way, so the new workplace works from day one.'],
+      ],
+      description: 'Workplaces that increase productivity, collaboration and wellbeing: headquarters, workplace development, healthcare and wellbeing spaces. Kohina, Helsinki.',
     },
   },
   commercial: {
@@ -28,17 +49,25 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     alt: { fi: 'Redin Food Port, aaltoileva katto', en: 'Redi Food Port, the wavy ceiling' },
     fi: {
       title: 'Kaupalliset <em>tilat</em>',
-      promise: 'Suunnittelemme tiloja, joihin ihmiset haluavat palata.',
-      text: 'Kaksi asiaa erottaa meidät: brändi muuttuu tilaksi ja tarinaksi, ja valo ja akustiikka suunnitellaan alusta asti. Niistä olemme saaneet erityistä kiitosta.',
-      items: ['Liiketilat ja myymälät', 'Showroomit', 'Hotellit ja ravintolat'],
-      description: 'Liiketilat, showroomit, hotellit ja ravintolat, joihin asiakkaat palaavat. Brändi tilassa, valo ja akustiikka. Kohina, Helsinki.',
+      promise: 'Tiloja, jotka houkuttelevat asiakkaita ja vauhdittavat liiketoimintaa.',
+      text: 'Suunnittelemme tiloja, jotka toimivat kaupallisesti ja teknisesti ja erottuvat kilpailijoista. Huomioimme asiakasvirrat, myymäläratkaisut ja tilan tehokkuuden. Olemme saaneet erityistä kiitosta akustiikka- ja valaistussuunnittelustamme, jotka luovat tunnelman ja parantavat asiakaskokemusta.',
+      subs: [
+        ['Liiketilat ja myymälät', 'Myyntiä tukevat ja erottuvat konseptit.'],
+        ['Showroomit', 'Brändi muuttuu tilaksi, jonka asiakas kokee kaikilla aisteilla.'],
+        ['Hospitality: hotellit ja ravintolat', 'Elämyksellisiä ja toimivia tiloja, joihin asiakkaat palaavat.'],
+      ],
+      description: 'Liiketilat, showroomit sekä hotellit ja ravintolat, jotka houkuttelevat asiakkaita ja tukevat myyntiä. Valaistus ja akustiikka suunnitellaan huolella. Kohina, Helsinki.',
     },
     en: {
       title: 'Commercial <em>spaces</em>',
-      promise: 'We design places people want to return to.',
-      text: 'Two things set us apart: the brand becomes a space and a story, and light and acoustics are designed from the very start. These are what we have been especially praised for.',
-      items: ['Retail and shops', 'Showrooms', 'Hotels and restaurants'],
-      description: 'Shops, showrooms, hotels and restaurants that customers return to. Brand in space, light and acoustics. Kohina, Helsinki.',
+      promise: 'Spaces that attract customers and accelerate business.',
+      text: 'We design spaces that work commercially and technically and stand out from the competition. We take customer flows, retail solutions and space efficiency into account. Our acoustic and lighting design has received special praise for creating atmosphere and improving the customer experience.',
+      subs: [
+        ['Retail and shops', 'Distinctive concepts that support sales.'],
+        ['Showrooms', 'The brand becomes a space that customers experience with all their senses.'],
+        ['Hospitality: hotels and restaurants', 'Experiential, functional spaces that guests return to.'],
+      ],
+      description: 'Shops, showrooms, hotels and restaurants that attract customers and support sales, with carefully designed lighting and acoustics. Kohina, Helsinki.',
     },
   },
   architecture: {
@@ -46,45 +75,44 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     alt: { fi: 'Haikon Kartanon valkoinen julkisivu puiston keskellä', en: 'The white facade of Haikko Manor in its park' },
     fi: {
       title: 'Arkkitehtuuri ja <em>pääsuunnittelu</em>',
-      promise: 'Rakennamme tulevaisuutta olemassa olevan päälle.',
-      text: 'Vajaakäyttöinen kiinteistö houkuttelevaksi ja tuottavaksi. Tunnistamme käyttäjät, ehdotamme datan pohjalta uutta käyttötarkoitusta ja johdamme tarvittaessa koko muutoksen. Omistajalle uusi käyttö, uudet vuokralaiset ja kasvava arvo.',
-      items: ['Pääsuunnittelu', 'Arkkitehtuuri', 'Kiinteistökehitys', 'Historialliset ja suojellut rakennukset'],
-      description: 'Pääsuunnittelu, arkkitehtuuri ja kiinteistökehitys: vajaakäyttöiset ja historialliset rakennukset uuteen käyttöön. Kohina, Helsinki.',
+      promise: 'Vajaakäyttöinen kiinteistö houkuttelevaksi ja tuottavaksi.',
+      text: 'Kehitämme kiinteistöjä ja liiketiloja, jotka houkuttelevat käyttäjiä ja kasvattavat arvoaan. Parannamme käyttöastetta yhdistämällä markkinaymmärryksen, analytiikan ja arkkitehtuurin. Hyödynnämme mahdollisimman paljon olemassa olevaa.',
+      subs: [
+        ['Arkkitehti- ja pääsuunnittelu', 'Pääsuunnittelusta sisustussuunnitteluun, vastuullisesti ja käyttäjän tarpeet huomioiden.'],
+        ['Kiinteistökehitys', 'Dataperusteinen ehdotus uudesta käyttötarkoituksesta ja tilakonsepti, joka erottuu markkinoilla.'],
+        ['Historialliset rakennukset', 'Uutta käyttöä arvokkaille ja suojelluille taloille niiden henkeä kunnioittaen.'],
+      ],
+      process: [
+        ['Analyysi', 'Tunnistamme käyttäjät, kartoitamme heidän tarpeensa ja teemme dataperusteisen ehdotuksen uudesta käyttötarkoituksesta.'],
+        ['Konsepti', 'Suunnittelemme konseptin, toimintamallit ja strategiat, jotka tukevat kiinteistön kaupallista menestystä.'],
+        ['Muutos', 'Tarvittaessa johdamme koko muutosprosessin, jotta kiinteistö löytää oikeat käyttäjät ja käyttöaste maksimoidaan.'],
+      ],
+      description: 'Arkkitehti- ja pääsuunnittelu sekä kiinteistökehitys: vajaakäyttöinen kiinteistö houkuttelevaksi ja tuottavaksi. Kohina, Helsinki.',
     },
     en: {
       title: 'Architecture and <em>principal design</em>',
-      promise: 'We build the future on what already exists.',
-      text: 'Turning under-used property into attractive, productive space. We identify the users, propose a new use based on data and, when needed, lead the whole transformation. For the owner: a new use, new tenants and growing value.',
-      items: ['Principal design', 'Architecture', 'Property development', 'Historic and protected buildings'],
-      description: 'Principal design, architecture and property development: under-used and historic buildings brought into new use. Kohina, Helsinki.',
+      promise: 'Turning under-used property into attractive, productive space.',
+      text: 'We develop properties and commercial spaces that attract users and grow in value. We raise occupancy by combining market insight, analytics and architecture, and we reuse as much of what exists as possible.',
+      subs: [
+        ['Architecture and principal design', 'From principal design to interiors, responsibly and with the users’ needs in mind.'],
+        ['Property development', 'A data-based proposal for a new use, and a space concept that stands out in the market.'],
+        ['Historic buildings', 'New uses for valuable and protected buildings, respecting their spirit.'],
+      ],
+      process: [
+        ['Analysis', 'We identify the users, map their needs and make a data-based proposal for a new use.'],
+        ['Concept', 'We design the concept, operating models and strategies that support the property’s commercial success.'],
+        ['Change', 'When needed, we lead the whole transformation so the property finds the right users and occupancy is maximised.'],
+      ],
+      description: 'Architecture, principal design and property development: turning under-used property into attractive, productive space. Kohina, Helsinki.',
     },
   },
 };
-type PillarText = { title: string; promise: string; text: string; items: string[]; description: string };
+type PillarText = { title: string; promise: string; text: string; subs: [string, string][]; process?: [string, string][]; description: string };
 
-export const services: Record<Lang, [string, string][]> = {
-  fi: [
-    ['Pääsuunnittelu ja arkkitehtuuri', 'Yksi vastuullinen kokonaisuudesta, luvista toteutukseen.'],
-    ['Kiinteistökehitys', 'Mihin rakennus taipuu, ja miten sen arvo kasvaa?'],
-    ['Työympäristökehitys', 'Kyselyt, tilaohjelma, pilotit ja hybridityön pelisäännöt.'],
-    ['Sisustusarkkitehtuuri', 'Materiaalit, valo, akustiikka ja kalusteet, jotka kestävät.'],
-    ['Opastesuunnittelu', 'Miten löydät perille ilman, että joudut kysymään.'],
-    ['Brändi tilassa', 'Yrityksen tarina tilaksi: tunnistettava jo ovelta.'],
-    ['Osallistaminen ja palvelupolut', 'Käyttäjät mukaan alusta asti, jotta muutos juurtuu.'],
-    ['Toteutus loppuun asti', 'Hankinnat, kustannukset ja tekninen toteutus valmiiksi asti.'],
-    ['Vastuullisuus mitattuna', '4D-prosessi ja hiilijalanjäljen laskenta ympäristöministeriön menetelmällä.'],
-  ],
-  en: [
-    ['Principal design and architecture', 'One party responsible for the whole, from permits to completion.'],
-    ['Property development', 'What can the building become, and how does its value grow?'],
-    ['Workplace development', 'Surveys, space programme, pilots and hybrid work ground rules.'],
-    ['Interior architecture', 'Materials, light, acoustics and furniture that last.'],
-    ['Wayfinding design', 'How you find your way without having to ask.'],
-    ['Brand in space', 'A company’s story turned into space: recognisable from the door.'],
-    ['User involvement and service journeys', 'Users involved from the start, so the change takes root.'],
-    ['Delivery to completion', 'Procurement, costs and technical delivery all the way to the end.'],
-    ['Measured sustainability', 'A 4D process and carbon footprint calculation using the Finnish Ministry of the Environment method.'],
-  ],
+/** kohina.eu closing line, addressed to decision-makers. */
+export const decisionLine = {
+  fi: 'Kun haluat kestävän tilaratkaisun, tilatehokkuutta, lisää asiakasvirtaa ja sujuvuutta arkeen, pätevää muutosjohtamista tai vetovoimaisen konseptin, joka nostaa kiinteistösi arvoa, ota meihin yhteyttä.',
+  en: 'When you want a sustainable space solution, space efficiency, more customer flow and smoother everyday work, skilled change management or a compelling concept that raises the value of your property, get in touch.',
 };
 
 export const questions: Record<Lang, string[]> = {

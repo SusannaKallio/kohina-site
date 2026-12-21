@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import { routes, t, type Lang } from '../i18n/ui';
-import { services, questions } from '../data/site';
+import { pillarContent, questions } from '../data/site';
+import { pillars } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t(lang);
@@ -38,8 +39,10 @@ const fourD = fi
     </div>
   </div></section>
   <section class="g sec"><div class="w">
-    <div class="head"><div><span class="kick">Services</span><h2 set:html={fi ? 'Pääsuunnittelusta <em>viimeiseen opasteeseen</em>' : 'From principal design <em>to the last sign</em>'} /></div></div>
-    <div class="svc">{services[lang].map(([h, x]) => <div><h3>{h}</h3><p>{x}</p></div>)}</div>
+    <div class="head"><div><span class="kick">Practice</span><h2 set:html={fi ? 'Kolme osaamisaluetta, <em>yksi tiimi</em>' : 'Three areas, <em>one team</em>'} /></div></div>
+    <div class="svc">{pillars.map((k) => { const x = pillarContent[k][lang]; return (
+      <a href={routes[k][lang]}><h3 set:html={x.title} /><p class="pr">{x.promise}</p><ul>{x.subs.map(([h]) => <li>{h}</li>)}</ul><span class="more">{s.nav[k]}</span></a>
+    ); })}</div>
   </div></section>
   <section class="g sec stone"><div class="w">
     <div class="head"><div><span class="kick">Sustainability</span><h2 set:html={fi ? 'Vastuullisuus <em>mitattuna</em>' : 'Sustainability, <em>measured</em>'} /></div></div>
@@ -60,9 +63,12 @@ const fourD = fi
   .flow li:not(:last-child)::after{content:"→";margin:0 12px;color:var(--accent)}
   .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--line)}
   @media(max-width:820px){.svc{grid-template-columns:1fr}}
-  .svc div{border-bottom:1px solid var(--line);padding:20px 0}
-  .svc h3{font-size:26px;margin-bottom:6px}
-  .svc p{font-size:15px;color:var(--muted);margin:0}
+  .svc a{display:block;padding:22px 0}
+  .svc h3{font-size:clamp(30px,2.8vw,40px);margin-bottom:10px}
+  .svc h3 :global(em){color:var(--accent)}
+  .pr{font-style:italic;color:var(--muted)}
+  .svc ul{list-style:none;padding:0;margin:0 0 16px;font-size:15px}
+  .svc li{padding:8px 0;border-top:1px solid var(--line)}
   .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:1px solid var(--line)}
   @media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:560px){.four{grid-template-columns:1fr}}

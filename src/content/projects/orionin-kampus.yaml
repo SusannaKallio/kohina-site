@@ -20,7 +20,7 @@ fi:
   result:
     - "Siirtyminen monitilatoimistoon vähentää tarvetta saneerata kaikkia rakennuksia tai rakentaa uusia toimistorakennuksia."
   nums:
-    - { value: "620", label: "m², pilottikerros pääkonttorissa" }
+    - { value: "620", label: "m²" }
     - { value: "2", label: "hankesuunnitteluvaihetta, 2017 ja 2019" }
     - { value: "2020", label: "valmistui" }
   quotes:
@@ -41,7 +41,7 @@ en:
   result:
     - "Moving to an activity-based office reduces the need to renovate every building or construct new office buildings."
   nums:
-    - { value: "620", label: "m², pilot floor at the headquarters" }
+    - { value: "620", label: "m²" }
     - { value: "2", label: "project planning phases, 2017 and 2019" }
     - { value: "2020", label: "completed" }
   quotes:
