@@ -3,9 +3,9 @@ order: 34
 year: "2018"
 place: { fi: "Töölö, Helsinki", en: "Töölö, Helsinki" }
 area: "500 m²"
-pillars: [workplaces]
-cover: ../../assets/projects/bealive-health-club/03.jpg
-coverAlt: { fi: "BeAlive, valaistu peili ja pyyhehylly", en: "BeAlive, a lit mirror and towel shelf" }
+pillars: [commercial]
+cover: ../../assets/projects/bealive-health-club_kortti.jpg
+coverAlt: { fi: "BeAlive, kuntosalin pyörät", en: "BeAlive, gym bikes" }
 wide: ../../assets/projects/bealive-health-club/01.jpg
 wideAlt: { fi: "BeAlive Health Club, avauskuva", en: "BeAlive Health Club, opening image" }
 gallery:
@@ -22,7 +22,7 @@ gallery:
 fi:
   title: "BeAlive Health Club"
   headline: "Suunnitteluprojektin kohteena inspiroiva hyvinvointikeidas Töölössä"
-  kicker: "Työympäristöt · Hyvinvointi- ja terveystilat"
+  kicker: "Liiketilat ja hospitality · Liiketilat"
   summary: "Projektin tavoitteena oli luoda uusi toiminnallinen konsepti, joka maksimoi tilatehokkuuden, tarjoaa tilavammat saunat ja peseytymistilat sekä sisältää asiakasloungen."
   before:
     - "BeAlive merkitsee elämistä tässä hetkessä. Se pyrkii kannustamaan kaikkia nauttimaan elämästä liikkumalla omien kehojen ja mielensä ehdoilla. Vaikka BeAlive suhtautuu liikuntaan ja elämään vakavasti, se korostaa myös niiden lähestymistapaa nautinnollisena kokemuksena. Tilassa tarjotaan erilaisia palveluita, kuten virvokkeita, smoothieita ja lisäpalveluita, ja kosmetologipalveluita ja -hoitoja samassa tilassa, tarjoten asiakkaille kokonaisvaltaisen hyvinvointikokemuksen. Tätä tarinaa ja ajattelua tilojen haluttiin heijastavan."
@@ -40,11 +40,11 @@ fi:
     - "Palvelukokemus ja asiakaspolku olivat suunnitteluprosessin punainen lanka. Sujuva integraatio palveluiden ja tilojen välillä oli elintärkeää."
     - "Asiakkaiden lämpimästi vastaanottaminen ja sitouttaminen olivat merkittävässä roolissa kokonaisuuden suunnittelussa. Tilasuunnittelu mahdollisti henkilökunnan sujuvan toiminnan ja loi arvokkuuden ja ammattimaisuuden ilmapiirin. Palvelut ja tilat täydentävät toisiaan saumattomasti."
     - "Erinomaisen onnistunut asiakaspolun toteutus oli keskeisessä asemassa tarjottaessa ”premium plus” -kokemusta BeAlive Health Clubissa. Klubi kutsuu vierailijoita nauttimaan ajastaan ja rakastumaan liikuntaan."
-  tags: ["Hyvinvointi- ja terveystilat", "Helsinki", "2018"]
+  tags: ["Liiketilat", "Helsinki", "2018"]
 en:
   title: "BeAlive Health Club"
   headline: "An inspiring wellbeing oasis in Töölö"
-  kicker: "Workplaces · Wellbeing and healthcare"
+  kicker: "Retail & Hospitality · Retail"
   summary: "A new functional concept for a health club in a historic building: more efficient use of space, roomier saunas and washrooms, and a client lounge."
   before:
     - "BeAlive means living in the moment. The club wants everyone to enjoy life by moving on their own body’s and mind’s terms, with refreshments, smoothies and beauty treatments in the same space. The spaces were meant to reflect this story."
@@ -55,4 +55,4 @@ en:
   result:
     - "Changing rooms and saunas were designed for comfort, with room for beauty treatments: a touch of luxury to complement the gym experience."
     - "The customer journey was the common thread of the design and was central to the club’s “premium plus” experience."
-  tags: ["Wellbeing and healthcare", "Helsinki", "2018"]
+  tags: ["Retail", "Helsinki", "2018"]

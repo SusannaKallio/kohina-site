@@ -50,7 +50,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     groups: [
       { fi: 'Ravintolat ja kahvilat', en: 'Restaurants and cafés', slugs: ['food-port', 'elisa-henkilostoravintola', 'mirka-home', 'cafe-luoto'] },
       { fi: 'Hotellit', en: 'Hotels', slugs: ['haikon-kartano-spa'] },
-      { fi: 'Liiketilat ja myymälät', en: 'Retail and shops', slugs: ['studio-fro', 'skidi-port'] },
+      { fi: 'Liiketilat ja myymälät', en: 'Retail and shops', slugs: ['studio-fro', 'skidi-port', 'bealive-health-club'] },
       { fi: 'Showroomit', en: 'Showrooms', slugs: ['business-studio', 'fortum-showroom', 'koe-nae-tunne', 'metaverse-lab'] },
     ],
     image: foodport,

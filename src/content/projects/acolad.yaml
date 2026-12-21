@@ -4,8 +4,8 @@ year: "2022"
 place: { fi: "Fredriksberg, Helsinki", en: "Fredriksberg, Helsinki" }
 area: "200 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/acolad/03.jpg
-coverAlt: { fi: "Acolad, lämmin lounge ja verhot", en: "Acolad, a warm lounge and curtains" }
+cover: ../../assets/projects/acolad_kortti.jpg
+coverAlt: { fi: "Acolad, logoseinä ja lounge", en: "Acolad, logo wall and lounge" }
 wide: ../../assets/projects/acolad/01.jpg
 wideAlt: { fi: "Acolad, avauskuva", en: "Acolad, opening image" }
 gallery:

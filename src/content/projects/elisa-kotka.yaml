@@ -4,8 +4,8 @@ year: "2018"
 place: { fi: "Kotka", en: "Kotka" }
 area: "350 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/elisa-kotka_kortti.jpg
-coverAlt: { fi: "Elisan Kotkan toimisto, kontista muotoiltu neuvottelusoppi", en: "Elisa Kotka office, a container-inspired meeting booth" }
+cover: ../../assets/projects/elisa-kotka/02.jpg
+coverAlt: { fi: "Elisan Kotkan toimisto, pyöreä sohva ja ikkunat", en: "Elisa Kotka office, a curved sofa and windows" }
 wide: ../../assets/projects/elisa-kotka/01.jpg
 wideAlt: { fi: "Elisan Kotkan toimisto, neuvottelusohvat ja lasiseinät", en: "Elisa Kotka office, meeting booths and glass walls" }
 gallery:
