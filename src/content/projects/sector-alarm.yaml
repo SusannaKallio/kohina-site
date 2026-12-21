@@ -4,8 +4,8 @@ year: "2020"
 place: { fi: "Pitäjänmäki, Helsinki", en: "Pitäjänmäki, Helsinki" }
 area: "1 250 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/sector-alarm_kortti.jpg
-coverAlt: { fi: "Sector Alarm", en: "Sector Alarm" }
+cover: ../../assets/projects/sector-alarm/03.jpg
+coverAlt: { fi: "Sector Alarm, roosa akustinen seinä ja pehmeät tuolit", en: "Sector Alarm, a pink acoustic wall and soft chairs" }
 wide: ../../assets/projects/sector-alarm/01.jpg
 wideAlt: { fi: "Sector Alarm, avauskuva", en: "Sector Alarm, opening image" }
 gallery:

@@ -4,12 +4,11 @@ year: "2019"
 place: { fi: "Vaasa", en: "Vaasa" }
 area: "500 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/mirka_kortti.jpg
-coverAlt: { fi: "Mirka", en: "Mirka" }
+cover: ../../assets/projects/mirka/03.jpg
+coverAlt: { fi: "Mirkan toimisto, vaalea keittiö ja tumma seinä", en: "Mirka office, a light kitchen and a dark wall" }
 wide: ../../assets/projects/mirka/01.jpg
 wideAlt: { fi: "Mirka, avauskuva", en: "Mirka, opening image" }
 gallery:
-  - src: ../../assets/projects/mirka/02.jpg
   - src: ../../assets/projects/mirka/03.jpg
   - src: ../../assets/projects/mirka/04.jpg
   - src: ../../assets/projects/mirka/05.jpg

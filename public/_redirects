@@ -134,10 +134,10 @@
 /projekti/kiilto-konserni /tyo/kiilto/ 301
 /en/project/kiilto/ /en/work/kiilto/ 301
 /en/project/kiilto /en/work/kiilto/ 301
-/projekti/fortum/ /tyo/fortum/ 301
-/projekti/fortum /tyo/fortum/ 301
-/en/project/fortum/ /en/work/fortum/ 301
-/en/project/fortum /en/work/fortum/ 301
+/projekti/fortum/ /tyoymparistot/ 301
+/projekti/fortum /tyoymparistot/ 301
+/en/project/fortum/ /en/workplaces/ 301
+/en/project/fortum /en/workplaces/ 301
 /projekti/mirka/ /tyo/mirka/ 301
 /projekti/mirka /tyo/mirka/ 301
 /en/project/mirka/ /en/work/mirka/ 301
@@ -150,8 +150,8 @@
 /projekti/elisa-paakonttorin-henkilostoravintola /tyo/elisa/ 301
 /projekti/elisa-2/ /tyo/elisa/ 301
 /projekti/elisa-2 /tyo/elisa/ 301
-/projekti/handelsbanken/ /tyo/handelsbanken/ 301
-/projekti/handelsbanken /tyo/handelsbanken/ 301
+/projekti/handelsbanken/ /tyoymparistot/ 301
+/projekti/handelsbanken /tyoymparistot/ 301
 /projekti/detection-technology/ /tyo/detection-technology/ 301
 /projekti/detection-technology /tyo/detection-technology/ 301
 /projekti/bealive-health-club/ /tyo/bealive-health-club/ 301
