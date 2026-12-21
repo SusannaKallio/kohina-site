@@ -143,7 +143,10 @@ if (buf.length) rows.push({ kind: 'single', items: buf });
   <Cta lang={lang} />
 </Base>
 <style>
+  .hero{overflow:hidden}
   .hero :global(img){display:block;width:100%;height:min(88vh,1000px);object-fit:cover}
+  @media(prefers-reduced-motion:no-preference){.hero :global(img){animation:kzoom 14s ease-out both}}
+  @keyframes kzoom{from{transform:scale(1.1)}to{transform:scale(1)}}
   .pnav{border-bottom:1px solid var(--line)}
   .pnavin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}
   .pills{display:flex;flex-wrap:wrap;gap:8px}
