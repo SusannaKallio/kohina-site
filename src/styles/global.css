@@ -49,3 +49,10 @@ h1 em,h2 em,h3 em,blockquote em{font-style:italic}
 
 /* Caps face (Marcellus): short names and labels only */
 .caps{font-family:var(--font-caps);font-weight:400;text-transform:uppercase;letter-spacing:var(--caps-tracking)}
+
+/* Phones: the first view is image-led. Long intro text stays in the HTML (search, AI) but is hidden from the first screen. */
+@media(max-width:700px){
+  .pagehead{padding-block:28px 18px}
+  .pagehead h1{font-size:clamp(40px,11vw,52px)}
+  .pagehead .lead{display:none}
+}

@@ -42,6 +42,7 @@ const projects = (await getCollection('projects', (p) => p.data.published)).sort
 <style>
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(28px,4vw,48px)}
   .filters button{font:400 12px var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;background:none;border:1px solid var(--line);border-radius:22px;padding:0 16px;min-height:44px;cursor:pointer;color:var(--ink)}
+  @media(max-width:700px){.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter);margin-bottom:22px}.filters button{flex:none;white-space:nowrap}}
   .filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
   @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

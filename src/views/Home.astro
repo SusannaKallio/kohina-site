@@ -227,6 +227,13 @@ const copy = fi
   .cover h1{font-size:clamp(54px,9.5vw,150px);max-width:10ch;color:#fff}
   .covrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:32px;align-items:end;margin-top:28px}
   @media(max-width:820px){.covrow{grid-template-columns:1fr}}
+  @media(max-width:700px){
+    .cover{min-height:calc(100svh - 96px)}
+    .cover .kick,.cover .covrow p,.cover .covrow .covcap{display:none}
+    .covrow{margin-top:14px}
+    .cover h1{font-size:clamp(44px,12vw,58px)}
+    .cover::after{background:linear-gradient(180deg,rgba(20,18,15,0) 55%,rgba(20,18,15,.6))}
+  }
   .covrow p{font-size:clamp(17px,1.4vw,20px);margin:0;color:rgba(255,255,255,.92)}
   .covcap{display:block;font-size:12px;line-height:1.5;color:rgba(255,255,255,.75);border-top:1px solid rgba(255,255,255,.4);padding-top:10px}
   .dots{display:flex;gap:4px;margin-top:10px}
