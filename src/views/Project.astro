@@ -20,6 +20,14 @@ const prev = all[(i - 1 + all.length) % all.length];
 
 const og = await getImage({ src: d.wide ?? d.cover, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 const url = new URL(projectUrl(lang, project.id), Astro.site).href;
+const crumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Kohina', item: new URL(routes.home[lang], Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: s.nav.work, item: new URL(routes.work[lang], Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: c.title, item: url },
+  ],
+};
 const ld = projectLd({ url, name: c.title, description: c.summary, image: new URL(og.src, Astro.site).href, year: d.year, place: d.place[lang], lang });
 
 const chapters = [
@@ -52,7 +60,7 @@ for (const x of rest.slice(2)) {
 }
 if (buf.length) rows.push({ kind: 'single', items: buf });
 ---
-<Base lang={lang} title={c.title} description={c.summary} alt={projectUrl(other, project.id)} image={d.wide ?? d.cover} jsonld={[ld]} type="article">
+<Base lang={lang} title={c.title} description={c.summary} alt={projectUrl(other, project.id)} image={d.wide ?? d.cover} jsonld={[ld, crumbs]} type="article">
   <article>
     <div class="hero">
       <Image src={hero} alt={heroAlt} widths={[900, 1600, 2400]} sizes="100vw" loading="eager" fetchpriority="high" style={heroFocus ? `object-position:${heroFocus}` : undefined} />
