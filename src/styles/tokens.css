@@ -16,11 +16,16 @@
   --on-dark-muted: #B9BDA9;
   --footer: #1D1C1A;
 
-  /* Fonts. First names = Adobe Fonts (when kit id is set), then free fallbacks. */
-  --font-display: "ivymode", "IvyMode", "Cormorant Garamond", Georgia, serif;
-  --font-text: "neue-haas-grotesk-text", "Neue Haas Grotesk Text Pro", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --display-weight: 500;
+  /* Fonts: pair F1 (chosen 2026-12-21). All free (OFL), self-hosted via @fontsource.
+     display = headlines, subheads, quotes, long titles
+     text    = body
+     caps    = short caps only: navigation, project names, labels, big numbers and years */
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Libre Franklin", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-caps: "Marcellus", "Newsreader", Georgia, serif;
+  --display-weight: 300;
   --text-weight: 300;
+  --caps-tracking: .17em;
 
   /* Layout */
   --max: 1360px;

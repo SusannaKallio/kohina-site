@@ -1,8 +1,9 @@
-@import "@fontsource/cormorant-garamond/500.css";
-@import "@fontsource/cormorant-garamond/500-italic.css";
-@import "@fontsource/inter/300.css";
-@import "@fontsource/inter/400.css";
-@import "@fontsource/inter/500.css";
+@import "@fontsource/newsreader/300.css";
+@import "@fontsource/newsreader/300-italic.css";
+@import "@fontsource/libre-franklin/300.css";
+@import "@fontsource/libre-franklin/400.css";
+@import "@fontsource/libre-franklin/500.css";
+@import "@fontsource/marcellus/400.css";
 @import "./tokens.css";
 
 *{box-sizing:border-box;min-width:0}
@@ -21,7 +22,7 @@ p{margin:0 0 1em;max-width:62ch}
 .sec{padding-block:clamp(64px,8vw,120px)}
 .stone{background:var(--stone)}
 .meta{font-size:13px;color:var(--muted);letter-spacing:.01em}
-.kick{display:block;font:400 11px/1.4 var(--font-text);letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.kick{display:block;font:400 12px/1.4 var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--accent);margin-bottom:18px}
 .kick.light{color:rgba(255,255,255,.85)}
 .more{display:inline-flex;gap:10px;align-items:center;font-size:15px;font-weight:400;border-bottom:1px solid currentColor;padding-bottom:3px;min-height:44px}
 .more::after{content:"→";transition:transform .3s}
@@ -36,7 +37,7 @@ h1 em,h2 em,h3 em,blockquote em{font-style:italic}
 .thennow{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--muted);margin-bottom:6px}
 .thennow i{flex:1;border-top:1px solid var(--line)}
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px;border-top:1px solid var(--line);padding-top:22px;margin:30px 0}
-.nums b{display:block;font:var(--display-weight) clamp(28px,2.8vw,42px)/1 var(--font-display);white-space:nowrap}
+.nums b{display:block;font:400 clamp(26px,2.6vw,38px)/1 var(--font-caps);letter-spacing:.04em;white-space:nowrap}
 .nums span{display:block;font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
 .quoteline{font:italic var(--display-weight) clamp(22px,2vw,28px)/1.25 var(--font-display);margin:0 0 26px}
 .quoteline span{display:block;font:300 13px/1.4 var(--font-text);font-style:normal;color:var(--muted);margin-top:8px}
@@ -45,3 +46,6 @@ h1 em,h2 em,h3 em,blockquote em{font-style:italic}
 .pagehead{padding-block:clamp(48px,7vw,110px) clamp(28px,4vw,56px)}
 .pagehead h1{font-size:clamp(48px,7.4vw,112px);max-width:14ch}
 .pagehead .lead{margin-top:clamp(20px,2.4vw,32px);max-width:48ch}
+
+/* Caps face (Marcellus): short names and labels only */
+.caps{font-family:var(--font-caps);font-weight:400;text-transform:uppercase;letter-spacing:var(--caps-tracking)}

@@ -265,7 +265,7 @@ const copy = fi
   .idx{margin-top:clamp(56px,7vw,100px)}
   .idxl>*{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1.6fr) 60px;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted);align-items:baseline}
   .idxl>*:last-child{border-bottom:1px solid var(--line)}
-  .idxl b{font:var(--display-weight) clamp(22px,2vw,28px)/1.1 var(--font-display);color:var(--ink)}
+  .idxl b{font:400 clamp(16px,1.4vw,19px)/1.2 var(--font-caps);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
   .idxl a:hover b{color:var(--accent)}
   .idxl span:last-child{text-align:right}
   @media(max-width:700px){.idxl>*{grid-template-columns:minmax(0,1fr) 50px}.idxl span:nth-child(2),.idxl span:nth-child(3){display:none}}
@@ -274,12 +274,13 @@ const copy = fi
   @media(max-width:900px){.voice .w{grid-template-columns:1fr}}
   .lab2{font:italic var(--display-weight) clamp(26px,2.6vw,36px)/1.1 var(--font-display);color:var(--on-dark-muted)}
   .lab2 .kick{color:var(--on-dark-muted)}
+  .svc h3{font-family:var(--font-display)}
   .voice blockquote{font-style:italic;font-size:clamp(30px,3.6vw,52px);line-height:1.12}
   .voice .meta{color:var(--on-dark-muted);margin-top:24px}
   .aw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
   @media(max-width:900px){.aw{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .aw div{padding:24px 20px 28px 0;border-bottom:1px solid var(--line)}
-  .aw b{display:block;font:var(--display-weight) 40px/1 var(--font-display);color:var(--accent)}
+  .aw b{display:block;font:400 36px/1 var(--font-caps);letter-spacing:.06em;color:var(--accent)}
   .aw h3{font:400 17px/1.35 var(--font-text);margin:14px 0 4px}
   .aw p{font-size:14px;color:var(--muted);margin:0}
   .jury{margin:clamp(36px,5vw,64px) 0 0;max-width:900px}
