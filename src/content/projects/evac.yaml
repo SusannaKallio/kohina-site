@@ -2,6 +2,7 @@
 order: 60
 year: "2019"
 place: { fi: "Helsinki, Vallila", en: "Helsinki, Vallila" }
+area: "500 m²"
 pillars: [workplaces]
 cover: ../../assets/projects/evac_kortti.jpg
 coverAlt: { fi: "Evac, puurimaseinä, messinkivalaisin ja konjakinväriset tuolit", en: "Evac, a slatted wood wall, a brass lamp and cognac chairs" }
@@ -20,7 +21,7 @@ fi:
   before:
     - "Espoon toimiston tilalle kaivattiin modernimmat tilat, jotka kuvastavat yritystä ja siellä työskenteleviä ihmisiä. Koska henkilöstö matkustelee paljon ja toimistolla käy myös vieraita, oli keskeinen sijainti ensiarvoisen tärkeää – haluttiin lähempää keskustaa oleva tukikohta, johon on kiva tulla. Suunnittelussa tuli huomioida visuaalisen ilmeen, toiminnallisuuden ja sijainnin lisäksi työkulttuurin muutos: tavoitteena oli siirtyä kohti joustavampaa työskentelyä omien huoneiden sijaan."
   change:
-    - "Kohina suunnitteli 430 neliön tiloihin Evacin brändiä kuvaavat tilat. Sisustuskonsepti tukee modernin työn tarpeita."
+    - "Kohina suunnitteli 500 neliön tiloihin Evacin brändiä kuvaavat tilat. Sisustuskonsepti tukee modernin työn tarpeita."
     - "Evacilla käy paljon kansainvälisiä vieraita, joten hyvät liikenneyhteydet ja lähipalvelut painoivat tilan valinnassa. Itse tiloista on tullut positiivista palautetta niin Evacin omalta henkilöstöltä kuin vierailta ja asiakkailta."
     - "Tiloista löytyy avara lounge, kutsuva kahvio, yhteisessä käytössä olevia työhuoneita, avotilan työpisteitä, neuvottelutiloja ja esimerkiksi toivottuja ergonomisia palloistuimia. Skandinaavisen ilmeen täydentävät brändivärien murretut sävyt ja muut kiinnostavat yksityiskohdat esimerkiksi akustisissa pinnoissa."
   result:
