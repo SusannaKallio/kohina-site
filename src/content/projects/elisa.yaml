@@ -12,8 +12,6 @@ gallery:
     alt: { fi: "Lepotila, sininen sohva ja valkoinen jalkalamppu", en: "Lounge, a blue sofa and a white floor lamp" }
   - src: ../../assets/projects/elisa/03.jpg
     alt: { fi: "Aulan kahvila", en: "The lobby café" }
-  - src: ../../assets/projects/elisa/19.jpg
-    alt: { fi: "Asiakastilan valaistu kaari", en: "A lit archway in the client space" }
   - src: ../../assets/projects/elisa/04.jpg
     alt: { fi: "Showroom, mustat ja konjakinväriset tuolit", en: "Showroom, black and cognac chairs" }
   - src: ../../assets/projects/elisa/05.jpg

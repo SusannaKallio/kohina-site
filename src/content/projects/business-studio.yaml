@@ -1,0 +1,56 @@
+# Lähde: kohina.eu/projekti/ict-yrityksen-paakonttorin-asiakastilat-ja-showroom (Susanna 2026-12-21: Elisa Business Studio, oma showroom-referenssi)
+order: 41
+year: "2021–2022"
+place: { fi: "Pääkaupunkiseutu", en: "Southern Finland" }
+area: "540 m²"
+pillars: [commercial]
+cover: ../../assets/projects/business-studio/02.jpg
+coverAlt: { fi: "Elisa Business Studio, valaistu portti ja sininen sohva", en: "Elisa Business Studio, a lit gateway and a blue sofa" }
+wide: ../../assets/projects/business-studio/01.jpg
+wideAlt: { fi: "Elisa Business Studio, asiakastila ja näyttöseinät", en: "Elisa Business Studio, client space and screen walls" }
+gallery:
+  - src: ../../assets/projects/business-studio/02.jpg
+  - src: ../../assets/projects/business-studio/03.jpg
+  - src: ../../assets/projects/business-studio/04.jpg
+  - src: ../../assets/projects/business-studio/06.jpg
+fi:
+  title: "Elisa Business Studio"
+  kicker: "Liiketilat ja hospitality · Showroom"
+  summary: "Tavoitteena oli luoda elämyksellinen, viihtyisä, viihdyttävä ja moniaistillinen asiakaspolku osaksi Kohinan aiemmin suunnittelemaa aulakokonaisuutta."
+  before:
+    - "Tässä olivat lähtökohdat, joista lähdimme ratkaisemaan sisustusarkkitehtuurin keinoin tilannetta, jossa Kohinalla oli myös projektinhallintavastuu. Haasteena oli siis asiakaspolun kehittäminen yhdessä asiakkaan kanssa niin että näkyväksi tuotiin erilaiset teknologiset tuotteet ja ratkaisut elämyksellisellä tavalla. Tärkeitä elementtejä kaikissa Kohinan suunnittelemissa kalusteissa olivat epäsuora valo ja tekniset ratkaisut. Kaikkien kalusteiden tuli olla huollettavia, tuulettuvia ja toimia teknisesti oikein, koska niihin kuului paljon erilaista laitteistoa."
+  change:
+    - "Tavoitteena oli luoda elämyksellinen, viihtyisä, viihdyttävä ja moniaistillinen asiakaspolku osaksi Kohinan aiemmin suunnittelemaa aulakokonaisuutta."
+    - "Tila suunniteltiin täyteen teknisiä ratkaisuja, jotka sulautettiin osaksi kokonaisuutta."
+    - "Aula toimii käyntikorttina yrityksen osaamiseen ja tarjoamiin mahdollisuuksiin. Oivalluksista syntyy showroomin ”show”-elementti."
+  result:
+    - "”Olin alussa oudoilla vesillä, mutta Kohinan kanssa oli turvallinen olo. Kohina on vetänyt hyvin ja lähettänyt aina projektin yhteenvedot, joista on voinut tsekata, mitä on sovittu. Kokonaisvaltainen yhteydenpito tekijöihin ja koordinointi on sujunut – kokonaisvaltaisesti kaikki on sujunut hyvin.”"
+    - "Vaikka kyseessä on pääkonttorin aula, niin se valjastettiin täydellisesti myyntipisteeksi, joka kertoo yrityksestä paljon niin asiakkaille kuin omille työntekijöille. Houkutteleva, kutsuva ja leikkisäkin tila antaa positiivisen kuvan yrityksestä ja jättää mieleenpainuvan muistijäljen."
+    - "Tila soveltuu myös joustavasti erilaisten tapahtumien järjestämiseen."
+    - "Tekniikka suunniteltiin osaksi tilakokemusta niin ettei se jäänyt irralliseksi, vaan muodostaa konkreettisen, elämyksellisen kokonaisuuden, joka toimii sekä yksittäisinä demoina ja palvelee myymistä. Showroom-tila tukee sekä työnantajamielikuvaa että yritys- ja kuluttaja-asiakasmielikuvaa – ”näyttää mitä pystymme tekemään”."
+    - "Showroomissa erilaiset asiakastyypit ovat kokijoina ja tekijöinä, asiakas aktiivisena toimijana – näin asiakasrajapinnassa moderni myyntiprosessi toteutuu kokonaisvaltaisena kokemuksena."
+  quotes:
+    - { text: "Kohinan ideat olivat hyviä yllätyksiä. Innovatiivisuus oli hyvää, enpäs ollut itse ajatellutkaan. Portti vastaa myös muotokieleltään hyvin showroomin ja aulan aikaisempia ratkaisuja – ne vaikuttavat kaikki yhdeltä kokonaisuudelta.", who: "Head of Solutions Showroom" }
+    - { text: "Haasteellinen kokonaisuus, koska muutoksia on tehty useiden vuosien aikana. Ratkaisut vaikuttavat edelleen freeseiltä. Lisäksi pysyttiin budjetissa, jopa hieman alitettiin se.", who: "Head of Solutions Showroom" }
+  roles: ["Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Projektinhallinta", "Valaistus- ja akustiikkasuunnittelu"]
+  tags: ["Showroom", "Pääkaupunkiseutu", "2021–2022"]
+en:
+  title: "Elisa Business Studio"
+  kicker: "Retail & Hospitality · Showroom"
+  summary: "The goal was to create an experiential, pleasant, entertaining, and multi-sensory customer journey as an extension of Kohina’s previously designed lobby concept."
+  before:
+    - "These were the starting points from which we began to address the situation using interior architecture techniques, with Kohina also taking on project management responsibilities. The challenge was to develop the customer journey alongside the client, highlighting different technological products and solutions in an experiential manner. Key elements in all of Kohina’s designed furnishings were indirect lighting and technical solutions. All furnishings needed to be maintainable, ventilated, and function correctly from a technical standpoint, as they incorporated a diverse range of equipment."
+  change:
+    - "The goal was to create an experiential, pleasant, entertaining, and multi-sensory customer journey as an extension of Kohina’s previously designed lobby concept."
+    - "The space was designed with numerous technical solutions seamlessly integrated into the overall design."
+    - "The lobby serves as a showcase of the company’s expertise and the opportunities it offers. Innovative ideas culminate in the ‘show’ element of the showroom."
+  result:
+    - "”At the beginning, I was navigating unfamiliar waters, but working with Kohina gave me a sense of security. Kohina has managed the project well and consistently sent project summaries, which allowed me to check what has been agreed upon. Comprehensive communication with the team and coordination has been smooth – overall, everything has gone well.”"
+    - "Despite being the lobby of the headquarters, it was expertly transformed into a fully functional sales point that conveys a lot about the company to both customers and employees. The attractive, inviting, and even playful space portrays a positive image of the company and leaves a lasting impression. The area is also adaptable for hosting various events."
+    - "The technology was seamlessly integrated into the spatial experience, avoiding detachment and instead forming a tangible, experiential whole that serves both as individual demonstrations and for sales purposes. The showroom space supports both employer branding and the company’s image for both business and consumer clients – ‘showcasing what we can achieve’…"
+    - "In the showroom, various types of customers act as both experiencers and contributors, with the customer being an active participant – thus, a modern sales process is realized as a comprehensive experience at the customer interface."
+  quotes:
+    - { text: "Kohina’s ideas were pleasant surprises. The innovation was impressive; I hadn’t even thought of that myself. The design also harmonizes well with the previous solutions in the showroom and lobby – they all appear as a unified whole.", who: "Head of Solutions Showroom" }
+    - { text: "Challenging undertaking, as changes were made over several years. The solutions still appear fresh and vibrant. Additionally, the budget was adhered to, even slightly undercut!", who: "Head of Solutions Showroom" }
+  roles: ["Architecture", "Interior Architecture", "Concept", "Project Management", "Lighting and Acoustic Design"]
+  tags: ["Showroom", "Southern Finland", "2021–2022"]
