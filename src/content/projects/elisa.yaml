@@ -1,10 +1,11 @@
-# Lähde: kohina.eu/projekti/elisa, elisa-2 (henkilöstöravintola omana projektinaan: elisa-henkilostoravintola)
+# Lähde: kohina.eu/projekti/elisa (henkilöstöravintola ja Kotkan toimisto omina projekteinaan)
 order: 33
-year: "2016–2018"
+year: "2016"
+area: "18 000 m²"
 place: { fi: "Helsinki, Pasila", en: "Helsinki, Pasila" }
 pillars: [workplaces]
 cover: ../../assets/projects/elisa_kortti.jpg
-coverAlt: { fi: "Elisan pääkonttori, sininen sohva ja valkoinen jalkalamppu", en: "Elisa headquarters, a blue sofa and a white floor lamp" }
+coverAlt: { fi: "Elisan pääkonttorin aula: logo ja kaareva vastaanottotiski", en: "Elisa headquarters lobby: the logo and a curved reception desk" }
 wide: ../../assets/projects/elisa/01.jpg
 wideAlt: { fi: "Elisan pääkonttorin aula ja vastaanotto", en: "Elisa headquarters lobby and reception" }
 gallery:
@@ -16,14 +17,6 @@ gallery:
     alt: { fi: "Showroom, mustat ja konjakinväriset tuolit", en: "Showroom, black and cognac chairs" }
   - src: ../../assets/projects/elisa/05.jpg
     alt: { fi: "Valoisa käytävä", en: "A bright corridor" }
-  - src: ../../assets/projects/elisa/12.jpg
-    alt: { fi: "Kotkan toimisto, neuvottelusohvat", en: "Kotka office, meeting booths" }
-  - src: ../../assets/projects/elisa/14.jpg
-    alt: { fi: "Kotkan toimisto, pyöreä sohva", en: "Kotka office, a curved sofa" }
-  - src: ../../assets/projects/elisa/15.jpg
-    alt: { fi: "Kotkan toimisto, keittiö", en: "Kotka office, kitchen" }
-  - src: ../../assets/projects/elisa/18.jpg
-    alt: { fi: "Kotkan toimisto, kaksi työsoppea", en: "Kotka office, two work booths" }
 fi:
   title: "Elisa"
   headline: "Muuttuvat työn tekemisen tavat osaksi tilaratkaisua"
@@ -34,24 +27,19 @@ fi:
   result:
     - "Yhteistyössä Elisan kanssa kehitettiin erilaisia vyöhykkeitä sisältävä Elisa Ideal Work –toimitilakonsepti (EIW). Jatkuvasti kehittyvän EIW-konseptin tavoitteena on parantaa henkilöstön tyytyväisyyttä ja tukea prosesseja, jolloin sekä toiminnan tuottavuus että asiakastyytyväisyys paranevat. Nyt tilat tukevat näitä tavoitteita."
     - "Työn sisällön ja prosessien lisäksi suunnitteluvalintojen taustalla vaikutti vahvasti arvomaailma. Yrityksen arvot on kudottu sisään kerroksiin, joissa ne näyttäytyvät teemojen kautta. Teemat näkyvät toiminnassa, jota tilaratkaisut, värit, materiaalit ja korkealaatuiset kalusteet tukevat. Kerrokset on rakennettu tunnelmiltaan hyvin omaleimaisiksi, jotta tilat pysyvät käyttäjilleen kiinnostavina."
-    - "EIW-konsepti jalkautettiin Kotkan toimistoon (350 m², 2018, Kotka): Elisan Kotkan toimiston työkulttuurin ja -käytäntöjen muutos vaati EIW-konseptin mukaista päivitystä. Koska vanhat tilat olivat liian suuret ja hankalasti muutettavissa, päädyttiin muuttamaan kokonaan uusiin tiloihin. Työympäristönsosiaalisen, digitaalisen ja fyysisen ulottuvuuden lisäksi uusissa tiloissa haluttiin korostaa myös paikkakunnan erityispiirteitä."
-    - "Elisan Kotkan toimiston työkulttuurin ja -käytäntöjen muutos vaati EIW-konseptin mukaista päivitystä."
-    - "Elisa Oyj:n Kotkan toimisto jatkaa Elisan Ideal Work -konseptia. EIW-konseptinäkyy elisalaisten työskentelytavoissa ja tilaratkaisuissa, jotka tukevat kohtaamisia sekä Elisan brändi-ilmettä ja arvoja."
   quotes:
     - { text: "Henkilöstömme tyytyväisyys ja palaute tiloista kertovat, että olemme onnistuneet.", who: "Työympäristön kehittämispäällikkö, Elisa Oyj" }
     - { text: "Kohinan tiimin yhteistyö Elisan avainhenkilöiden, rakennuttajakonsultin, TATE-suunnittelijoiden sekä urakoitsijoiden kanssa toimi erinomaisesti.", who: "Jari Salo, toimitilajohtaja, Elisa" }
   roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
-  tags: ["Pääkonttorit ja toimistot", "Pasila", "2016–2018"]
+  tags: ["Pääkonttorit ja toimistot", "Pasila", "2016"]
 en:
   title: "Elisa"
   headline: "New ways of working built into the spaces"
   kicker: "Workplaces · Headquarters and offices"
-  summary: "Elisa’s headquarters in Pasila and its Kotka office, both designed around the Elisa Ideal Work concept."
+  summary: "Elisa’s headquarters in Pasila, designed around the Elisa Ideal Work concept."
   before:
     - "The spaces of Elisa’s headquarters no longer matched the changes in working culture. New ways of working, processes and digitalisation were to become part of the space, and the spaces were to encourage both planned and spontaneous encounters."
   change:
     - "Together with Elisa, Kohina developed the Elisa Ideal Work (EIW) workplace concept with different zones. Its aim is to improve staff satisfaction and support processes, so that both productivity and customer satisfaction improve."
     - "The company’s values are woven into the floors through themes, supported by layouts, colours, materials and high-quality furniture. Each floor has its own atmosphere, so the spaces stay interesting for their users."
-  result:
-    - "Kotka office (350 m², 2018): the EIW concept was taken to Elisa’s new Kotka office. The main theme comes from Kotka’s sea and harbours: meeting rooms are named after harbour areas, and containers became ad hoc meeting spaces with unique fixed furniture."
-  tags: ["Headquarters and offices", "Pasila", "2016–2018"]
+  tags: ["Headquarters and offices", "Pasila", "2016"]

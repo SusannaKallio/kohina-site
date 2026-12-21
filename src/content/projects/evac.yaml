@@ -1,0 +1,47 @@
+# Lähde: kohina.eu/projekti/evac
+order: 60
+year: "2019"
+place: { fi: "Helsinki, Vallila", en: "Helsinki, Vallila" }
+pillars: [workplaces]
+cover: ../../assets/projects/evac_kortti.jpg
+coverAlt: { fi: "Evac, puurimaseinä, messinkivalaisin ja konjakinväriset tuolit", en: "Evac, a slatted wood wall, a brass lamp and cognac chairs" }
+wide: ../../assets/projects/evac/01.jpg
+wideAlt: { fi: "Evacin keittiö ja baaritiski", en: "Evac kitchen and bar counter" }
+gallery:
+  - src: ../../assets/projects/evac/02.jpg
+  - src: ../../assets/projects/evac/03.jpg
+  - src: ../../assets/projects/evac/04.jpg
+  - src: ../../assets/projects/evac/05.jpg
+fi:
+  title: "Evac"
+  headline: "Moderni toimisto, johon on ilo tulla"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Cleantech-ratkaisuita toimittavan Evacin pääkonttorin uudeksi sijainniksi valikoitui NCC:n kehittämä Vallilan Fredriksberg."
+  before:
+    - "Espoon toimiston tilalle kaivattiin modernimmat tilat, jotka kuvastavat yritystä ja siellä työskenteleviä ihmisiä. Koska henkilöstö matkustelee paljon ja toimistolla käy myös vieraita, oli keskeinen sijainti ensiarvoisen tärkeää – haluttiin lähempää keskustaa oleva tukikohta, johon on kiva tulla. Suunnittelussa tuli huomioida visuaalisen ilmeen, toiminnallisuuden ja sijainnin lisäksi työkulttuurin muutos: tavoitteena oli siirtyä kohti joustavampaa työskentelyä omien huoneiden sijaan."
+  change:
+    - "Kohina suunnitteli 430 neliön tiloihin Evacin brändiä kuvaavat tilat. Sisustuskonsepti tukee modernin työn tarpeita."
+    - "Evacilla käy paljon kansainvälisiä vieraita, joten hyvät liikenneyhteydet ja lähipalvelut painoivat tilan valinnassa. Itse tiloista on tullut positiivista palautetta niin Evacin omalta henkilöstöltä kuin vierailta ja asiakkailta."
+    - "Tiloista löytyy avara lounge, kutsuva kahvio, yhteisessä käytössä olevia työhuoneita, avotilan työpisteitä, neuvottelutiloja ja esimerkiksi toivottuja ergonomisia palloistuimia. Skandinaavisen ilmeen täydentävät brändivärien murretut sävyt ja muut kiinnostavat yksityiskohdat esimerkiksi akustisissa pinnoissa."
+  result:
+    - "Raakatilat muokattiin asiakkaan toiveen mukaisiksi kompakteiksi, joustaviksi toimistotiloiksi. Sekä johto että muu henkilöstö sitoutuivat työskentelemään joustavasti avotilassa, työhuoneissa ja muissa tiloissa. Lähtökohtana suunnittelulle toimivat Evacin brändin näköiset, aikaa kestävät suunnitteluvalinnat. Asiakkaat ovat olleet tyytyväisiä ja tiloista on tullut hyvää palautetta."
+    - "Layoutista saatiin joustavaa työskentelyä tukeva toimiva kokonaisuus. Huomioelementeiksi muodostuivat sisääntulon aula eli ”working lounge”, keittiö ja pääneuvotteluhuone, joiden sijoittelussa on hyödynnetty toimiston hienot näköalat. Kiintokalustesuunnittelun avulla keittiöstä saatiin mahdollisimman toimiva kokonaisuus. Toimistossa on lisäksi 12 avotyöpistettä, projektitila sekä 7 työhuonetta, joita käytetään joustavasti riippuen matkustusaikatauluista ja työtehtävän luonteesta."
+    - "Visuaalinen kokonaisuus muodostui skandinaavisen raikkaaksi. Puuta täydentävät vesiteemaiset vihreä ja sininen sekä 3D-mallit laivojen vesijärjestelmistä. Kalusteet ovat pääosin skandinaavisilta brändeiltä, aaltomaisesti muotoillut teippaukset ja akustiikkaseinä täydentävät ilmeen. Toimitiloihin tehtiin lisäksi tulevaisuuden kasvun mahdollistava layout-ehdotus, jota asiakas pystyy itse tarpeen tullen hyödyntämään."
+  roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
+  tags: ["Pääkonttorit ja toimistot", "Vallila", "2019"]
+en:
+  title: "Evac"
+  headline: "A modern office people enjoy coming to"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "Evac, a provider of cleantech solutions, chose NCC’s Fredriksberg development in Vallila as the new location for its headquarters."
+  before:
+    - "A more modern office was needed to replace the Espoo premises, one that reflects the company and its people. As staff travel a lot and the office hosts many visitors, a central location was essential: a base closer to the city centre that people would enjoy coming to. Besides the visual identity, function and location, the design had to support a change in working culture, moving from private rooms towards more flexible working."
+  change:
+    - "Kohina designed spaces that express Evac’s brand. The interior concept supports the needs of modern work."
+    - "The office has a spacious lounge, an inviting café, shared work rooms, open-plan workstations, meeting rooms and, for example, the ergonomic ball seats staff had asked for. Muted shades of the brand colours and details such as the acoustic surfaces complete the Scandinavian look."
+  result:
+    - "The raw space was turned into compact, flexible offices. Management and staff alike committed to working flexibly across the open area, work rooms and other spaces. The design started from timeless choices that look like Evac. Clients have been satisfied and the spaces have received good feedback."
+    - "The entrance “working lounge”, the kitchen and the main meeting room became focal points, placed to make the most of the office’s fine views. The office also has 12 open workstations, a project room and 7 work rooms, used flexibly depending on travel schedules and the nature of the work."
+    - "The overall look is fresh and Scandinavian. Wood is complemented by water-themed green and blue and by 3D models of ships’ water systems. Furniture comes mainly from Scandinavian brands, and wave-shaped graphics and an acoustic wall complete the look. Kohina also prepared a layout for future growth that the client can use when needed."
+  roles: ["Furniture Design", "Concept", "Project Management", "Lead Design", "Interior Architecture", "Workplace Development"]
+  tags: ["Headquarters and offices", "Vallila", "2019"]

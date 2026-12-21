@@ -1,0 +1,43 @@
+# Lähde: kohina.eu/projekti/elisa-2
+order: 34
+year: "2018"
+place: { fi: "Kotka", en: "Kotka" }
+area: "350 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/elisa-kotka/04.jpg
+coverAlt: { fi: "Elisan Kotkan toimisto, kaksi työsoppea", en: "Elisa Kotka office, two work booths" }
+wide: ../../assets/projects/elisa-kotka/02.jpg
+wideAlt: { fi: "Elisan Kotkan toimisto, pyöreä sohva ja ikkunat", en: "Elisa Kotka office, a curved sofa and windows" }
+gallery:
+  - src: ../../assets/projects/elisa-kotka/01.jpg
+    alt: { fi: "Neuvottelusohvat ja lasiseinät", en: "Meeting booths and glass walls" }
+  - src: ../../assets/projects/elisa-kotka/03.jpg
+    alt: { fi: "Keittiö ja biljardipöytä", en: "Kitchen and a pool table" }
+  - src: ../../assets/projects/elisa-kotka/04.jpg
+    alt: { fi: "Kaksi työsoppea", en: "Two work booths" }
+fi:
+  title: "Elisa Kotka"
+  headline: "EIW-konsepti jalkautettiin Kotkan toimistoon"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Elisan Kotkan toimiston työkulttuurin ja -käytäntöjen muutos vaati EIW-konseptin mukaista päivitystä."
+  before:
+    - "Elisan Kotkan toimiston työkulttuurin ja -käytäntöjen muutos vaati EIW-konseptin mukaista päivitystä. Koska vanhat tilat olivat liian suuret ja hankalasti muutettavissa, päädyttiin muuttamaan kokonaan uusiin tiloihin. Työympäristön sosiaalisen, digitaalisen ja fyysisen ulottuvuuden lisäksi uusissa tiloissa haluttiin korostaa myös paikkakunnan erityispiirteitä."
+  change:
+    - "Paikallisuus on otettu suunnittelussa huomioon nostamalla Kotkan meriaiheet ja satamat tilojen pääteemaksi. Esimerkiksi neuvottelu- ja ryhmätyöhuoneet ovat meriteemaisia ja osa niistä on nimetty Kotkan satama-alueiden mukaan. Satamista tutut kontit on myös muutettu uniikilla kiintokalustesuunnittelulla ad hoc -neuvottelutiloiksi."
+  result:
+    - "Elisa Oyj:n Kotkan toimisto jatkaa Elisan Ideal Work -konseptia. EIW-konsepti näkyy elisalaisten työskentelytavoissa ja tilaratkaisuissa, jotka tukevat kohtaamisia sekä Elisan brändi-ilmettä ja arvoja."
+  roles: ["Sisustusarkkitehtuuri", "Työympäristökehitys"]
+  tags: ["Pääkonttorit ja toimistot", "Kotka", "2018"]
+en:
+  title: "Elisa Kotka"
+  headline: "The EIW concept taken to the Kotka office"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "Changes in working culture and practices at Elisa’s Kotka office called for an update in line with the Elisa Ideal Work concept."
+  before:
+    - "Changes in working culture and practices at Elisa’s Kotka office called for an update in line with the Elisa Ideal Work (EIW) concept. As the old premises were too large and hard to adapt, the office moved to entirely new premises. Alongside the social, digital and physical dimensions of the workplace, the new spaces were to highlight local character."
+  change:
+    - "Local character comes through Kotka’s sea and harbours, the main theme of the spaces. Meeting and team rooms have a maritime theme, and some are named after Kotka’s harbour areas. Shipping containers familiar from the harbours became ad hoc meeting spaces with unique fixed furniture."
+  result:
+    - "Elisa’s Kotka office continues the Elisa Ideal Work concept. It shows in how Elisa people work and in spatial solutions that support encounters as well as Elisa’s brand and values."
+  roles: ["Interior Architecture", "Workplace Development"]
+  tags: ["Headquarters and offices", "Kotka", "2018"]

@@ -148,8 +148,8 @@
 /projekti/elisa /tyo/elisa/ 301
 /projekti/elisa-paakonttorin-henkilostoravintola/ /tyo/elisa-henkilostoravintola/ 301
 /projekti/elisa-paakonttorin-henkilostoravintola /tyo/elisa-henkilostoravintola/ 301
-/projekti/elisa-2/ /tyo/elisa/ 301
-/projekti/elisa-2 /tyo/elisa/ 301
+/projekti/elisa-2/ /tyo/elisa-kotka/ 301
+/projekti/elisa-2 /tyo/elisa-kotka/ 301
 /projekti/handelsbanken/ /tyoymparistot/ 301
 /projekti/handelsbanken /tyoymparistot/ 301
 /projekti/detection-technology/ /tyo/detection-technology/ 301
@@ -184,6 +184,8 @@
 /en/project/street-food /en/work/food-port/ 301
 /tyo/street-food/ /tyo/food-port/ 301
 /en/work/street-food/ /en/work/food-port/ 301
+/projekti/evac/ /tyo/evac/ 301
+/projekti/evac /tyo/evac/ 301
 /projekti/cafe-luoto/ /tyo/cafe-luoto/ 301
 /projekti/cafe-luoto /tyo/cafe-luoto/ 301
 /en/project/eng-cafe-luoto/ /en/work/cafe-luoto/ 301
