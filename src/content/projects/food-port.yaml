@@ -5,8 +5,8 @@ year: "2023"
 place: { fi: "Kauppakeskus Redi, Helsinki", en: "Redi shopping centre, Helsinki" }
 area: "3 770 m²"
 pillars: [commercial]
-cover: ../../assets/projects/foodport_tall.jpg
-coverAlt: { fi: "Redin Food Port, aaltoileva katto ja veistokselliset valot", en: "Redi Food Port, a wavy ceiling and sculptural lights" }
+cover: ../../assets/projects/foodport_kortti.jpg
+coverAlt: { fi: "Redin Food Port, aaltoilevan katon lamellit lähikuvassa", en: "Redi Food Port, a close-up of the wavy ceiling slats" }
 gallery:
   - src: ../../assets/projects/food-port/01.jpg
   - src: ../../assets/projects/food-port/02.jpg

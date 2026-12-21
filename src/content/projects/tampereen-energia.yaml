@@ -7,8 +7,8 @@ coverSlide: 1
 year: "2023"
 place: { fi: "Tampere", en: "Tampere" }
 pillars: [workplaces, architecture]
-cover: ../../assets/projects/energia_sisa.jpg
-coverAlt: { fi: "Tampereen Energia, verhoin rajattu neuvottelutila", en: "Tampereen Energia, a meeting space framed by curtains" }
+cover: ../../assets/projects/energia_kortti.jpg
+coverAlt: { fi: "Tampereen Energia, puinen neuvottelupöytä, kaarevat valaisimet ja korkeat ikkunat", en: "Tampereen Energia, a wooden meeting table, curved pendant lights and tall windows" }
 wide: ../../assets/projects/energia_ulko.jpg
 wideAlt: { fi: "Tampereen Energian historiallinen punatiilinen pääkonttori kaarevine ikkunoineen", en: "The historic red-brick headquarters of Tampereen Energia with arched windows" }
 gallery:

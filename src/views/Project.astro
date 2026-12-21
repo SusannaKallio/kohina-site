@@ -27,20 +27,45 @@ const chapters = [
   { n: '3.0', label: s.chapters[2], body: c.result },
 ].filter((x) => x.body.length);
 const q = (x: string) => (fi ? `”${x}”` : `“${x}”`);
+
+// Editorial rhythm: the first quote is pulled into the story, gallery images are set between chapters
+// and the rest flow as alternating full-width landscapes and portrait pairs.
+const pull = c.quotes[0];
+const restQuotes = c.quotes.slice(1);
+type G = (typeof d.gallery)[number];
+const land = (g: G) => g.src.width >= g.src.height * 1.15;
+const alt = (g: G, i: number) => g.alt?.[lang] ?? `${c.title}, ${fi ? 'kuva' : 'photo'} ${i + 1}`;
+const gal = d.gallery.map((g, i) => ({ g, i }));
+const inStory = gal.slice(0, 2);
+const rows: { kind: 'full' | 'pair' | 'single'; items: typeof gal }[] = [];
+let buf: typeof gal = [];
+for (const x of gal.slice(2)) {
+  if (land(x.g)) { if (buf.length) { rows.push({ kind: buf.length === 2 ? 'pair' : 'single', items: buf }); buf = []; } rows.push({ kind: 'full', items: [x] }); }
+  else { buf.push(x); if (buf.length === 2) { rows.push({ kind: 'pair', items: buf }); buf = []; } }
+}
+if (buf.length) rows.push({ kind: 'single', items: buf });
 ---
 <Base lang={lang} title={c.title} description={c.summary} alt={projectUrl(other, project.id)} image={d.wide ?? d.cover} jsonld={[ld]} type="article">
   <article>
-    <header class="g phead"><div class="w">
-      <a class="meta back" href={routes.work[lang]}>← {s.nav.work}</a>
-      <span class="kick">{c.kicker}</span>
-      {d.thenNow && <div class="thennow"><span>{d.thenNow.then[lang]}</span><i /><span>{d.thenNow.now[lang]}</span></div>}
-      <h1 set:html={c.headline ?? c.title} />
-      {c.headline && <p class="name"><span class="caps">{c.title}</span> · {d.place[lang]}</p>}
+    <header class="g opener"><div class="w spread">
+      <div class="otext">
+        <a class="meta back" href={routes.work[lang]}>← {s.nav.work}</a>
+        <span class="kick">{c.kicker}</span>
+        <h1 set:html={c.headline ?? c.title} />
+        <p class="name"><span class="caps">{c.title}</span><span class="dot">·</span>{d.place[lang]}<span class="dot">·</span>{d.year}</p>
+        {d.thenNow && <div class="thennow"><span>{d.thenNow.then[lang]}</span><i /><span>{d.thenNow.now[lang]}</span></div>}
+        <p class="dek">{c.summary}</p>
+      </div>
+      <figure class="ocover">
+        <Image src={d.cover} alt={d.coverAlt[lang]} widths={[600, 900, 1300]} sizes="(max-width:900px) 100vw, 45vw" loading="eager" fetchpriority="high" style={d.coverFocus ? `object-position:${d.coverFocus}` : undefined} />
+      </figure>
     </div></header>
 
-    <div class="g"><div class="w hero">
-      <Image src={d.wide ?? d.cover} alt={(d.wide ? d.wideAlt?.[lang] : undefined) ?? d.coverAlt[lang]} widths={[800, 1400, 2000]} sizes="100vw" loading="eager" fetchpriority="high" class:list={['heroimg', { tall: !d.wide }]} style={(d.wide ? d.wideFocus : d.coverFocus) ? `object-position:${d.wide ? d.wideFocus : d.coverFocus}` : undefined} />
-    </div></div>
+    {d.wide && d.wide.src !== d.cover.src && (
+      <div class="bleed">
+        <Image src={d.wide} alt={d.wideAlt?.[lang] ?? d.coverAlt[lang]} widths={[900, 1600, 2400]} sizes="100vw" style={d.wideFocus ? `object-position:${d.wideFocus}` : undefined} />
+      </div>
+    )}
 
     <div class="g"><div class="w body">
       <aside class="facts">
@@ -54,27 +79,41 @@ const q = (x: string) => (fi ? `”${x}”` : `“${x}”`);
         </dl>
       </aside>
       <div class="story">
-        <p class="dek">{c.summary}</p>
-        {chapters.map((ch) => (
-          <section class="chap">
-            <h2><span>{ch.n}</span>{ch.label}</h2>
-            {ch.body.map((para, k) => <p class:list={{ drop: ch.n === '1.0' && k === 0 }}>{para}</p>)}
-            {ch.n === '3.0' && c.nums.length > 0 && <div class="nums">{c.nums.map((n) => <div><b>{n.value}</b><span>{n.label}</span></div>)}</div>}
-          </section>
+        {chapters.map((ch, k) => (
+          <>
+            <section class="chap">
+              <h2><span>{ch.n}</span>{ch.label}</h2>
+              {ch.body.map((para, j) => <p class:list={{ drop: ch.n === '1.0' && j === 0 }}>{para}</p>)}
+              {ch.n === '3.0' && c.nums.length > 0 && <div class="nums">{c.nums.map((n) => <div><b>{n.value}</b><span>{n.label}</span></div>)}</div>}
+            </section>
+            {k === 0 && inStory[0] && (
+              <figure class="inset"><Image src={inStory[0].g.src} alt={alt(inStory[0].g, inStory[0].i)} widths={[600, 900, 1300]} sizes="(max-width:900px) 100vw, 60vw" /></figure>
+            )}
+            {k === 1 && pull && (
+              <figure class="pull"><blockquote>{q(pull.text)}</blockquote><figcaption>{pull.who}</figcaption></figure>
+            )}
+            {k === 1 && inStory[1] && (
+              <figure class="inset offset"><Image src={inStory[1].g.src} alt={alt(inStory[1].g, inStory[1].i)} widths={[600, 900, 1300]} sizes="(max-width:900px) 100vw, 45vw" /></figure>
+            )}
+          </>
         ))}
       </div>
     </div></div>
 
-    {d.gallery.length > 0 && (
+    {rows.length > 0 && (
       <div class="g"><div class="w gal">
-        {d.gallery.map((g, i) => <Image src={g.src} alt={g.alt?.[lang] ?? `${c.title}, ${fi ? 'kuva' : 'photo'} ${i + 1}`} widths={[600, 900, 1200]} sizes="(max-width:800px) 100vw, 50vw" />)}
+        {rows.map((r) => (
+          <div class:list={['row', r.kind]}>
+            {r.items.map((x) => <Image src={x.g.src} alt={alt(x.g, x.i)} widths={r.kind === 'full' ? [900, 1600, 2200] : [600, 900, 1200]} sizes={r.kind === 'full' ? '100vw' : '(max-width:800px) 100vw, 50vw'} />)}
+          </div>
+        ))}
       </div></div>
     )}
 
-    {c.quotes.length > 0 && (
+    {restQuotes.length > 0 && (
       <section class="g voice sec"><div class="w">
         <h2 class="lab"><span>4.0</span>{s.chapters[3]}</h2>
-        <div>{c.quotes.map((x) => <figure><blockquote>{q(x.text)}</blockquote><figcaption>{x.who}</figcaption></figure>)}</div>
+        <div>{restQuotes.map((x) => <figure><blockquote>{q(x.text)}</blockquote><figcaption>{x.who}</figcaption></figure>)}</div>
       </div></section>
     )}
 
@@ -85,51 +124,72 @@ const q = (x: string) => (fi ? `”${x}”` : `“${x}”`);
       </div></section>
     )}
 
-    <nav class="g nextp" aria-label={s.next}><a class="w" href={projectUrl(lang, next.id)}>
-      <span class="kick">{s.next}</span>
-      <span class="nt">{next.data[lang].title}</span>
+    <nav class="g nextp" aria-label={s.next}><a class="w nextin" href={projectUrl(lang, next.id)}>
+      <div><span class="kick">{s.next}</span><span class="nt">{next.data[lang].title}</span><span class="np">{next.data.place[lang]} · {next.data.year}</span></div>
+      <Image src={next.data.cover} alt="" widths={[400, 700]} sizes="(max-width:700px) 40vw, 280px" />
     </a></nav>
   </article>
   <Cta lang={lang} />
 </Base>
 <style>
-  .phead{padding-block:clamp(28px,4vw,56px) clamp(28px,3vw,44px)}
-  .back{display:inline-flex;min-height:44px;align-items:center;margin-bottom:clamp(20px,3vw,40px)}
+  .opener{padding-block:clamp(20px,3vw,40px) clamp(40px,6vw,96px)}
+  .spread{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,110px);align-items:end}
+  @media(max-width:900px){.spread{grid-template-columns:1fr}}
+  .back{display:inline-flex;min-height:44px;align-items:center;margin-bottom:clamp(28px,6vw,120px)}
   .back:hover{color:var(--accent)}
-  h1{font-size:clamp(42px,6.4vw,96px);max-width:18ch;margin-top:10px}
-  .thennow{max-width:420px}
-  .name{margin-top:18px;color:var(--muted);font-size:15px}
-  .hero :global(.heroimg){width:100%;height:min(80vh,900px);object-fit:cover}
-  .hero :global(.heroimg.tall){height:auto;max-height:90vh;aspect-ratio:4/5;width:auto;max-width:100%}
-  .body{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px);padding-block:clamp(48px,6vw,96px)}
+  h1{font-size:clamp(40px,5.6vw,88px);max-width:14ch;margin-top:12px;line-height:1.02}
+  .name{margin-top:22px;color:var(--muted);font-size:14px}
+  .name .caps{color:var(--ink)}
+  .dot{margin-inline:10px;color:var(--line)}
+  .thennow{max-width:380px;margin-top:22px}
+  .dek{margin-top:clamp(28px,3.4vw,48px);font:var(--display-weight) italic clamp(20px,1.8vw,26px)/1.4 var(--font-display);max-width:32ch;border-top:1px solid var(--line);padding-top:22px}
+  .ocover{margin:0}
+  .ocover :global(img){width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+  .bleed :global(img){display:block;width:100%;height:min(86vh,980px);object-fit:cover}
+  .body{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(28px,6vw,110px);padding-block:clamp(56px,7vw,120px)}
   @media(max-width:900px){.body{grid-template-columns:1fr}}
+  .story{max-width:760px}
   .facts dl{margin:0;border-top:1px solid var(--line);font-size:14px}
   .facts dt{color:var(--muted);font:400 11.5px var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;padding-top:14px}
   .facts dd{margin:4px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line)}
   .facts dd span{display:block}
   @media(min-width:901px){.facts{position:sticky;top:24px;align-self:start}}
-  .dek{margin-bottom:clamp(32px,4vw,56px)}
-  .chap{border-top:1px solid var(--line);padding-top:22px;margin-bottom:clamp(32px,4vw,56px)}
+  .chap{border-top:1px solid var(--line);padding-top:22px;margin-bottom:clamp(40px,5vw,72px)}
   .chap h2,.lab{font:400 12px/1.4 var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--accent);margin-bottom:18px}
   .chap h2 span,.lab span{margin-right:14px}
-  .chap p{font-size:18px}
-  .gal{columns:2 340px;column-gap:clamp(16px,2vw,28px);padding-bottom:clamp(48px,6vw,96px)}
-  .gal :global(img){width:100%;height:auto;margin-bottom:clamp(16px,2vw,28px);break-inside:avoid}
+  .chap p{font-size:18px;line-height:1.7}
+  .inset{margin:0 0 clamp(48px,6vw,96px)}
+  .inset :global(img){width:100%;height:auto}
+  .inset.offset{width:72%;margin-left:auto}
+  @media(max-width:700px){.inset.offset{width:100%}}
+  .pull{margin:clamp(8px,2vw,24px) 0 clamp(48px,6vw,96px);padding-left:clamp(0px,4vw,64px)}
+  .pull blockquote{font:var(--display-weight) italic clamp(30px,3.6vw,54px)/1.12 var(--font-display);color:var(--forest)}
+  .pull figcaption{margin-top:20px;font:400 12px var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--muted)}
+  .gal{padding-bottom:clamp(56px,7vw,120px);display:grid;gap:clamp(16px,2.4vw,36px)}
+  .row :global(img){display:block;width:100%;height:auto}
+  .row.full :global(img){max-height:90vh;object-fit:cover}
+  .row.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,36px);align-items:start}
+  .row.pair :global(img:nth-child(2)){margin-top:clamp(40px,8vw,140px)}
+  .row.single{width:min(560px,100%);margin-inline:auto}
+  @media(max-width:700px){.row.pair{grid-template-columns:1fr}.row.pair :global(img:nth-child(2)){margin-top:0}}
   .voice{background:var(--forest);color:var(--paper)}
-  .voice .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px)}
+  .voice .w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(28px,6vw,110px)}
   @media(max-width:900px){.voice .w{grid-template-columns:1fr}}
   .voice .lab{color:var(--on-dark-muted)}
-  figure{margin:0 0 clamp(32px,4vw,56px)}
-  figure:last-child{margin-bottom:0}
-  blockquote{font-style:italic;font-size:clamp(28px,3.2vw,46px);line-height:1.14}
-  figcaption{color:var(--on-dark-muted);font-size:13px;margin-top:18px}
+  .voice figure{margin:0 0 clamp(32px,4vw,56px)}
+  .voice figure:last-child{margin-bottom:0}
+  .voice blockquote{font-style:italic;font-size:clamp(28px,3.2vw,46px);line-height:1.14}
+  .voice figcaption{color:var(--on-dark-muted);font-size:13px;margin-top:18px}
   .ins{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,5vw,80px);align-items:end}
   @media(max-width:900px){.ins{grid-template-columns:1fr}}
   .insight{font:var(--display-weight) clamp(28px,3.2vw,46px)/1.15 var(--font-display);max-width:24ch;margin:0}
   .credits{list-style:none;padding:0;margin:0;font-size:13px;color:var(--muted)}
   .credits li{padding:8px 0;border-top:1px solid var(--line)}
   .nextp{border-top:1px solid var(--line)}
-  .nextp a{display:block;padding-block:clamp(40px,6vw,80px)}
+  .nextin{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-block:clamp(40px,6vw,80px)}
+  .nextin div{display:grid;gap:10px}
+  .nextin :global(img){width:clamp(120px,20vw,280px);height:auto;aspect-ratio:3/4;object-fit:cover}
   .nt{font:400 clamp(26px,3.4vw,48px)/1.1 var(--font-caps);letter-spacing:.12em;text-transform:uppercase}
+  .np{color:var(--muted);font-size:14px}
   .nextp a:hover .nt{color:var(--accent)}
 </style>

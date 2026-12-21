@@ -4,7 +4,7 @@ year: "2023"
 place: { fi: "Töölö, Helsinki", en: "Töölö, Helsinki" }
 area: "50 m²"
 pillars: [commercial]
-cover: ../../assets/projects/fro.jpg
+cover: ../../assets/projects/fro_kortti.jpg
 coverAlt: { fi: "Studio Frö, leikkokukkia kivitasolla ja vaaleanpunainen seinä", en: "Studio Frö, cut flowers on a stone counter against a pink wall" }
 gallery:
   - src: ../../assets/projects/studio-fro/01.jpg

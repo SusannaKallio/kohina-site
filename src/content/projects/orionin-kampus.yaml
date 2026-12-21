@@ -4,7 +4,7 @@ year: "2020"
 place: { fi: "Niittykumpu, Espoo", en: "Niittykumpu, Espoo" }
 area: "620 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/orion.jpg
+cover: ../../assets/projects/orion_kortti.jpg
 coverAlt: { fi: "Orionin kampus, puiset kaarevat työtilat ja terrakotan sävyiset rahit", en: "Orion campus, wooden arched work booths and terracotta poufs" }
 gallery:
   - src: ../../assets/projects/orionin-kampus/01.jpg

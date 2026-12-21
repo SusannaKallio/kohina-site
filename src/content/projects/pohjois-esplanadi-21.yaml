@@ -4,7 +4,7 @@ year: "2020"
 place: { fi: "Pohjoisesplanadi, Helsinki", en: "Pohjoisesplanadi, Helsinki" }
 area: "2 450 m²"
 pillars: [architecture]
-cover: ../../assets/projects/pe21.jpg
+cover: ../../assets/projects/pe21_kortti.jpg
 coverAlt: { fi: "Cavoniuksen talon uudistettu porrashuone, musta kaide ja pallovalaisin", en: "The renovated staircase of the Cavonius house, a black railing and globe lamp" }
 thenNow:
   then: { fi: "1819", en: "1819" }

@@ -6,7 +6,7 @@ year: "2021"
 place: { fi: "Unioninkatu, Helsinki", en: "Unioninkatu, Helsinki" }
 area: "500 m²"
 pillars: [workplaces]
-cover: ../../assets/projects/ilmatar.jpg
+cover: ../../assets/projects/ilmatar_kortti.jpg
 coverAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }
 wide: ../../assets/projects/ilmatar_wide.jpg
 wideAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }

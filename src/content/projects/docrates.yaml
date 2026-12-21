@@ -4,8 +4,8 @@ featured: false
 year: "2023"
 place: { fi: "Jätkäsaari, Helsinki", en: "Jätkäsaari, Helsinki" }
 pillars: [workplaces]
-cover: ../../assets/projects/docrates.jpg
-coverAlt: { fi: "Docrates Syöpäsairaala, vastaanottohuone, puupaneeliseinä ja pehmeä verho", en: "Docrates Cancer Center, a consultation room with a wood-panelled wall and soft curtain" }
+cover: ../../assets/projects/docrates_kortti.jpg
+coverAlt: { fi: "Docrates Syöpäsairaala, toimenpidehuone vaalein puupinnoin ja pehmein verhoin", en: "Docrates Cancer Center, a procedure room with light wood and soft curtains" }
 gallery:
   - src: ../../assets/projects/docrates/01.jpg
   - src: ../../assets/projects/docrates/02.jpg
