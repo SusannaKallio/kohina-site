@@ -11,7 +11,7 @@ export const GET: APIRoute = async ({ site }) => {
   const lines = [
     `# ${brand.legalName}`,
     '',
-    `> ${brand.name} is an architecture and interior architecture studio in Helsinki, Finland, founded in ${brand.founded} by architect ${brand.founder.name} (${brand.founder.titles.en}). Focus: workplaces, commercial spaces (retail, showrooms, hotels, restaurants), and architecture and principal design for existing and historic buildings (adaptive reuse).`,
+    `> ${brand.name} is an architecture and interior architecture studio in Helsinki, Finland, founded in ${brand.founded} by architect ${brand.founder.name} (${brand.founder.titles.en}). Focus: workplaces, retail and hospitality (shops, showrooms, hotels, restaurants), and architecture and principal design for existing and historic buildings (adaptive reuse).`,
     '',
     `Contact: ${brand.email}, ${brand.phone}, ${brand.address.street}, ${brand.address.postalCode} ${brand.address.city}.`,
     '',
@@ -21,7 +21,7 @@ export const GET: APIRoute = async ({ site }) => {
     '## Pages',
     `- [Work](${base}${routes.work.en}): reference stories`,
     `- [Workplaces](${base}${routes.workplaces.en})`,
-    `- [Commercial spaces](${base}${routes.commercial.en})`,
+    `- [Retail & Hospitality: shops, showrooms, hotels and restaurants](${base}${routes.commercial.en})`,
     `- [Architecture and principal design](${base}${routes.architecture.en})`,
     `- [Approach and sustainability](${base}${routes.approach.en})`,
     `- [Studio](${base}${routes.studio.en})`,

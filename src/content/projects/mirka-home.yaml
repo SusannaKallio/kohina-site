@@ -20,7 +20,7 @@ gallery:
 fi:
   title: "Mirka Home"
   headline: "Henkilöstöravintola, kahvila, kokouskeskus, aula ja showroom"
-  kicker: "Kaupalliset tilat · Hospitality"
+  kicker: "Liiketilat ja hospitality · Hospitality"
   summary: "Kohinalla syntyi ajatus puistosta, jonka äärellä työntekijät voivat virkistyä ja lounastaa."
   before:
     - "Mirkan pääkonttori ja tehdas sijaitsee Jepualla, lähellä Vaasaa. Rakennukseen oli suunniteltu paikka henkilöstöravintolalle ja sen yhteyteen rakennettavalle kokouskeskukselle."
@@ -38,7 +38,7 @@ fi:
 en:
   title: "Mirka Home"
   headline: "Staff restaurant, café, meeting centre, lobby and showroom"
-  kicker: "Commercial spaces · Hospitality"
+  kicker: "Retail & Hospitality · Hospitality"
   summary: "A home base for Mirka’s staff at its headquarters and factory in Jepua: a restaurant world built around the idea of a park."
   before:
     - "Mirka’s headquarters and factory are in Jepua, near Vaasa. The building had space reserved for a staff restaurant and a meeting centre."

@@ -1,4 +1,8 @@
 # Old kohina.eu (WordPress) addresses -> new site. 301 = permanent, keeps search visibility.
+/kaupalliset-tilat/ /liiketilat-ja-hospitality/ 301
+/kaupalliset-tilat /liiketilat-ja-hospitality/ 301
+/en/commercial/ /en/retail-hospitality/ 301
+/en/commercial /en/retail-hospitality/ 301
 # Specific rules first; the first matching rule wins.
 /projektit/ /tyo/ 301
 /projektit /tyo/ 301
@@ -22,16 +26,16 @@
 /yhteystiedot /yhteys/ 301
 /lataa-opas/ /yhteys/ 301
 /lataa-opas /yhteys/ 301
-/liiketilat/ /kaupalliset-tilat/ 301
-/liiketilat /kaupalliset-tilat/ 301
-/showroom/ /kaupalliset-tilat/ 301
-/showroom /kaupalliset-tilat/ 301
-/kahvilat-ja-ravintolat/ /kaupalliset-tilat/ 301
-/kahvilat-ja-ravintolat /kaupalliset-tilat/ 301
-/en/showroomseng/ /en/commercial/ 301
-/en/showroomseng /en/commercial/ 301
-/en/cafes-and-restaurants/ /en/commercial/ 301
-/en/cafes-and-restaurants /en/commercial/ 301
+/liiketilat/ /liiketilat-ja-hospitality/ 301
+/liiketilat /liiketilat-ja-hospitality/ 301
+/showroom/ /liiketilat-ja-hospitality/ 301
+/showroom /liiketilat-ja-hospitality/ 301
+/kahvilat-ja-ravintolat/ /liiketilat-ja-hospitality/ 301
+/kahvilat-ja-ravintolat /liiketilat-ja-hospitality/ 301
+/en/showroomseng/ /en/retail-hospitality/ 301
+/en/showroomseng /en/retail-hospitality/ 301
+/en/cafes-and-restaurants/ /en/retail-hospitality/ 301
+/en/cafes-and-restaurants /en/retail-hospitality/ 301
 /kiinteistokehitys/ /arkkitehtuuri/ 301
 /kiinteistokehitys /arkkitehtuuri/ 301
 /en/real-estate-development/ /en/architecture/ 301

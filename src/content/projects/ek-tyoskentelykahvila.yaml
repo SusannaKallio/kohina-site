@@ -16,7 +16,7 @@ gallery:
 fi:
   title: "Elinkeinoelämän Keskusliitto"
   headline: "Kotoisa työskentelykahvila"
-  kicker: "Kaupalliset tilat · Hospitality"
+  kicker: "Liiketilat ja hospitality · Hospitality"
   summary: "Elinkeinoelämän keskusliiton kahvila palvelee monipuolisesti tilojen kaikkia vuokralaisia."
   before:
     - "Työskentelykahvilasta haluttiin samassa kerroksessa toimivien vuokralaisten monipuolinen, kotoisa työympäristö ja kohtaamispaikka."
@@ -30,7 +30,7 @@ fi:
 en:
   title: "Confederation of Finnish Industries"
   headline: "A homely working café"
-  kicker: "Commercial spaces · Hospitality"
+  kicker: "Retail & Hospitality · Hospitality"
   summary: "The café of the Confederation of Finnish Industries serves all the tenants on the floor: coffee, meetings and contacts."
   before:
     - "The working café was meant to be a versatile, homely workplace and meeting place for the tenants on the same floor."

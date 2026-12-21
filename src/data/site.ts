@@ -48,8 +48,8 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     image: foodport,
     alt: { fi: 'Redin Food Port, aaltoileva katto', en: 'Redi Food Port, the wavy ceiling' },
     fi: {
-      title: 'Kaupalliset <em>tilat</em>',
-      promise: 'Tiloja, jotka houkuttelevat asiakkaita ja vauhdittavat liiketoimintaa.',
+      title: 'Liiketilat ja <em>hospitality</em>',
+      promise: 'Tilat, joihin asiakkaat haluavat palata, ja jotka vauhdittavat liiketoimintaa.',
       text: 'Suunnittelemme tiloja, jotka toimivat kaupallisesti ja teknisesti ja erottuvat kilpailijoista. Huomioimme asiakasvirrat, myymäläratkaisut ja tilan tehokkuuden. Olemme saaneet erityistä kiitosta akustiikka- ja valaistussuunnittelustamme, jotka luovat tunnelman ja parantavat asiakaskokemusta.',
       subs: [
         ['Liiketilat ja myymälät', 'Myyntiä tukevat ja erottuvat konseptit.'],
@@ -59,8 +59,8 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
       description: 'Liiketilat, showroomit sekä hotellit ja ravintolat, jotka houkuttelevat asiakkaita ja tukevat myyntiä. Valaistus ja akustiikka suunnitellaan huolella. Kohina, Helsinki.',
     },
     en: {
-      title: 'Commercial <em>spaces</em>',
-      promise: 'Spaces that attract customers and accelerate business.',
+      title: 'Retail & <em>Hospitality</em>',
+      promise: 'Spaces customers want to return to, and that accelerate business.',
       text: 'We design spaces that work commercially and technically and stand out from the competition. We take customer flows, retail solutions and space efficiency into account. Our acoustic and lighting design has received special praise for creating atmosphere and improving the customer experience.',
       subs: [
         ['Retail and shops', 'Distinctive concepts that support sales.'],
