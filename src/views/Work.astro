@@ -35,11 +35,14 @@ const archive = (await getCollection('archive')).sort((a, b) => a.data.order - b
 <script>
   const btns = [...document.querySelectorAll<HTMLButtonElement>('.filters button')];
   const cards = [...document.querySelectorAll<HTMLElement>('.grid .card')];
-  btns.forEach((b) => b.addEventListener('click', () => {
-    const f = b.dataset.f!;
-    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  const apply = (f: string, push = true) => {
+    btns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.f === f)));
     cards.forEach((c) => { c.hidden = f !== 'all' && !(c.dataset.pillars ?? '').split(' ').includes(f); });
-  }));
+    if (push) history.replaceState(null, '', f === 'all' ? location.pathname : `?f=${f}`);
+  };
+  btns.forEach((b) => b.addEventListener('click', () => apply(b.dataset.f!)));
+  const start = new URLSearchParams(location.search).get('f');
+  if (start && btns.some((b) => b.dataset.f === start)) apply(start, false);
 </script>
 <style>
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(28px,4vw,48px)}
