@@ -4,8 +4,8 @@ year: "2021"
 place: { fi: "Jepua", en: "Jepua" }
 area: "500 m²"
 pillars: [commercial]
-cover: ../../assets/projects/mirka-home/03.jpg
-coverAlt: { fi: "Mirka Home, puurimaseinä ja ruokailupöydät", en: "Mirka Home, a wooden slatted wall and dining tables" }
+cover: ../../assets/projects/mirka-home/02.jpg
+coverAlt: { fi: "Mirka Home ylhäältä: puiset pöydät, viherkasvit ja puurimaseinät", en: "Mirka Home from above: wooden tables, plants and slatted walls" }
 wide: ../../assets/projects/mirka-home/01.jpg
 wideAlt: { fi: "Mirka Home, avauskuva", en: "Mirka Home, opening image" }
 gallery:
