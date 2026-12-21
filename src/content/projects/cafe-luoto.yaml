@@ -4,16 +4,15 @@ year: "2022"
 place: { fi: "Suomi", en: "Finland" }
 area: "200 m²"
 pillars: [commercial]
-cover: ../../assets/projects/cafe-luoto/03.jpg
-coverAlt: { fi: "Cafe Luoto, kasveja, puuta ja valokyltti", en: "Cafe Luoto, plants, wood and a light sign" }
-wide: ../../assets/projects/cafe-luoto/01.jpg
-wideAlt: { fi: "Cafe Luoto, avauskuva", en: "Cafe Luoto, opening image" }
+cover: ../../assets/projects/cafe-luoto/04.jpg
+coverAlt: { fi: "Cafe Luoto, viherkasvit, tammipöytä ja kahvilatiski", en: "Cafe Luoto, plants, an oak table and the café counter" }
+wide: ../../assets/projects/cafe-luoto/06.jpg
+wideAlt: { fi: "Cafe Luoto, vaaleat nojatuolit ja ikkunaseinä", en: "Cafe Luoto, pale armchairs and a window wall" }
 gallery:
+  - src: ../../assets/projects/cafe-luoto/01.jpg
   - src: ../../assets/projects/cafe-luoto/02.jpg
   - src: ../../assets/projects/cafe-luoto/03.jpg
-  - src: ../../assets/projects/cafe-luoto/04.jpg
   - src: ../../assets/projects/cafe-luoto/05.jpg
-  - src: ../../assets/projects/cafe-luoto/06.jpg
 fi:
   title: "Cafe Luoto"
   headline: "Asiakkaat ovat löytäneet kutsuvan kahvilan organisaation kampuksen sydämessä"
