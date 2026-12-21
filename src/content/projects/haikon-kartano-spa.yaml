@@ -5,8 +5,8 @@ place: { fi: "Porvoo", en: "Porvoo" }
 pillars: [architecture, commercial]
 cover: ../../assets/projects/haikko_kortti.jpg
 coverAlt: { fi: "Haikon Kartanon valkoinen julkisivu puiston keskellä", en: "The white facade of Haikko Manor in its park" }
+wide: ../../assets/projects/haikon-kartano-spa/01.jpg
 gallery:
-  - src: ../../assets/projects/haikon-kartano-spa/01.jpg
   - src: ../../assets/projects/haikon-kartano-spa/02.jpg
   - src: ../../assets/projects/haikon-kartano-spa/03.jpg
   - src: ../../assets/projects/haikon-kartano-spa/04.jpg

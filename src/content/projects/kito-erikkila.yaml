@@ -1,0 +1,65 @@
+# Lähde: kohina.eu/projekti/kito-erikkila
+order: 21
+year: "2022"
+place: { fi: "Masala, Kirkkonummi", en: "Masala, Kirkkonummi" }
+pillars: [workplaces]
+cover: ../../assets/projects/kito-erikkila_kortti.jpg
+coverAlt: { fi: "Kito Erikkilä", en: "Kito Erikkilä" }
+wide: ../../assets/projects/kito-erikkila/01.jpg
+wideAlt: { fi: "Kito Erikkilä, avauskuva", en: "Kito Erikkilä, opening image" }
+gallery:
+  - src: ../../assets/projects/kito-erikkila/02.jpg
+  - src: ../../assets/projects/kito-erikkila/03.jpg
+  - src: ../../assets/projects/kito-erikkila/04.jpg
+  - src: ../../assets/projects/kito-erikkila/05.jpg
+  - src: ../../assets/projects/kito-erikkila/06.jpg
+  - src: ../../assets/projects/kito-erikkila/07.jpg
+  - src: ../../assets/projects/kito-erikkila/08.jpg
+fi:
+  title: "Kito Erikkilä"
+  headline: "Yrityksen toimiala ja tarina suunnittelun suuntaviivoja määrittelevänä tekijänä"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Kito Erikkila valmistaa ergonomisia kevytnosturijärjestelmiä, kääntö- ja pukkinostureita."
+  before:
+    - "Kun oli aika suunnitella Kito Erikkilän toimitilat, oli tarve kumppanille, joka voisi muokata tiloista yrityskulttuurin tukipilarin ja samalla luoda viihtyisän ympäristön. Tässä kohtaa projektin arkkitehti suositteli suunnittelutoimisto Kohinaa."
+    - "Yksi projektin kulmakivistä oli yrityksen toimiala ja tausta. Tuotanto ja toimistotilat sijaitsevat samassa paikassa, mikä asetti omat haasteensa suunnittelulle. Kohina tarttui tähän haasteeseen määrätietoisesti ja kysyi oikeita kysymyksiä:"
+    - "1. Asiakaspolku: Kuinka asiakas saapuu yrityksen tiloihin? Onko tilojen tunnelma sellainen, joka tukee yrityksen brändiä? Kohina pohti, miten tiloista saataisiin houkuttelevia ja mieltä lämmittäviä."
+    - "2. Taukotilat: Miten taukotilat vaikuttavat yrityskulttuuriin? Minkälaista toimintaa niissä halutaan lisätä? Kohina ideoi tiloja, jotka edistävät henkilöstön hyvinvointia ja tukevat yrityksen tavoitteita."
+    - "Tilojen suunnittelu ei ole pelkkää estetiikkaa, vaan se voi vaikuttaa suoraan työtehoon ja työntekijöiden viihtyvyyteen."
+  change:
+    - "positiivista että kun emoyhtiö tulevaisuudessa uusii omat tilansa niin he haluavat kopioida koska on niin hienoa jälkeä!”"
+    - "Kito Erikkila valmistaa ergonomisia kevytnosturijärjestelmiä, kääntö- ja pukkinostureita. Yritys edustaa laatua, innovaatiota ja osaamista ja on osa maailmanlaajuista KITO-konsernia."
+    - "Päätoimisto ja tehdas sijaitsevat Kirkkonummen Masalassa, jossa kaikki Prosystem-nosturit suunnitellaan ja valmistetaan."
+    - "Sisustusarkkitehtonisissa ratkaisuissa haluttiin heijastaa samaa laatua, innovaatiota ja osaamista, mistä yritys tunnetaan ja tunnistetaan."
+    - "Toimitiloissa tuotiin esille sekä toimialan erityispiirteet että yrityksen japanilainen tausta."
+    - "lähtökohta oli brändin visualisoimisessa, ja tärkeimmät asiat, jotka kertovat yrityksestä heti ovesta sisään astuttaessa, suunniteltiin huolella. Laadukkaasti toteutettujen ratkaisujen avulla vastataan brändin imagoon ja toivotetaan tilojen käyttäjät tervetulleeksi tarinaan."
+  result:
+    - "Projektin edetessä Kohina toi tiloihin lisää brändi-ilmeestä nousevaa visuaalista ilmettä, samalla säilyttäen tyylikkyyden ja eleganssin. Kito Erikkilän toimitila suunniteltiin paikaksi, joka kertoo yrityksen tarinaa ja toimialaa heti kun astutaan ovesta sisään."
+    - "Kohinan työssä suurin hyöty oli, että syntyi tyylikäs ja toimiva kokonaisuus. Aula ja neuvotteluhuoneet toivottavat vieraat tervetulleiksi ensiluokkaisella tunnelmalla."
+    - "Tällä tilaprojektilla luotiin pohjaa tulevaisuuden työnteolle. Toimitilojen suunnittelu on enemmän kuin pelkkää sisustusta – se on mahdollisuus muokata yrityskulttuuria ja edistää hyvinvointia."
+    - "Kohina auttoi Kito Erikkilää luomaan tilat, jotka puhuvat heidän tarinaansa ja tavoitteitaan."
+  roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri"]
+  tags: ["Pääkonttorit ja toimistot", "Kirkkonummi", "2022"]
+en:
+  title: "Kito Erikkilä"
+  headline: "The company’s industry and story as a factor determining design guidelines"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "Kito Erikkilä manufactures ergonomic light crane systems, slewing and gantry cranes."
+  before:
+    - "When it was time to design Kito Erikkilä’s premises, there was a need for a partner who could transform the spaces into a pillar of the company culture while creating a comfortable environment. At this point, the project’s architect recommended the design agency Kohina."
+    - "One of the cornerstones of the project was the company’s industry and background. Production and office spaces were located in the same place, which posed its own challenges for the design. Kohina took on this challenge purposefully and asked the right questions:"
+    - "Customer Journey: How does the customer arrive at the company’s premises? Is the atmosphere of the spaces supportive of the company’s brand? Kohina contemplated how to make the spaces attractive and emotionally appealing."
+    - "Break Areas: How do break areas affect the corporate culture? What kind of activities should be encouraged in these areas? Kohina conceptualized spaces that promote employee well-being and align with the company’s goals."
+    - "Nature of Work: What is unique about employees’ job roles? Is there anything in their daily work that should be considered in space planning? Space design is not just about aesthetics; it can directly impact productivity and employee satisfaction."
+  change:
+    - "Kito Erikkilä manufactures ergonomic light crane systems, slewing and gantry cranes. The company represents quality, innovation and know-how and is part of the global KITO Group."
+    - "The head office and factory are located in Kirkkonummi Masala, where all Prosystem cranes are designed and manufactured."
+    - "The interior architectural solutions wanted to reflect the same quality, innovation and know-how that the company is and is known for."
+    - "The premises highlighted both the specific characteristics of the industry and the company’s Japanese background."
+    - "The starting point for interior design choices was in visualizing the brand, and the key elements that convey the company’s identity right upon entering were carefully designed. Through well-executed solutions, we meet the brand’s image and warmly welcome space users into the story"
+  result:
+    - "As the project progressed, Kohina added more visual elements derived from the brand identity to the spaces while maintaining elegance and sophistication. Kito Erikkilä’s office space was designed to be a place that immediately communicates the company’s story and industry when you step through the door."
+    - "The greatest benefit of Kohina’s work was the creation of a stylish and functional overall environment. The lobby and meeting rooms welcome guests with a first-class ambiance."
+    - "With this space project, the foundation was laid for future work. Office space design is more than just interior decoration – it is an opportunity to shape company culture and promote well-being. Kohina helped Kito Erikkilä create spaces that speak their story and goals."
+  roles: ["Furniture design", "Concept", "Project Management", "Interior architecture"]
+  tags: ["Headquarters and offices", "Kirkkonummi", "2022"]

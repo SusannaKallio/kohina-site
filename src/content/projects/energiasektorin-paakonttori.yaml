@@ -1,0 +1,66 @@
+# Lähde: kohina.eu/projekti/energiasektorin-paakonttori
+order: 24
+year: "2022"
+place: { fi: "Länsi-Suomi", en: "Western Finland" }
+area: "5000 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/energiasektorin-paakonttori_kortti.jpg
+coverAlt: { fi: "Energiasektorin pääkonttori", en: "Energy sector headquarters" }
+wide: ../../assets/projects/energiasektorin-paakonttori/01.jpg
+wideAlt: { fi: "Energiasektorin pääkonttori, avauskuva", en: "Energy sector headquarters, opening image" }
+gallery:
+  - src: ../../assets/projects/energiasektorin-paakonttori/02.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/03.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/04.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/05.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/06.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/07.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/08.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/09.jpg
+  - src: ../../assets/projects/energiasektorin-paakonttori/10.jpg
+fi:
+  title: "Energiasektorin pääkonttori"
+  headline: "Yhteinen tahtotila ja johdon tavoitteet onnistuneen työympäristöprojektin avaimina"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Toimialan henkeen sopiva rouhea tunnelma syntyi Kohinan kohteeseen suunnittelemilla tila tilassa-elementeillä ja jättämällä näkyviin talotekniset installaatiot."
+  before:
+    - "Asiakkaan työympäristöprojekti oli käynnistynyt jo vuotta aikaisemmin. Kuluneen vuoden aikana eri toimijat olivat tehneet selvityksiä ja kartoituksia, mutta johdon tahtotilan kiteyttäminen ja projektisuunnitelman rakentaminen olivat jääneet tekemättä. Kohinan ensimmäinen tehtävä olikin koota aikaisemmin tuotetusta materiaalista selkeä esitys, jonka avulla johdon työpajassa käytiin tavoitekeskustelu, josta saatiin projektille yhteinen päämäärä. Sen jälkeen laadittiin projektisuunnitelma, jossa esiteltiin askeleet työympäristön uudistamiseen organisaation eri tasoja osallistamalla."
+    - "Organisaatiossa haluttiin mahdollistaa vaihtuvissa projektitiimeissä toimiminen. Toimintatapa oli jo olemassa organisaation sisällä – työntekijät työskentelivät tiimeissä projekteissa tai vuosikellon mukaisesti, mutta istuivat linjaorganisaationsa mukaisesti rakennuksen eri kerroksissa ja siivissä. Edelleen jäivät käyttöön myös kotipesät ja niiden melko kiinteät istumapaikat."
+    - "Projektin onnistumisen kannalta oli tärkeää löytää alussa johdon yhteinen tahtotila – tässäkin projektissa oli mukana työntekijöitä eri puolilta organisaatiota, ja työntekijöiden tehtävät poikkeavat huomattavan paljon eri yksiköiden välillä. Osa tiloista oli myös remontoitu hiljattain ja osa työympäristöistä oli selvästi päivittämisen tarpeessa."
+    - "Projektissa oli haasteena organisaation työhön liittyvien turvallisuuskäytäntöjen huomioiminen. Työhön liittyvän luottamuksellisen aineiston käsittelyyn liittyvät säännökset tuli ottaa huomioon, ja työrauha herätti paljon keskustelua. Turvallisuutta korostavassa organisaatiossa muutosten läpivieminen edellyttää malttia huomioida työn tekemisen kannalta tärkeät asiat."
+  change:
+    - "Muutosmatkana tehtiin jättimäinen loikka huonetoimistosta nykyaikaiseen hybridityöskentelyyn"
+    - "Toimialan henkeen sopiva rouhea tunnelma syntyi Kohinan kohteeseen suunnittelemilla tila tilassa-elementeillä ja jättämällä näkyviin talotekniset installaatiot."
+    - "Kohinan työhön kuuluivat pää- ja arkkitehtisuunnittelu, talotekniikan päivittäminen, rakennuslupa muutoksille, yhteensovittaminen LVIS- suunnittelun kanssa, keskittymistilat, fokustilat, pikapalaverien paikat: tiloihin lisättiin hybridityöhön liittyviä elementtejä"
+    - "Kohinan muutosprosessi räätälöitiin asiakkaan tarpeisiin, esiteltiin johtoryhmälle ja tavoitteet määriteltiin johdon kanssa tavoitteet, sekä henkilöstöä osallistettiin monin eri tavoin ja yrityksen sisäistä muutosviestintää tuettiin"
+    - "Käyttämällä Kohinan työympäristön muutosjohtamisen työkaluja ja tähän kohteeseen räätälöityä prosessia saavutettiin merkittävää muutosta."
+    - "Suunnitteluprojektin tavoitteena olivat myös henkilöstön hyvinvoinnin lisääminen ja yrityksen tilojen fiiliksen päivittäminen tulevaisuuteen katsoen."
+    - "Vahvana inspiraation lähteenä projektille oli yrityksen toimiala ja tiloihin haettiin industrial loft-henkeä sekä kestäviä ja vastuullisia ratkaisuja. Värivalinnoissa käytettiin brändin ilmeestä tuttuja sinistä ja punaista sisustukseen sopivina sävyinä. Suunnitelmissa panostettiin valaistukseen ja akustiikkaan. Merellinen sijainti inspiroi suunnittelun ilmeessä."
+  result:
+    - "Suunnittelun tavoitteena oli luoda organisaation yksiköiden välille uudenlaista työtapaa, jossa työntekijät siirtyvät vaihtuvien projektiensa mukana työskentelemään projektitiiminsä kanssa samoihin tiloihin. Samalla joitain toimintoja keskitettiin toimitiloista eri puolilta keskuskonttorille, mikä paransi yksiköiden välistä synergiaa sekä tehosti tilankäyttöä. Lisäksi kiinnitettiin huomiota työntekijöiden hyvinvointiin suunnittelemalla kahvila, joka valikoimaa uudistettiin ja aukioloaikaa laajennettiin, mikä mahdollisti henkilöstön työskentelyn aikaisempaa joustavammin myös toimistotuntien jälkeen."
+    - "Vahvana inspiraation lähteenä projektille oli yrityksen toimiala ja tiloihin toimialan henkeen sopivaa ilmettä. Samalla sisäilmaongelmista kärsinyt tila muuttui halutuksi ja kutsuvaksi, hyvinvoivaksi hybridityötilaksi."
+    - "Kun organisaatiolla on laajalle levittyvä, kampusmainen toimipiste, tärkeä kohtaamispiste tukee sosiaalista elämää: kahvila kutsuu kohtaamaan, mahdollistaa yhteisöllisyyttä ja yhdessä työskentelyä."
+  tags: ["Pääkonttorit ja toimistot", "Länsi-Suomi", "2022"]
+en:
+  title: "Energy sector headquarters"
+  headline: "Shared Vision and Management Objectives: Key Factors for a Successful Workplace Project"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "A rugged atmosphere in line with the industry’s spirit was created by Kohina through the use of space-within-space elements and leaving visible the building’s technical installations."
+  before:
+    - "The client’s workplace project had already been initiated a year prior. Over the past year, various stakeholders had conducted assessments and surveys, but crystallizing management’s intentions and constructing a project plan was still to be done. Kohina’s initial task was to compile a clear presentation from previously generated materials, which was used to facilitate a goal-setting discussion during a management workshop, resulting in a shared objective for the project. Following that, a project plan was developed, outlining the steps for revitalizing the work environment by involving different levels of the organization."
+    - "Within the organization, the aim was to enable work in rotating project teams. This approach already existed within the organization—employees worked in teams on projects or according to the annual schedule, but were situated in different floors and wings of the building based on their line organization. Additionally, dedicated workstations and their fairly fixed seating arrangements were still in use."
+    - "For the success of the project, it was crucial to establish a shared vision among the management at the outset—this project also involved employees from various parts of the organization, and the roles of employees varied significantly between different units. Some spaces had recently been renovated, while others clearly required updating."
+    - "One challenge of the project was accommodating the organization’s work-related safety practices. Regulations pertaining to the handling of confidential work-related materials had to be taken into account, and maintaining a peaceful work environment sparked much discussion. In an organization that prioritizes safety, implementing changes requires patience to consider essential work-related matters."
+  change:
+    - "Embarking on a Transformational Journey: Making a Giant Leap from Traditional Offices to Modern Hybrid Work"
+    - "A rugged atmosphere in line with the industry’s spirit was created by Kohina through the use of space-within-space elements and leaving visible the building’s technical installations."
+    - "Kohina’s change process was tailored to the client’s needs, presented to the executive board, objectives were defined with management, and staff were engaged through various means, alongside supporting internal change communication within the company."
+    - "By employing Kohina’s workplace change management tools and a customized process for this project, significant transformation was achieved.”"
+    - "The design project also aimed to enhance employee well-being and update the feel of the company’s spaces with a forward-looking perspective."
+    - "A strong source of inspiration for the project was the company’s industry, and the spaces were infused with an industrial loft ambiance, as well as sustainable and responsible solutions. Color choices incorporated shades of blue and red, familiar from the brand identity, to suit the interior. The plans emphasized lighting and acoustics. The coastal location served as inspiration for the design’s overall look and feel."
+  result:
+    - "The design objective was to establish a new way of working between the organization’s units, where employees transition with their changing projects to work in the same spaces as their project teams. Simultaneously, certain functions were centralized from various locations to the central office, enhancing inter-unit synergy and optimizing space utilization."
+    - "Additionally, attention was given to employee well-being by designing a cafeteria that saw an updated menu and extended operating hours, enabling staff to work more flexibly even after office hours."
+    - "A strong source of inspiration for the project was the company’s industry, infusing the spaces with a design aligned with the industry’s ethos. Simultaneously, the space, which had been plagued by indoor air quality issues, transformed into a desired and inviting, well-being-focused hybrid workspace."
+    - "When an organization has a sprawling, campus-like facility, a vital gathering point supports social interaction: the cafeteria beckons for meetings, fosters community, and encourages collaborative work."
+  tags: ["Headquarters and offices", "Western Finland", "2022"]

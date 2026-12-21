@@ -1,0 +1,52 @@
+# Lähde: kohina.eu/projekti/ruoholahden-sulka
+order: 48
+year: "2022"
+place: { fi: "Porkkalankatu, Helsinki", en: "Porkkalankatu, Helsinki" }
+area: "119,5 m²"
+pillars: [architecture]
+cover: ../../assets/projects/ruoholahden-sulka_kortti.jpg
+coverAlt: { fi: "Ruoholahden Sulka", en: "Sulka, Ruoholahti" }
+wide: ../../assets/projects/ruoholahden-sulka/01.jpg
+wideAlt: { fi: "Ruoholahden Sulka, avauskuva", en: "Sulka, Ruoholahti, opening image" }
+gallery:
+  - src: ../../assets/projects/ruoholahden-sulka/02.jpg
+  - src: ../../assets/projects/ruoholahden-sulka/03.jpg
+  - src: ../../assets/projects/ruoholahden-sulka/04.jpg
+  - src: ../../assets/projects/ruoholahden-sulka/05.jpg
+fi:
+  title: "Ruoholahden Sulka"
+  headline: "Kiinteistön aulatilojen facelift suunniteltiin vuokraamisen vetovoimaa kasvattamaan"
+  kicker: "Arkkitehtuuri · Kiinteistökehitys"
+  summary: "Sisustusarkkitehtonisissa valinnoissa näkyvät linjakkaat ja ryhdikkäät, mutta lämpivät ja laadukkaat materiaalit."
+  before:
+    - "Projektin tavoitteena oli viedä luonnossuunnitelmat toteutukseen asti, kiinteistöjen ajan henkeä kunnioittaen. Toteutuksen tuli olla tyylikäs, mutta kustannustehokas."
+    - "Sulka sijaitsee Ruoholahdessa. Kiinteistö tarjoaa hyvin palveluita ja siellä on lukuisia arkea helpottavia ratkaisuja. Erinomaiset liikenneyhteydet toteutuvat, kun liikenteen solmukohdassa myös julkisen liikenteen pysäkkejä löytyy kävelymatkan päässä. Kiinteistön toimistotilat ympäröivät upeaa, valokattoista sisäpihaa. Kiinteistö on saanut BREEAM® – in Use Very Good -tason ympäristösertifikaatin, ja siellä on aulapalvelu, parkkihalli, tasokas henkilöstöravintola sekä vuokrattava neuvottelutila."
+    - "Ruoholahti on alue, jossa työn tekemistä ja siinä onnistumista tuetaan. Alueen vetovoimaisuus perustuu hyviin kulkuyhteyksiin, nykyaikaisiin toimitiloihin ja palveluiden läheisyyteen. Helsinkiin sijoittuneista pääkonttoreista jo useampi sijaitsee Ruoholahdessa, ja alueen vilkas mutta elinvoimainen toimistoilmapiiri meren tuntumassa on ainutlaatuinen."
+  change:
+    - "Sisustusarkkitehtonisissa valinnoissa näkyvät linjakkaat ja ryhdikkäät, mutta lämpivät ja laadukkaat materiaalit."
+    - "Kohinan suunnittelutoimisto sai tehtäväkseen uudistaa Ruoholahden Sulka -kiinteistön aulatilat. Projektissa painotettiin vastuullisuutta ja kustannustehokkuutta, jotta olemassa oleva aula sai uuden elämän ja samalla kiinteistön arvoa voitaisiin nostaa."
+    - "Kohina suunnitteli kokonaisvaltaisen muodonmuutoksen, joka ulottui aulan uudesta tilakonseptista aina valaistussuunnitelmiin ja opasteisiin asti. Oikeilla materiaali- ja värivalinnoilla saatiin pienellä panostuksella suuri vaikutus, kustannustehokkaasti ja laadukkaasti. Lopputulos on tyylikäs ja kunnioittaa koko kiinteistön tarinaa."
+  result:
+    - "Suunnittelutyössä hyödynnettiin sopivia väri- ja materiaaliyhdistelmiä, jotka loivat vanhoista pinnoista uuden, raikkaan kokonaisuuden. Vanha ”business-aula” sai modernin ja kutsuvan ilmeen, kun etäännyttävä olemus korvattiin lämpimällä tunnelmalla."
+    - "Uusi valaistuskonsepti suunniteltiin hyödyntäen jo olemassa olevia valaistusreittejä, mikä minimoi muutosten tarpeen. Lisäksi erilaiset kasvit ja huomaamaton akustiikka loivat yhdessä pehmeän ja kutsuvan tunnelman aulaan. Uudistettu aula edistää vuokrausta vetovoimaisuudellaan."
+    - "Sulka tarjoaa kävijöilleen hyvät työskentelypuitteet ja upean merimaiseman. Sisätiloissa korostuvat huonekorkeus, avaruus ja valoisuus, jotka luovat miellyttävän ilmapiirin ja parantavat työntekijöiden viihtyvyyttä. Aulan uudistettu konsepti toimii käyntikorttina kiinteistöön tulijoille ja virkistävänä kohtaamispisteenä."
+  tags: ["Kiinteistökehitys", "Helsinki", "2022"]
+en:
+  title: "Sulka, Ruoholahti"
+  headline: "The facelift of the property’s lobby areas was designed to enhance leasing appeal"
+  kicker: "Architecture · Property development"
+  summary: "The interior architectural choices showcase clean and structured yet warm and high-quality materials."
+  before:
+    - "The project’s aim was to translate conceptual designs into implementation, while respecting the essence of the properties’ era. The execution was to be tasteful yet cost-effective."
+    - "Sulka is situated in Ruoholahti, offering a wealth of services and numerous conveniences to enhance daily life. Excellent transportation connections are realized with conveniently located public transit stops within walking distance at this transportation hub. The property’s office spaces surround a magnificent, light-filled indoor courtyard. It has been awarded a BREEAM® – in Use Very Good level environmental certification and features lobby services, a parking garage, a high-quality staff restaurant, and rentable meeting facilities."
+    - "Ruoholahti is an area that promotes productivity and success. Its attractiveness is rooted in excellent transportation options, modern office spaces, and nearby amenities. Several of Helsinki’s headquarters are located in Ruoholahti, and the vibrant yet dynamic office atmosphere by the sea is truly unique."
+  change:
+    - "The interior architectural choices showcase clean and structured yet warm and high-quality materials."
+    - "Kohina design studio was tasked with revitalizing the lobby spaces of the Sulka building in Ruoholahti. The project emphasized sustainability and cost-effectiveness, aiming to breathe new life into the existing lobby while enhancing the value of the property."
+    - "Kohina orchestrated a comprehensive transformation that spanned from a new spatial concept for the lobby to lighting designs and wayfinding solutions. Through judicious material and color choices, a significant impact was achieved with a modest investment, ensuring cost-effectiveness and quality. The end result is elegant and pays homage to the entire narrative of the property."
+  result:
+    - "In the design process, appropriate color and material combinations were used to transform old surfaces into a new, refreshing whole. The old ‘business lobby’ gained a modern and inviting look, replacing its distant appearance with a warm ambiance."
+    - "A new lighting concept was devised, utilizing existing lighting routes to minimize the need for major changes. Additionally, various plants and subtle acoustics worked together to create a soft and inviting atmosphere in the lobby. The revamped lobby enhances leasing appeal through its attractiveness."
+    - "Sulka provides its visitors with excellent working conditions and stunning sea views. The indoor spaces emphasize room height, spaciousness, and brightness, creating a pleasant atmosphere that enhances employee well-being. The renewed lobby concept serves as a welcoming touchpoint for visitors to the property and a refreshing meeting point."
+    - "To explore our work further, please visit:"
+  tags: ["Property development", "Helsinki", "2022"]

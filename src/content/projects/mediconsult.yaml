@@ -1,0 +1,59 @@
+# Lähde: kohina.eu/projekti/mediconsult
+order: 22
+year: "2022"
+place: { fi: "Ruoholahti, Helsinki", en: "Ruoholahti, Helsinki" }
+area: "570 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/mediconsult_kortti.jpg
+coverAlt: { fi: "Mediconsult", en: "Mediconsult" }
+wide: ../../assets/projects/mediconsult/01.jpg
+wideAlt: { fi: "Mediconsult, avauskuva", en: "Mediconsult, opening image" }
+gallery:
+  - src: ../../assets/projects/mediconsult/02.jpg
+  - src: ../../assets/projects/mediconsult/03.jpg
+  - src: ../../assets/projects/mediconsult/04.jpg
+  - src: ../../assets/projects/mediconsult/05.jpg
+  - src: ../../assets/projects/mediconsult/06.jpg
+  - src: ../../assets/projects/mediconsult/07.jpg
+  - src: ../../assets/projects/mediconsult/08.jpg
+  - src: ../../assets/projects/mediconsult/09.jpg
+fi:
+  title: "Mediconsult"
+  headline: "Tilojen kartoituksen ja niiden tarkan suunnittelun kautta syntyi toimiva työympäristö"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Tilojen visuaalinen konsepti perustuu yrityksen logoon, brändiin ja toimialaan, ja se on jaettu tiloihin, joilla on omat selkeät roolinsa."
+  before:
+    - "Projekti alkoi tärkeällä askeleella: olla asiakkaan mukana tilojen kartoituksessa ja vaihtoehtojen tarkastelussa. Mediconsultin erityistarpeiden huomioimiseksi Kohina laati tila-ohjelman, joka auttoi myös vuokrattavan tilan valinnassa."
+    - "Suunnitteluprosessiin sisältyi monia keskeisiä vaiheita, mukaan lukien arkkitehtisuunnittelua, sisustusarkkitehtuuria, työympäristön kehittämistä ja muutosjohtamista. Kohina järjesti Culture Hack -työpajat ja Work Pulse -analyysin varmistaakseen, että tilat heijastavat Mediconsultin kulttuuria ja tarpeita."
+    - "Mediconsult Helsingin toimitilojen lisäksi Kohina suunnitteli myös Oulun toimipisteen."
+  change:
+    - "Tilojen visuaalinen konsepti perustuu yrityksen logoon, brändiin ja toimialaan, ja se on jaettu tiloihin, joilla on omat selkeät roolinsa."
+    - "Keskeisenä tavoitteena oli tunnistaa organisaation ja toimialan tarpeet ja sovittaa ne yhteen työkulttuurin ja yhteisten pelisääntöjen kanssa."
+    - "Brändiväreistä sisustuksessa käytetyt raikkaat sinisen sävyt viestivät suomalaisuudesta, luotettavuudesta ja ajassa pysymisestä. Tehostevärit tuovat mukaan hieman leikkisyyttä ja keveyttä."
+    - "Työtilojen suunnittelussa perusajatus oli, että avotilassa voi jutella, mutta jos tarvitsee hiljaisempaa/ keskittymistä tukevaa tilaa niin on mahdollisuus vetäytyä fokus-huoneisiin."
+  result:
+    - "Mediconsultin toimitilasuunnittelu alkoi sijainnin etsinnästä. Kohina loi tilaohjelman, joka perustui työympäristökehitystyökalujen avulla kehitettyyn työympäristösuunnitteluun. Tämän perusteella tutkittiin tilan tarvetta ja sopivaa sijaintia, ja varmistettiin, että tiloihin integroitiin kaikki tunnistetut tarpeet. Kohina huolehti myös peruslaatutasokuvauksesta, joka auttoi varmistamaan, että Mediconsult sai juuri sitä, mitä he halusivat."
+    - "Lopputuloksena syntyneet tilat ovat vetovoimaisia ja kutsuvia. Valo tulvii sisään ikkunoista, ja merinäköala kruunaa kokonaisuuden. Tilat on suunniteltu erilaisiin tarpeisiin niin että ne palvelevat erilaisissa työtehtävissä. Ihmisillä ei ole syytä olla tulematta konttorille, sillä tilat tarjoavat kaiken tarvittavan. Työntekijät jotka olleet aiemmissa tiloissa ja sanovat että muutos on huomattava!"
+    - "Kohina ja Mediconsultin yhteistyö on esimerkki siitä, kuinka suunnittelutoimisto voi ymmärtää asiakkaan tarpeet ja luoda tilat, jotka heijastavat asiakkaan arvoja ja kulttuuria."
+  roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Graafinen suunnittelu", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
+en:
+  title: "Mediconsult"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "The visual concept of the spaces is based on the company’s logo, brand, and industry, and it is divided into areas, each with its own distinct roles."
+  before:
+    - "The project started with an important step: to accompany the customer in the mapping of the premises and the examination of alternatives. In order to take Mediconsult’s special needs into account, Kohina prepared a space program, which also helped in choosing a space to rent."
+    - "The design process included many key steps, including architectural design, interior architecture, work environment development and change management. Kohina organized the Culture Hack workshops and the Work Pulse analysis with the goal that the facilities reflect Mediconsult’s culture and needs."
+    - "In addition to Mediconsult Helsinki’s offices, Kohina also designed the Oulu office."
+  change:
+    - "The visual concept of the spaces is based on the company’s logo, brand, and industry, and it is divided into areas, each with its own distinct roles."
+    - "The main goal was to identify the needs of the organization and the industry and match them with the company culture and common rules."
+    - "Among the brand colors, the fresh shades of blue used in the interior convey Finnishness, reliability and keeping up with the times. Effect colors bring a bit of playfulness and lightness."
+    - "The basic idea behind the design of the workspaces was that you can chat in an open space, but if you need a quieter/concentration-supportive space, you have the option of retreating to the focus rooms."
+  result:
+    - "Mediconsult’s space planning began with a location search. Kohina created a space program that was based on work environment planning developed with the help of work environment development tools. Based on this, the need for the space and the suitable location were determined and it was ensured that all identified needs were integrated into the space. Kohina also handled a baseline QA that helped ensure Mediconsult got exactly what they wanted."
+    - "The resulting spaces are attractive and inviting. Light floods in from the windows and the sea view crowns the whole. The facilities are designed for different needs to serve different tasks. People have no reason not to come to the office, as the facilities offer everything they need. Employees who were in the previous premises and say that the change is significant!"
+    - "The cooperation between Kohina and Mediconsult is an example of how a design office can understand the client’s needs and create spaces that reflect the client’s values ​​and culture."
+    - "Are your current facilities a good fit for your needs? Do they promote well-being at work and reflect your organization’s identity? Are you considering a makeover to align your premises with your brand? Feel free to reach out to us and request a quote!"
+  roles: ["Architecture", "Furniture design", "Concept", "Project Management", "Graphic design", "Interior architecture", "Workspace development"]
+  tags: ["Headquarters and offices", "Helsinki", "2022"]

@@ -1,0 +1,50 @@
+# Lähde: kohina.eu/projekti/acolad
+order: 26
+year: "2022"
+place: { fi: "Fredriksberg, Helsinki", en: "Fredriksberg, Helsinki" }
+area: "200 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/acolad_kortti.jpg
+coverAlt: { fi: "Acolad", en: "Acolad" }
+wide: ../../assets/projects/acolad/01.jpg
+wideAlt: { fi: "Acolad, avauskuva", en: "Acolad, opening image" }
+gallery:
+  - src: ../../assets/projects/acolad/02.jpg
+  - src: ../../assets/projects/acolad/03.jpg
+  - src: ../../assets/projects/acolad/04.jpg
+  - src: ../../assets/projects/acolad/05.jpg
+  - src: ../../assets/projects/acolad/06.jpg
+  - src: ../../assets/projects/acolad/07.jpg
+fi:
+  title: "Acolad"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Suunnittelun lopputuloksena saatiin täsmäratkaisuja, joilla varmistettiin hybriditoimisto, johon on houkutteleva tulla ja jossa työnteko sujuu."
+  before:
+    - "Yrityksen päätös siirtyä vanhoista tiloista uuteen sijaintiin mahdollisti luopumisen suuresta osasta aiempaa pintaa-alaa. Asiakas halusi toteuttaa clean desk policy -periaatteen ja panostaa erityisesti sisääntuloon sekä yhteiseen kahvilatilaan, joka toimisi kuukausi-infotilaisuuksien ja muiden tapahtumien paikkana. Tämä alue onkin osoittautunut erittäin suosituksi."
+    - "Tiloihin tarvittiin erilaisia kokous- ja työskentelypisteitä, jotka olisivat sopivia yrityksen asiantuntijoiden erilaisille työprofiileille ja tarjoaisivat rauhallisen ympäristön keskittymistä vaativaan työhön. Tavoitteena oli luoda raikas ja houkutteleva ilmapiiri, johon työntekijät haluavat mielellään tulla. Aikataulu oli erittäin tiukka, joten ratkaisut ja materiaalit valittiin niin, että toiminta voitiin aloittaa uusissa tiloissa olemassa olevassa aikataulussa."
+  change:
+    - "Suunnittelun lopputuloksena saatiin täsmäratkaisuja, joilla varmistettiin hybriditoimisto, johon on houkutteleva tulla ja jossa työnteko sujuu."
+    - "Uusiin tiloihin otettiin mukaan vanhoja kalusteita uusiokäyttöön, mutta tilojen pienemmän koon vuoksi pystyttiin karsimaan tarpeettomasta. Valintoja tehtiin huolella ja päädyttiin materiaali- ja kalustemaailmaan, joka oli luonteva ja toimiva. Lopputuloksena saatiin paljon aikaan pienellä kustannuksella."
+    - "Uusissa tiloissa panostettiin erityisesti sisääntuloon sekä yhteiseen kahvilatilaan, joka luo viihtyvyyttä ja toimii tapahtumatilana."
+    - "Erityyppiset työskentelypisteet sopivat yrityksen asiantuntijoiden erilaisille työprofiileille ja tarjoavat rauhallisen ympäristön keskittymistä vaativaan työhön."
+  result:
+    - "Kiinteistönomistajan tarpeet ja pelisäännöt otettiin alusta asti huomioon, jotta voitiin tarjota täsmäratkaisuja ja päästä kustannustehokkaasti toteuttamaan suunnitellut ideat. Kohinan projektinjohto oli tiiviissä yhteistyössä kiinteistönomistajan kanssa, jotta kustannusarviot saatiin pysymään hallinnassa."
+    - "Uusiin tiloihin otettiin mukaan vanhoja kalusteita uusiokäyttöön, mutta tilojen pienemmän koon vuoksi pystyttiin karsimaan tarpeettomasta. Valintoja tehtiin huolella ja päädyttiin materiaali- ja kalustemaailmaan, joka oli luonteva ja toimiva. Lopputuloksena saatiin paljon aikaan kustannustehokkaasti."
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
+en:
+  title: "Acolad"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "The result of the design process yielded targeted solutions that ensured a hybrid office space where it’s inviting to work and operations run smoothly."
+  before:
+    - "The company’s decision to move from the old premises to a new location allowed for a reduction in the overall floor area. The client wanted to implement a clean desk policy and particularly invest in the entrance area and a shared café space, which would serve as a venue for monthly info sessions and other events. This area has indeed proven to be highly popular."
+    - "The space required various meeting and working areas suitable for the different work profiles of the company’s experts, offering a serene environment for tasks that require concentration. The goal was to create a fresh and inviting atmosphere where employees would willingly come. The timeline was very tight, so solutions and materials were chosen to ensure operations could commence in the new premises according to the existing schedule."
+  change:
+    - "The result of the design process yielded targeted solutions that ensured a hybrid office space where it’s inviting to work and operations run smoothly."
+    - "Old furniture was repurposed in the new premises, but due to the smaller space, unnecessary items could be eliminated. Choices were made thoughtfully, resulting in a material and furniture scheme that was seamless and functional. The end result achieved a lot with minimal costs."
+    - "In the new premises, special emphasis was placed on the entrance and the shared café area, which enhances comfort and serves as an event space."
+    - "Different types of workstations cater to the diverse work profiles of the company’s experts, providing a serene environment for tasks that require concentration."
+  result:
+    - "The property owner’s needs and regulations were considered from the outset to provide targeted solutions and cost-effectively implement the planned ideas. Kohina’s project management worked closely with the property owner to ensure cost estimates remained under control."
+    - "Old furniture was repurposed in the new premises, but due to the smaller space, unnecessary items could be eliminated. Choices were made thoughtfully, resulting in a material and furniture scheme that was seamless and functional. The end result achieved a lot cost-effectively."
+    - "Also, explore these journeys of workplace transformation:"
+  tags: ["Headquarters and offices", "Helsinki", "2022"]

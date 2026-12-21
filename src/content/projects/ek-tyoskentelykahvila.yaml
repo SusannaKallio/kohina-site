@@ -1,0 +1,41 @@
+# Lähde: kohina.eu/projekti/elinkeinoelaman-keskusliitto
+order: 46
+year: "2014"
+place: { fi: "Helsinki, Eteläranta", en: "Helsinki, Eteläranta" }
+area: "200 m²"
+pillars: [commercial]
+cover: ../../assets/projects/ek-tyoskentelykahvila_kortti.jpg
+coverAlt: { fi: "Elinkeinoelämän Keskusliitto", en: "Confederation of Finnish Industries" }
+wide: ../../assets/projects/ek-tyoskentelykahvila/01.jpg
+wideAlt: { fi: "Elinkeinoelämän Keskusliitto, avauskuva", en: "Confederation of Finnish Industries, opening image" }
+gallery:
+  - src: ../../assets/projects/ek-tyoskentelykahvila/02.jpg
+  - src: ../../assets/projects/ek-tyoskentelykahvila/03.jpg
+  - src: ../../assets/projects/ek-tyoskentelykahvila/04.jpg
+  - src: ../../assets/projects/ek-tyoskentelykahvila/05.jpg
+fi:
+  title: "Elinkeinoelämän Keskusliitto"
+  headline: "Kotoisa työskentelykahvila"
+  kicker: "Kaupalliset tilat · Hospitality"
+  summary: "Elinkeinoelämän keskusliiton kahvila palvelee monipuolisesti tilojen kaikkia vuokralaisia."
+  before:
+    - "Työskentelykahvilasta haluttiin samassa kerroksessa toimivien vuokralaisten monipuolinen, kotoisa työympäristö ja kohtaamispaikka."
+  change:
+    - "Elinkeinoelämän keskusliiton kahvila palvelee monipuolisesti tilojen kaikkia vuokralaisia."
+    - "Erilaiset istuinryhmät tuovat monipuolisuutta tilaan, johon kokoontuu tilan eri vuokralaisia. Kahvila tarjoaa rennon ja viihtyisän ympäristön monipuolisiin tilaisuuksiin."
+  result:
+    - "Huolellisen layout- ja kiintokalustesuunnittelun ansiosta uudessa työskentelykahvilassa toteutuvat samanaikaisesti sekä yksityisyys että vuorovaikutus. Tila toimii joustavasti henkilökunnan olohuoneena, erilaisissa tilaisuuksissa sekä monipuolisena kohtaamis- ja kokoustamistilana."
+  roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri"]
+  tags: ["Hospitality", "Eteläranta", "2014"]
+en:
+  title: "Confederation of Finnish Industries"
+  headline: "A homely working café"
+  kicker: "Commercial spaces · Hospitality"
+  summary: "The café of the Confederation of Finnish Industries serves all the tenants on the floor: coffee, meetings and contacts."
+  before:
+    - "The working café was meant to be a versatile, homely workplace and meeting place for the tenants on the same floor."
+  change:
+    - "Different seating groups bring variety to a space where the different tenants gather. The café offers a relaxed setting for many kinds of events."
+  result:
+    - "Careful layout and fixed furniture design give the café both privacy and interaction. It works as the staff’s living room, for events and as a place to meet and hold meetings."
+  tags: ["Hospitality", "Eteläranta", "2014"]

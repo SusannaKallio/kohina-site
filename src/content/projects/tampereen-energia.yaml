@@ -9,15 +9,15 @@ place: { fi: "Tampere", en: "Tampere" }
 pillars: [workplaces, architecture]
 cover: ../../assets/projects/energia_kortti.jpg
 coverAlt: { fi: "Tampereen Energia, puinen neuvottelupöytä, kaarevat valaisimet ja korkeat ikkunat", en: "Tampereen Energia, a wooden meeting table, curved pendant lights and tall windows" }
-wide: ../../assets/projects/energia_ulko.jpg
-wideAlt: { fi: "Tampereen Energian historiallinen punatiilinen pääkonttori kaarevine ikkunoineen", en: "The historic red-brick headquarters of Tampereen Energia with arched windows" }
+wide: ../../assets/projects/tampereen-energia/01.jpg
 gallery:
-  - src: ../../assets/projects/tampereen-energia/01.jpg
   - src: ../../assets/projects/tampereen-energia/02.jpg
   - src: ../../assets/projects/tampereen-energia/03.jpg
   - src: ../../assets/projects/tampereen-energia/04.jpg
   - src: ../../assets/projects/tampereen-energia/05.jpg
   - src: ../../assets/projects/tampereen-energia/06.jpg
+  - src: ../../assets/projects/tampereen-energia/07.jpg
+  - src: ../../assets/projects/tampereen-energia/08.jpg
 fi:
   title: "Tampereen Energia"
   headline: "Kolme kampusta täynnä tyhjiä huoneita. Nyt <em>yksi talo</em>, jossa kohdataan."

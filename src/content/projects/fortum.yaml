@@ -1,0 +1,57 @@
+# Lähde: kohina.eu/projekti/fortum
+order: 30
+year: "2018"
+place: { fi: "Espoo, Keilaniemi", en: "Espoo" }
+area: "15 000 m², aiemmin 45 000 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/fortum_kortti.jpg
+coverAlt: { fi: "Fortum", en: "Fortum" }
+wide: ../../assets/projects/fortum/01.jpg
+wideAlt: { fi: "Fortum, avauskuva", en: "Fortum, opening image" }
+gallery:
+  - src: ../../assets/projects/fortum/02.jpg
+  - src: ../../assets/projects/fortum/03.jpg
+  - src: ../../assets/projects/fortum/04.jpg
+  - src: ../../assets/projects/fortum/05.jpg
+  - src: ../../assets/projects/fortum/06.jpg
+  - src: ../../assets/projects/fortum/07.jpg
+  - src: ../../assets/projects/fortum/08.jpg
+fi:
+  title: "Fortum"
+  headline: "Yhteistyö ja osaamisen jakaminen korostuvat uusissa tiloissa"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Suunnittelua tuki laaja-alainen perehtyminen työntekijöiden tarpeisiin."
+  before:
+    - "Ikoninen ”Raaden Hammas” jätettiin taakse, sillä se ei enää tukenut yrityksen toimintakulttuuria eikä strategiaa. Samalla haluttiin uudistaa tilat ja asiakaspolku tukemaan paremmin yrityksen uudistunutta brändiä. Asiakaspolun varrelle ideoitavia elementtejä ohjasi erityisesti Fortumin ”Kohti puhtaampaa maailmaa” -fokus."
+  change:
+    - "Suunnittelua tuki laaja-alainen perehtyminen työntekijöiden tarpeisiin."
+    - "Koko henkilöstö sai osallistua kyselyiden ja työpajojen kautta muutosprosessiin, jotta uudet tilat vastaisivat käyttäjien toiveita ja tarpeita."
+    - "Asiakaspolun varrelle ideoitavia elementtejä ohjasi erityisesti Fortumin ”Kohti puhtaampaa maailmaa” -fokus."
+    - "Monipuolinen työympäristö mahdollistaa ketterän yrityskulttuurin ja tukee avointa johtamista, hierarkioiden purkamista ja innovaatioiden syntymistä."
+  result:
+    - "Tilojen suunnittelun tueksi toteutettiin tilankäytön mittaus, kyselytutkimus työtavoista, tilaohjelma ja työpajoja. Muutosprosessiin osallistettiin henkilöstö, johto, HR-osasto sekä viestintä- ja brändiosasto."
+    - "Kartoitusten pohjalta suunnitellut tilat tukevat nyt yrityksen strategiaa ja liiketoiminnan prosesseja. Monipuolinen työympäristö mahdollistaa ketterän yrityskulttuurin ja tukee avointa johtamista, hierarkioiden purkamista ja innovaatioiden syntymistä."
+    - "Uudessa toimistossa vierailijat toivotetaan tervetulleiksi asiakaspolun varrella sijaitsevassa interaktiivisessa valotaideteoksessa Transition Tunnelissa sekä energiantuotantoa havainnollistavassa Showroomissa. Kerrosvärit, tila- ja asiakaspolkusymbolit, opasteissa ja seinägrafiikat jatkavat bränditarinaa."
+  quotes:
+    - { text: "Uudet tilat mahdollistavat avoimen ja luovan yhteistyön sekä osaamisen kohtaamisen. Saamme koko kapasiteettimme yhteiseen käyttöön ja hyödynnettäväksi.", who: "Yhteiskuntasuhteiden, viestinnän ja turvallisuuden vastaava johtaja, Fortum Oyj" }
+  roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
+  tags: ["Pääkonttorit ja toimistot", "Keilaniemi", "2018"]
+en:
+  title: "Fortum"
+  headline: "HQ that encourages cooperation and sharing knowledge"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "Fortum’s working environment was comprehensively developed and a new space program was created based on space utilization measurements, workplace surveys and co-creative workshops."
+  before:
+    - "Fortum’s previous offices at Keilaniemi, Espoo no longer served the needs of the company’s continuously evolving processes and ways of working. Cooperation and sharing knowledge was difficult in the previously four different buildings and 26 floors. The aim was to modernize ways of working and to create a more pleasant and cohesive work environment."
+  change:
+    - "Both personnel and management were involvement in the change process"
+    - "Fortum’s working environment was comprehensively developed and a new space program was created based on space utilization measurements, workplace surveys and co-creative workshops."
+    - "The elements to be devised along the customer path were especially guided by Fortum’s “Towards a cleaner world” focus."
+  result:
+    - "Fortum’s working environment was comprehensively developed and a new space program was created based on space utilization measurements, workplace surveys and co-creative workshops. Both personnel and management were involvement in the change process, including for example HR as well as communications and brand teams."
+    - "Based on the co-creative design work, the new office space now supports Fortum’s business strategy and processes. After the change, Fortum’s versatile working environment enables a more agile working culture and supports open leadership and generating innovative ideas, without the hindrance of rigid hierarchies."
+    - "The new office also represents the client’s renewed brand – the brand image was incorporated into the various aspects of the space by using different floor themes, room and customer journey symbols, signposts and graphic design elements."
+  quotes:
+    - { text: "Our new space enables us to work together in an open and creative manner and with people that have different competences. We can better utilize the potential that we have here.", who: "Corporate Relations, Communications and Security Manager, Fortum Oyj" }
+  roles: ["Architecture", "Furniture design", "Concept", "Project Management", "Interior architecture", "Workspace development"]
+  tags: ["Headquarters and offices", "Espoo", "2018"]

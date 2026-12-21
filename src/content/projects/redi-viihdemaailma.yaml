@@ -1,0 +1,55 @@
+# Lähde: kohina.eu/projekti/viihdemaailma
+order: 38
+year: "2023"
+place: { fi: "Redi, Helsinki", en: "Redi Mall, Helsinki" }
+area: "500 m²"
+pillars: [commercial]
+cover: ../../assets/projects/redi-viihdemaailma_kortti.jpg
+coverAlt: { fi: "Redin viihdemaailma", en: "Redi Entertainment World" }
+wide: ../../assets/projects/redi-viihdemaailma/01.jpg
+wideAlt: { fi: "Redin viihdemaailma, avauskuva", en: "Redi Entertainment World, opening image" }
+gallery:
+  - src: ../../assets/projects/redi-viihdemaailma/02.jpg
+  - src: ../../assets/projects/redi-viihdemaailma/03.jpg
+  - src: ../../assets/projects/redi-viihdemaailma/04.jpg
+  - src: ../../assets/projects/redi-viihdemaailma/05.jpg
+fi:
+  title: "Redin viihdemaailma"
+  headline: "Uudenlainen ja houkutteleva ilme uudistuksen jälkeen"
+  kicker: "Kaupalliset tilat · Liiketilat"
+  summary: "Uudistuksen myötä viihdekeskittymän näkyvyys parani, muodostaen yhtenäisen ja houkuttelevan kokonaisuuden."
+  before:
+    - "Kauppakeskus Redin viihdemaailman ilme ja profiili kaipasi kipeästi uudistusta. Alueen erilaiset elementit kaipasivat yhtenäisyyttä ja vetovoimaa."
+    - "Tavoitteena oli luoda Redin viihdemaailmasta paikka, joka vastaa kävijöiden odotuksiin, ja myös ylittää ne. Muutoksen tuli olla näkyvä, jotta se todella lisäisi alueen houkuttelevuutta."
+    - "Uudistuksessa vastuullisuus oli ensiarvoisen tärkeää, samoin kustannustehokkuus."
+  change:
+    - "Uudistuksen myötä viihdekeskittymän näkyvyys parani, muodostaen yhtenäisen ja houkuttelevan kokonaisuuden. Kauppakeskus sai myös ansaittua positiivista huomiota."
+    - "Nyt entistä viihtyisämpi ja houkuttelevampi ympäristö kutsuu asiakkaat nauttimaan uudistuneesta viihdekeskuksesta!"
+    - "Tavoitteenamme uudistuksessa oli luoda rohkea ja ainutlaatuinen konsepti, joka heijastaa täysin Redin henkeä ja vastaa entistä paremmin asiakaskunnan tarpeisiin. Suunnittelussa otettiin rohkeita ratkaisuja, jotta Redin viihdekeskus erottuu selkeästi kilpailijoista."
+    - "Uudistus pyrittiin toteuttamaan mahdollisimman kustannustehokkaasti, ja kokonaiskustannukset arvioitiin huolellisesti etukäteen. Näin asiakkaalle tarjoutui selkeä käsitys investoinnin laajuudesta."
+  result:
+    - "Uudistus lähti liikkeelle alueen ilmeen yhtenäistämisestä, joka oli ratkaiseva tekijä kokonaisuudessa."
+    - "Alueen ilmettä yhtenäistämällä luotiin viihtyisä ja saumaton kokonaisuus, joka houkuttelee kävijöitä ja tarjoaa monipuolisia elämyksiä."
+    - "Yksi uudistuksen keskeisistä hyödyistä on visuaalisesti houkuttelevampien kohtien luominen, jotka innostavat kävijöitä jakamaan kokemuksiaan sosiaalisessa mediassa. Näin ollen alueen näkyvyys ja vuorovaikutus kävijöiden kanssa kasvoivat, tuoden positiivista huomiota ja lisäarvoa Kauppakeskus Redin viihdekeskukselle."
+  roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Graafinen suunnittelu"]
+  tags: ["Liiketilat", "Helsinki", "2023"]
+en:
+  title: "Redi Entertainment World"
+  headline: "A Fresh and Attractive Look After the Revamp"
+  kicker: "Commercial spaces · Retail"
+  summary: "With the renovation, the visibility of the entertainment hub improved, forming a unified and attractive whole."
+  before:
+    - "The appearance and profile of Redi Shopping Center’s Entertainment World were in desperate need of a makeover. The various elements of the area needed unity and appeal."
+    - "The goal was to create an Entertainment World at Redi that meets and exceeds visitor expectations. The change had to be visible to truly enhance the area’s attractiveness."
+    - "Sustainability and cost-effectiveness were of paramount importance in the renovation."
+  change:
+    - "With the renovation, the visibility of the entertainment hub improved, forming a unified and attractive whole. The shopping center also received well-deserved positive attention."
+    - "Now, a more comfortable and inviting environment invites customers to enjoy the revived entertainment center."
+    - "Our goal in the renovation was to create a bold and unique concept that fully reflects the spirit of Redi and better meets the needs of our customers. Bold decisions were made in the design to ensure that Redi’s entertainment world stands out clearly from competitors."
+    - "The renovation aimed for maximum cost-effectiveness, with total costs carefully estimated in advance. This provided customers with a clear understanding of the scope of the investment."
+  result:
+    - "The transformation began with unifying the appearance of the area, a crucial factor in the overall success."
+    - "By harmonizing the area’s look, a comfortable and seamless whole was created, attracting visitors and offering diverse experiences."
+    - "One of the key benefits of the renovation is the creation of visually appealing spots that inspire visitors to share their experiences on social media. Consequently, the visibility and interaction with visitors increased, bringing positive attention and added value to Redi Shopping Center’s Entertainment World."
+  roles: ["Furniture Design", "Concept", "Project Management", "Interior Architecture", "Graphic Design"]
+  tags: ["Retail", "Helsinki", "2023"]

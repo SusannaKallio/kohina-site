@@ -1,0 +1,48 @@
+# Lähde: kohina.eu/projekti/foori
+order: 47
+year: "2024"
+place: { fi: "Keilaniemi, Helsinki", en: "Keilaniemi, Helsinki" }
+pillars: [architecture]
+cover: ../../assets/projects/foori_kortti.jpg
+coverAlt: { fi: "Fööri", en: "Fööri" }
+wide: ../../assets/projects/foori/01.jpg
+wideAlt: { fi: "Fööri, avauskuva", en: "Fööri, opening image" }
+gallery:
+  - src: ../../assets/projects/foori/02.jpg
+  - src: ../../assets/projects/foori/03.jpg
+  - src: ../../assets/projects/foori/04.jpg
+  - src: ../../assets/projects/foori/05.jpg
+  - src: ../../assets/projects/foori/06.jpg
+fi:
+  title: "Fööri"
+  headline: "Kolme erilaista sisustuskonseptia kiinteistömarkkinoinnin tueksi"
+  kicker: "Arkkitehtuuri · Kiinteistökehitys"
+  summary: "Fööri tarjoaa kestävän kehityksen edelläkävijätason tiloja, joissa muuntojoustavuus ja kattopuutarhojen vehreys kohtaavat merellisen Keilaniemen maisemat."
+  change:
+    - "Fööri tarjoaa kestävän kehityksen edelläkävijätason tiloja, joissa muuntojoustavuus ja kattopuutarhojen vehreys kohtaavat merellisen Keilaniemen maisemat. Kolme erilaista sisustuskonseptia vahvistavat Föörin identiteettiä luoden inspiroivan työympäristön, jossa vastuullisuus ja kodikkuus kulkevat käsi kädessä."
+    - "Erottuvalla kiinteistömarkkinoinnilla luotiin arvoa ja kilpailuetua asiakkaalle."
+    - "Keilaniemen Fööri on erinomainen esimerkki kiinteistömarkkinoinnin tehokkuudesta. Suunnittelimme kolme erilaista sisustuskonseptia, jotka ammentavat inspiraatiota kattopuutarhoista ja ekologisesta ajattelusta. Jokaiselle konseptille luotiin 3D-mallinnukset kiinteistömarkkinoinnin tueksi."
+    - "Konseptit parantavat tilojen houkuttelevuutta ja tukevat kiinteistönomistajien liiketoimintatavoitteita, erottaen Föörin kilpailijoista ja tuoden esiin sen edistyksellisyyden."
+    - "Suunnittelun lähtökohtana oli Föörin keskeiset arvot, kuten muuntojoustavuus sekä ekologinen, sosiaalinen ja taloudellinen kestävyys. Kestävyyttä on konkreettisesti tuettu vähäpäästöisillä materiaalivalinnoilla, jotka tukevat myös kiinteistön korkeaa ympäristösertifiointia. Näin varmistamme, että suunnitteluratkaisut ovat käytännöllisiä ja tukevat kestävää kehitystä, mikä lisää kiinteistön arvoa ja vetovoimaa vuokralaisille."
+    - "Projektin tavoitteena oli luoda edelläkävijätason sisustuskonseptit Föörille, jotka tukevat kiinteistönomistajien liiketoimintatavoitteita ja lisäävät tilojen houkuttelevuutta kilpailukykyisillä markkinoilla."
+    - "Suunnittelun lähtökohtina olivat ekologinen ja sosiaalinen kestävyys sekä muuntojoustavuus."
+    - "Tavoitteena oli myös vahvistaa Föörin identiteettiä luomalla tiloja, jotka tarjoavat ainutlaatuiset näkymät merelle ja Keilarantaan – tiloja, joissa luonnonläheisyys ja kodikkuus yhdistyvät inspiroivaksi ympäristöksi, houkutellen käyttäjiä viihtymään ja viettämään aikaa toimistolla."
+  result:
+    - "Föörille suunnitellut sisustuskonseptit vahvistavat kohteen houkuttelevuutta ja erottuvuutta kiinteistömarkkinoilla. Näyttävät 3D-mallinnukset tarjoavat selkeän visuaalisen tuen kiinteistömarkkinoinnille ja auttavat potentiaalisia vuokralaisia näkemään tilojen mahdollisuudet."
+    - "Fööri tarjoaa käyttäjilleen inspiroivan, kestävän ympäristön, jossa vehreät kattopuutarhat ja vähäpäästöiset materiaalit tukevat sekä hyvinvointia että kestävää kehitystä."
+    - "Tilojen joustavat ratkaisut vastaavat modernin työelämän tarpeisiin, parantaen käyttäjien tyytyväisyyttä ja sitoutumista. Näiden suunnitteluratkaisujen ansiosta Fööri on kilpailukykyinen ja pitkäikäinen työympäristö, jonka arvo säilyy tulevaisuudessakin."
+  tags: ["Kiinteistökehitys", "Helsinki", "2024"]
+en:
+  title: "Fööri"
+  headline: "Three interior concepts to support property marketing"
+  kicker: "Architecture · Property development"
+  summary: "Three interior concepts and 3D visualisations that strengthen Fööri’s identity and set it apart in the property market."
+  before:
+    - "The aim was to create pioneering interior concepts for Fööri that support the property owners’ business goals and make the spaces more attractive in a competitive market. The starting points were ecological and social sustainability and adaptability."
+  change:
+    - "Kohina designed three interior concepts inspired by the roof gardens and ecological thinking, with 3D visualisations of each to support property marketing."
+    - "Low-emission materials support the building’s high environmental certification, so the design is practical, sustainable and adds value for tenants."
+  result:
+    - "The concepts make Fööri more attractive and distinctive in the property market, and the 3D visualisations help potential tenants see what the spaces can be."
+    - "Flexible solutions meet the needs of modern working life, making Fööri a competitive and long-lasting workplace that keeps its value."
+  tags: ["Property development", "Helsinki", "2024"]

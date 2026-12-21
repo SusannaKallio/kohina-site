@@ -1,0 +1,51 @@
+# Lähde: kohina.eu/projekti/mirka-home
+order: 45
+year: "2021"
+place: { fi: "Jepua", en: "Jepua" }
+area: "500 m²"
+pillars: [commercial]
+cover: ../../assets/projects/mirka-home_kortti.jpg
+coverAlt: { fi: "Mirka Home", en: "Mirka Home" }
+wide: ../../assets/projects/mirka-home/01.jpg
+wideAlt: { fi: "Mirka Home, avauskuva", en: "Mirka Home, opening image" }
+gallery:
+  - src: ../../assets/projects/mirka-home/02.jpg
+  - src: ../../assets/projects/mirka-home/03.jpg
+  - src: ../../assets/projects/mirka-home/04.jpg
+  - src: ../../assets/projects/mirka-home/05.jpg
+  - src: ../../assets/projects/mirka-home/06.jpg
+  - src: ../../assets/projects/mirka-home/07.jpg
+  - src: ../../assets/projects/mirka-home/08.jpg
+  - src: ../../assets/projects/mirka-home/09.jpg
+fi:
+  title: "Mirka Home"
+  headline: "Henkilöstöravintola, kahvila, kokouskeskus, aula ja showroom"
+  kicker: "Kaupalliset tilat · Hospitality"
+  summary: "Kohinalla syntyi ajatus puistosta, jonka äärellä työntekijät voivat virkistyä ja lounastaa."
+  before:
+    - "Mirkan pääkonttori ja tehdas sijaitsee Jepualla, lähellä Vaasaa. Rakennukseen oli suunniteltu paikka henkilöstöravintolalle ja sen yhteyteen rakennettavalle kokouskeskukselle."
+    - "Suunniteltu tila oli korkea ja valoisa, mutta akustiikkaan ja viihtyisyyteen piti kiinnittää erityistä huomiota. Ihmisten kohtaamiseen ja hyvään ruokaan haluttiin panostaa. Toisaalta pintojen piti olla ravintolakäyttöön soveltuvat, eli huollettavat ja helppokäyttöiset. Tilasta pitäisi tehdä nimensä mukainen ” Mirka Home”, henkilöstön kotipesä, jossa ihmiset kohtaavat ja viihtyvät."
+  change:
+    - "Kohinalla syntyi ajatus puistosta, jonka äärellä työntekijät voivat virkistyä ja lounastaa."
+    - "Tilaa reunustaa koko seinän kattava akustinen seinäelementti, joka vaimentaa tehokkaasti ruokailijoiden puheensorinaa. Korkeat istutukset tuovat istuinryhmille yksityisyyttä."
+  result:
+    - "Tilaan tuotiin ravintolamaailma, jota Mirkan oma keittiöhenkilökunta pyörittää. Kohinalla syntyi ajatus puistosta, jonka äärellä työntekijät voivat virkistyä ja lounastaa. Tätä ajatusmaailmaa tukee kahvilan korkeat, puumaiset istutukset sekä rakennuksen viereinen terassialue."
+    - "Koko seinän kattanut akustinen seinäelementti vaimentaa tehokkaasti ruokailijoiden puheensorinaa ja puuviilupinnat pehmentävät korkean tilan tunnelmaa. Ravintolan yhteyteen rakennettiin myös kahvila, kabinetti ja eväiden syömiseen tarkoitettu piste. Kaikkien tilojen tuli soveltua myös muuhun kohtaamiseen. Kalusteratkaisuilla ja materiaalivaihdoksilla tilaan tuotiin kerroksellisuutta sekä monimuotoisuutta. Kaikki kiintokalusteet, kuten pöydät, akustiset pinnat, tiloja jakavat baaripöydät rimaseinineen ovat Kohinan tähän tilaan suunnittelemia elementtejä."
+    - "Kokonaisvaltainen suunnittelu luo näyttävän ja toimivan kokemuksen."
+    - "Kaikki kiintokalusteet, kuten pöydät, akustiset pinnat, tiloja jakavat baaripöydät rimaseinineen ovat Kohinan tähän tilaan suunnittelemia elementtejä."
+  roles: ["Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Valaistussuunnittelu", "Akustiikkasuunnittelu", "Kiintokalustesuunnittelu", "Konsepti", "Graafinen suunnittelu", "Palvelumuotoilu", "Projektinhallinta", "Työympäristökehitys"]
+  tags: ["Hospitality", "Jepua", "2021"]
+en:
+  title: "Mirka Home"
+  headline: "Staff restaurant, café, meeting centre, lobby and showroom"
+  kicker: "Commercial spaces · Hospitality"
+  summary: "A home base for Mirka’s staff at its headquarters and factory in Jepua: a restaurant world built around the idea of a park."
+  before:
+    - "Mirka’s headquarters and factory are in Jepua, near Vaasa. The building had space reserved for a staff restaurant and a meeting centre."
+    - "The space was high and bright, but acoustics and comfort needed special attention. Surfaces had to suit restaurant use, and the space was to become “Mirka Home”, a home base where people meet and feel at ease."
+  change:
+    - "Kohina came up with the idea of a park where employees can refresh and have lunch, supported by tall, tree-like plantings in the café and the terrace next to the building."
+    - "An acoustic element covering a whole wall dampens the sound of diners, and wood veneer surfaces soften the high space. All fixed furniture, such as tables, acoustic surfaces and bar tables with slatted walls, was designed by Kohina for this space."
+  result:
+    - "The restaurant, run by Mirka’s own kitchen staff, is joined by a café, a private dining room and a spot for packed lunches, all suited to other encounters too."
+  tags: ["Hospitality", "Jepua", "2021"]

@@ -1,0 +1,55 @@
+# Lähde: kohina.eu/projekti/viestimedia
+order: 27
+year: "2022"
+place: { fi: "Kamppi, Helsinki", en: "Kamppi, Helsinki" }
+area: "500 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/viestimedia_kortti.jpg
+coverAlt: { fi: "Viestimedia", en: "Viestimedia" }
+wide: ../../assets/projects/viestimedia/01.jpg
+wideAlt: { fi: "Viestimedia, avauskuva", en: "Viestimedia, opening image" }
+gallery:
+  - src: ../../assets/projects/viestimedia/02.jpg
+  - src: ../../assets/projects/viestimedia/03.jpg
+  - src: ../../assets/projects/viestimedia/04.jpg
+  - src: ../../assets/projects/viestimedia/05.jpg
+  - src: ../../assets/projects/viestimedia/06.jpg
+  - src: ../../assets/projects/viestimedia/07.jpg
+fi:
+  title: "Viestimedia"
+  headline: "Huolellisella suunnittelulla toteutettiin rohkea loikka huonetoimistosta hybriditoimistoon"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Projektin tärkein saavutus oli historiallisen rakennuksen muuttaminen moderniksi hybriditoimistoksi, jossa yhdistyvät vanhan kunnioittaminen ja tulevaisuus."
+  before:
+    - "Inspiraation lähteenä ja suunnittelun näyttämönä oli Maalaistentalo Kampissa, 1920-luvulla rakennettu historiallisesti suojeltu rakennus. Tavoitteena oli parantaa työyhteisön vuorovaikutusta, eri tahojen yhteistyötä, selkeyttää prosesseja, luoda uudet yhteiset pelisäännöt ja lisätä innovointia ja avoimuutta. Asiakas halusi rohkeasti muuntaa vanhan huonetoimiston hybriditoimistoksi, joka sisältää myös oman studion. Suunnittelun punaisena lankana toimi ajatus kestävyydestä ja klassisuudesta, joka istuu vanhan rakennuksen arkkitehtuuriin ja täydentää vanhan talon tarinoita uusilla, joita näissä tiloissa synnytetään."
+    - "Tilat toimivat kokoontumispaikkana sillä vaikka toimittajat tekevät itsenäistä työtä ja paljon etänä, tilat ovat yhteen tulemisen paikka silloin kun halutaan olla läsnä ja osallistua tekemiseen yhdessä."
+  change:
+    - "Projektin tärkein saavutus oli historiallisen rakennuksen muuttaminen moderniksi hybriditoimistoksi, jossa yhdistyvät vanhan kunnioittaminen ja tulevaisuus."
+    - "Inspiraation lähteinä olivat viestinnän toimialan ja työtapojen muutoksen synnyttämät tarpeet."
+    - "Kohteena olivat toimitilat Maalaistentalossa Kampissa, joka on 1920-luvulla rakennettu historiallisesti suojeltu rakennus."
+    - "Tavoitteena oli parantaa vuorovaikutusta, yhteistyötä, selkeyttää prosesseja, luoda uudet yhteiset pelisäännöt työntekemistä varten ja lisätä innovointia ja avoimuutta. Asiakas halusi rohkeasti muuntaa huonetoimiston hybriditoimistoksi, joka sisältää myös oman studion."
+    - "Suunnittelussa syntyi asiakkaalle hyötyjä, kuten selkeitä säästöjä toimitilakuluissa. Tilauudistuksen pääpaino oli vuorovaikutuksen parantamisessa, yhteistyön ja prosessien selkeyttämisessä, pelisääntöjen luomisessa sekä innovoinnin ja avoimuuden lisäämisessä."
+    - "Sisustusarkkitehtuurissa valittiin kotimaisia materiaaleja, kuten sertifioitua kotimaista puuta, joka vähentää hiilijalanjälkeä. Paikallista puusepän työtä käytettiin myös. Väri- ja materiaalivalinnoilla eroteltiin selvästi kaksi eri työskentelyaluetta."
+  result:
+    - "Projektin tärkein saavutus oli historiallisessa rakennuksessa sijaitsevan perinteisen huonetoimiston muuntaminen moderniksi hybriditoimistoksi, jossa yhdistyvät tarinoiden kautta menneisyys ja tulevaisuus."
+    - "Rakennuksen omistaja sai myös arvon nousua peruskorjauksen myötä. Työtilat tarjoavat nyt monipuoliset tilat ja mahdollisuuden erilaisiin aktiviteetteihin, kuten podcastien äänittämiseen, tuotekuvaamiseen, videotuotantoon ja haastatteluihin."
+    - "Historiallinen rakennus on muutettu kestävästi, vanhaa kunnioittaen nykypäivän tarpeisiin sopivaksi hybridityötilaksi, joka yhdistää vanhan ja uuden. Projektissa onnistuttiin toteuttamaan vahva osallistamisen prosessi ja kehittämään kiinteistöä kestävän kehityksen periaatteiden mukaisesti, mikä johti sekä parannettuun ekologisuuteen että kustannussäästöihin toimitilakuluissa. Projektissa korostui työympäristökehitys Kohinan työkalujen avulla muutoksen johtaminen, jotta muutos voitiin johtaa tiedolla ja toimialaa ymmärtävällä osaamisella."
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
+en:
+  title: "Viestimedia"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "The most significant achievement of the project was the transformation of a historic building into a modern hybrid office space that combines respect for the old and consideration for the future."
+  before:
+    - "The source of inspiration and the design stage was the Maalaistentalo building in Kamppi, a historically protected structure built in the 1920s. The goal was to enhance workplace interaction, collaboration among different parties, streamline processes, establish new shared guidelines, and increase innovation and openness. The client boldly aimed to transform the old individual office into a hybrid office, which also includes its own studio. The guiding principle of the design was sustainability and classic aesthetics, harmonizing with the architecture of the old building while enriching its stories with new narratives that these spaces would foster."
+    - "The spaces serve as a gathering point, as even though the journalists engage in independent work and remote tasks, the areas become a place of coming together when the desire is to be present and participate in collective efforts."
+  change:
+    - "The most significant achievement of the project was the transformation of a historic building into a modern hybrid office space that combines respect for the old and consideration for the future."
+    - "The sources of inspiration were the needs arising from changes in the communication industry and work practices. The target was the office space in the Maalaistentalo building in Kamppi, a historically protected building constructed in the 1920s."
+    - "The goal was to enhance interaction, collaboration, streamline processes, establish new shared guidelines for work, and increase innovation and transparency. The client wanted to boldly transform the individual office into a hybrid office space, which also includes its own studio."
+    - "The design resulted in benefits for the client, such as significant savings in office space costs. The main focus of the space renovation was on improving interaction, clarifying collaboration and processes, establishing guidelines, as well as enhancing innovation and openness."
+    - "In interior architecture, domestic materials were chosen, such as certified Finnish wood, which reduces the carbon footprint. Local carpentry work was also utilized. The color and material selections clearly delineated two distinct working areas."
+  result:
+    - "The most significant achievement of the project was the transformation of a traditional individual office located in a historic building into a modern hybrid office, where the past and future converge through narratives."
+    - "The building owner also experienced an increase in value due to the renovation. The workspace now offers versatile areas and opportunities for various activities, such as recording podcasts, product photography, video production, and interviews."
+    - "The historic building has been transformed sustainably, respecting the old, into a hybrid workspace that suits the needs of today, seamlessly blending the old and the new. The project successfully executed a strong participatory process and developed the property according to sustainable development principles, resulting in both improved ecological aspects and cost savings in office space expenses. The project emphasized workplace development through Kohina’s tools for change management, ensuring that the transformation was guided by data and expertise that understood the industry."
+  tags: ["Headquarters and offices", "Helsinki", "2022"]

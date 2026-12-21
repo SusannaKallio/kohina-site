@@ -1,0 +1,56 @@
+# Lähde: kohina.eu/projekti/nordisk-film
+order: 28
+year: "2022"
+place: { fi: "Helsinki", en: "Helsinki" }
+area: "500 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/nordisk-film_kortti.jpg
+coverAlt: { fi: "Nordisk Film", en: "Nordisk Film" }
+wide: ../../assets/projects/nordisk-film/01.jpg
+wideAlt: { fi: "Nordisk Film, avauskuva", en: "Nordisk Film, opening image" }
+gallery:
+  - src: ../../assets/projects/nordisk-film/02.jpg
+  - src: ../../assets/projects/nordisk-film/03.jpg
+  - src: ../../assets/projects/nordisk-film/04.jpg
+  - src: ../../assets/projects/nordisk-film/05.jpg
+  - src: ../../assets/projects/nordisk-film/06.jpg
+  - src: ../../assets/projects/nordisk-film/07.jpg
+  - src: ../../assets/projects/nordisk-film/08.jpg
+  - src: ../../assets/projects/nordisk-film/09.jpg
+  - src: ../../assets/projects/nordisk-film/10.jpg
+fi:
+  title: "Nordisk Film"
+  headline: "Tilat joissa tehdään elokuvia, suunniteltiin inspiroimaan ja kertomaan elokuvallista tarinaa"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Projektissa suunniteltiin tilat, joissa yrityksen tarina ja toimiala tulevat esiin sekä visuaalisesti että toiminnallisesti."
+  before:
+    - "Projektin tavoitteena oli tarjota asiakkaalle mahdollisimman vaivaton prosessi, joka tuottaisi kustannussäästöjä ja sujuisi tarkasti hallitussa aikataulussa. Näissä tavoitteissa onnistuttiin ja asiakkaan hyödyksi saatiin organisaation näköiset, persoonalliset tilat, jotka tukevat työnteon tehokkuutta esimerkiksi valaistuksen ja akustiikan avulla."
+    - "Tilatehokkuus ja kustannussäästöt olivat myös tärkeitä tekijöitä projektin suunnittelussa. Kohinan tehtäviin kuuluivat projektinhallinta, kustannuslaskelmat, kalustehankinnat ja -kilpailutukset sekä kustannusarviot."
+  change:
+    - "Projektissa suunniteltiin tilat, joissa yrityksen tarina ja toimiala tulevat esiin sekä visuaalisesti että toiminnallisesti."
+    - "Materiaalivalinnoissa keskityttiin poikkeaviin kokeiluihin, akustiikan ja hyvän äänimaailman korostamiseen sekä yrityksen maskotin, jääkarhun, sisällyttämiseen tiloihin."
+    - "Neuvottelutiloihin panostettiin erityisesti yhteistyön ja ideoiden kehittämisen mahdollistamiseksi."
+    - "Erilaiset huolellisesti taustoitetut sisustusratkaisut, akustiikka, valaistus, materiaali- ja kalustevalinnat tekivät tilasta elokuvallisen ja tarinallisen."
+  result:
+    - "Lopputuloksena syntyivät asiakkaalle toimialaan ja yrityksen tarinaan sopivat tilat, joissa työntekijöiden työskentelyä tuetaan optimaalisesti."
+    - "Projektin suunnittelussa keskityttiin akustiikkaan, valaistukseen sekä tarinallisuuteen ja elokuvamaisuuteen."
+    - "Asiakkaan hyödyksi saatiin tarinalliset ja toimivat tilat, joissa kustannussäästöt ja aikataulun hallinta olivat myös keskeisessä roolissa."
+    - "Kun haluatte rakentaa yrityksen tarinaa näkyväksi toimitiloissanne tai itsellenne omaa yrityskulttuurianne tukevat tilat, jotka inspiroivat työntekoa, olkaa yhteydessä!"
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
+en:
+  title: "Nordisk Film"
+  headline: "Spaces where movies are made, designed to inspire and narrate a cinematic story"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "In the project, spaces were designed where the company’s story and industry are showcased both visually and functionally."
+  before:
+    - "The project aimed to provide the client with a seamless process that would result in cost savings and be executed within a well-controlled timeframe. These objectives were successfully achieved, delivering spaces that reflect the organization’s identity and personality, enhancing work efficiency through elements like lighting and acoustics."
+    - "Space efficiency and cost savings were also important considerations in the project’s design. Kohina’s responsibilities included project management, cost calculations, furniture procurement and bidding, as well as cost estimates."
+  change:
+    - "In the project, spaces were designed where the company’s story and industry are showcased both visually and functionally."
+    - "The material selections focused on unique experiments, emphasizing acoustics and a good sound environment, as well as incorporating the company’s mascot, the polar bear, into the spaces."
+    - "Special emphasis was placed on the meeting rooms to facilitate collaboration and idea development."
+    - "Carefully researched interior solutions, acoustics, lighting, material, and furniture selections created a cinematic and narrative atmosphere in the space."
+  result:
+    - "The end result was the creation of spaces that align with the industry and the company’s narrative, providing optimal support for employees’ work."
+    - "In the design process, the focus was on acoustics, lighting, as well as narrative and cinematic elements. The client benefited from spaces that were both narrative-driven and functional, with cost savings and schedule management playing a central role."
+  tags: ["Headquarters and offices", "Helsinki", "2022"]

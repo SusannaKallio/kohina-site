@@ -1,0 +1,65 @@
+# Lähde: kohina.eu/projekti/destia
+order: 20
+year: "2023"
+place: { fi: "Tripla, Helsinki", en: "Tripla, Helsinki" }
+pillars: [workplaces]
+cover: ../../assets/projects/destia_kortti.jpg
+coverAlt: { fi: "Destia", en: "Destia" }
+wide: ../../assets/projects/destia/01.jpg
+wideAlt: { fi: "Destia, avauskuva", en: "Destia, opening image" }
+gallery:
+  - src: ../../assets/projects/destia/02.jpg
+  - src: ../../assets/projects/destia/03.jpg
+  - src: ../../assets/projects/destia/04.jpg
+  - src: ../../assets/projects/destia/05.jpg
+  - src: ../../assets/projects/destia/06.jpg
+  - src: ../../assets/projects/destia/07.jpg
+  - src: ../../assets/projects/destia/08.jpg
+  - src: ../../assets/projects/destia/09.jpg
+fi:
+  title: "Destia"
+  headline: "Muutosmatka huonekonttorista brändi-ilmeen mukaiseksi hybridityötilaksi"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Etsittiin laajempaa työkulttuurin muutosta, ei pelkästään toimitilojen muutosta."
+  before:
+    - "Tavoitteena toimitilojen pienentäminen ja säästöt: Alun perin päämääränä oli vähentää toimitilojen pinta-alaa ja saavuttaa taloudellisia säästöjä."
+    - "Laajempi kulttuurin muutos: Samanaikaisesti pääkonttorin muutoksen ja uudistuksen kanssa Destia halusi käynnistää laajamittaisen kulttuurimuutoksen."
+    - "Työntekijöiden houkuttelu: Tavoitteena oli myös houkutella työntekijöitä toimistolle ja samalla vahvistaa yrityksen brändin mukaista ilmettä, luomalla viihtyisät, toiminnalliset ja brändin ilmeen mukaiset tilat."
+  change:
+    - "Etsittiin laajempaa työkulttuurin muutosta, ei pelkästään toimitilojen muutosta. Samanaikaisesti pyrittiin kustannussäästöihin."
+    - "Muutoksessa haluttiin aktiivisesti kuunnella työntekijöitä, ja tämän pohjalta päädyttiin uuteen keskeiseen pääkonttorin sijaintiin."
+    - "Uusi keskeinen sijainti palveluiden läheisyydessä vahvistaa työnantajamielikuvaa, tehostaa rekrytointiprosessia ja samalla parantaa työntekijöiden viihtyvyyttä."
+    - "Lisäksi uusi sijainti mahdollisti merkittäviä säästöjä. Uusissa tiloissa hyödynnetään esimerkiksi yhteiskäyttötiloja yhdessä toisen yrityksen kanssa."
+    - "Sisustusarkkitehtonisissa ratkaisuissa keskeistä oli vastuullisuus, laatu ja yhteisöllisyys."
+    - "Kaikki toimiston työpisteet varusteltiin korkeatasoisesti ja niin, että kuka tahansa voi työskennellä millä tahansa työpisteellä."
+    - "Lisäksi vanhoja kalusteita hyödynnettiin uudelleen kunnostamalla ne ja sijoittamalla uudelleen."
+    - "Tilaan suunniteltiin erilaisia työskentelyalueita, jotka mahdollistavat niin tehokkaan tiimityöskentelyn kuin yksityisyyttä kaipaavan rauhallisen työskentelyn."
+  result:
+    - "Hankkeen merkittävin saavutus oli Destian pääkonttorin uusi keskeinen sijainti, joka löytyi Kohinan avustuksella. Tämä muutos vahvistaa brändin asemaa ja lisää työntekijöiden viihtyvyyttä huomattavasti."
+    - "Lisäksi saavutettiin huomattavia säästöjä sekä välillisissä että välittömissä kuluissa, ja tilojen tehokkuus parani peräti 57 prosentilla. Autopaikkojen tarve väheni myös 70 prosenttia."
+    - "Uuden ajan hybriditoimitilat viestivät vahvasti yrityksen brändiä ja tarjoavat joustavia työskentelyratkaisuja muuttuviin tarpeisiin. Samalla työkulttuuri on muuttunut avoimemmaksi ja yhteisöllisemmäksi."
+  roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys", "Graafinen suunnittelu"]
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2023"]
+en:
+  title: "Destia"
+  headline: "Transformation journey from office space to hybrid workspace in line with the brand identity"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "In the change, we wanted to actively listen to the employees, and based on this, we decided on a new central headquarters location."
+  before:
+    - "Aiming to reduce office space and achieve cost savings: Originally, the goal was to reduce the office space area and realize financial savings."
+    - "A broader cultural change: Simultaneously with the headquarters transformation and renewal, Destia wanted to initiate a large-scale cultural change."
+    - "Attracting employees: The goal was also to attract employees to the office and, at the same time, strengthen the company’s brand identity by creating comfortable, functional, and brand-aligned spaces."
+  change:
+    - "In the change, we wanted to actively listen to the employees, and based on this, we decided on a new central headquarters location."
+    - "The new central location near the services strengthens the employer image, makes the recruitment process more efficient and at the same time improves employee comfort."
+    - "In addition, the new location enabled significant savings. In the new facilities, for example, shared facilities are used together with another company."
+    - "Responsibility, quality and sense of community were central to the interior architectural solutions."
+    - "All workstations in the office were equipped to a high standard so that anyone can work at any workstation."
+    - "In addition, old furniture was reused by refurbishing and repositioning it."
+    - "Various working areas were designed for the space, which enable both efficient teamwork and quiet, privacy-demanding work."
+  result:
+    - "“The project’s most significant achievement was the new central location of Destia’s headquarters, which was found with the assistance of Kohina. This change strengthens the brand’s position and significantly enhances employee comfort."
+    - "Furthermore, significant cost savings were achieved in both direct and indirect expenses, and space efficiency improved by as much as 57 percent. The need for parking spaces also decreased by 70 percent."
+    - "The modern hybrid office spaces strongly convey the company’s brand and provide flexible working solutions for changing needs. At the same time, the work culture has become more open and collaborative."
+  roles: ["Architecture", "Furniture Design", "Concept", "Project Management", "Principal design", "Interior architecture", "Work environment development", "Graphic design"]
+  tags: ["Headquarters and offices", "Helsinki", "2023"]

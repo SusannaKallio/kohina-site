@@ -1,0 +1,68 @@
+# Lähde: kohina.eu/projekti/metaverse-lab
+order: 39
+year: "2023"
+place: { fi: "Pääkaupunkiseutu", en: "Southern Finland" }
+area: "50 m²"
+pillars: [commercial]
+cover: ../../assets/projects/metaverse-lab_kortti.jpg
+coverAlt: { fi: "Metaverse Lab", en: "Metaverse Lab" }
+wide: ../../assets/projects/metaverse-lab/01.jpg
+wideAlt: { fi: "Metaverse Lab, avauskuva", en: "Metaverse Lab, opening image" }
+gallery:
+  - src: ../../assets/projects/metaverse-lab/02.jpg
+  - src: ../../assets/projects/metaverse-lab/03.jpg
+  - src: ../../assets/projects/metaverse-lab/04.jpg
+  - src: ../../assets/projects/metaverse-lab/05.jpg
+  - src: ../../assets/projects/metaverse-lab/06.jpg
+  - src: ../../assets/projects/metaverse-lab/07.jpg
+  - src: ../../assets/projects/metaverse-lab/08.jpg
+fi:
+  title: "Metaverse Lab"
+  headline: "Uudenlainen innovointiympäristö"
+  kicker: "Kaupalliset tilat · Showroom"
+  summary: "Metaverse Lab luo ainutlaatuisia vuorovaikutuskokemuksia, jotka vahvistavat brändiä ja luovat lisäarvoa niin yritykselle kuin asiakkaille."
+  before:
+    - "Metaverse Labin suunnittelu ja toteutus edellyttivät kokonaisvaltaista lähestymistapaa, jossa huomioitiin useita eri näkökohtia, kuten tekniset vaatimukset, käyttäjäkokemus, tilan toiminnallisuus ja vastuullisuus. Ammattitaitoinen projektinhallinta oli välttämätöntä onnistuneen lopputuloksen saavuttamiseksi."
+    - "Metaverse Labin projektilla oli tiukka aikataulu, jossa piti pysyä. Lisäksi teknologian nopea kehitys asetti omat haasteensa, kun uusia innovaatioita ja päivityksiä tuli ottaa huomioon projektin edetessä. Projektinjohtamisen ja resurssien hallinnan tarve korostui tässä yhteydessä."
+  change:
+    - "Metaverse Lab luo ainutlaatuisia vuorovaikutuskokemuksia, jotka vahvistavat brändiä ja luovat lisäarvoa niin yritykselle kuin asiakkaille."
+    - "Unohtumattomia käyttäjäkokemuksia ja innovatiivisia liiketoimintamahdollisuuksia virtuaalitodellisuuden (VR), lisätyn todellisuuden (AR) ja laajennetun todellisuuden (XR) avulla."
+    - "Asiakkaat voivat hyödyntää virtuaalista maailmaa luovasti ja tehokkaasti, olipa kyse sitten uusien tuotteiden prototyyppien testaamisesta, asiakastapahtumien järjestämisestä tai tiimityöskentelyn tehostamisesta."
+    - "Metaverse Lab avaa ovet yhteistyölle, innovaatioille ja ainutlaatuisille vuorovaikutuskokemuksille VR:n, AR:n ja XR:n kautta, joka vahvistaa brändiä ja luo merkittävää lisäarvoa sekä yritykselle että heidän asiakkailleen."
+    - "Seuraava askel kokonaisvaltaisessa kehityksessä."
+    - "Metaverse Lab on luonnollinen jatkumo pääkonttorin aikaisemmille innovaatioille. Se on osa laajempaa kokonaisuutta, joka yhdistää Kohinan suunnitteleman vastaanottoaulan, Business Studion ja demotilat yhteen saumattomaksi virtuaaliseksi ekosysteemiksi."
+    - "Metaverse Labin suunnittelu vaati kokonaisvaltaista lähestymistapaa, jonka keskiössä oli tilan luominen, joka tarjoaa futuristisen ja orgaanisen ympäristön ryhmien liikkumiselle ja eri laitteiden demottamiselle."
+    - "Ydinajatuksena oli luoda kävijöille unohtumaton kokemus kiehtovassa ympäristössä."
+    - "Tilaan rakennettiin koko tilaa ympäröivä kiintokaluste, joka yhdistää näytöt ja kaiken tarvittavan tekniikan. Tämä ratkaisu mahdollistaa kävijöiden osallistumisen erilaisiin interaktiivisiin aktiviteetteihin ympäri tilaa."
+    - "Akustiikka ja äänentoisto on hienosäädetty tukemaan kokonaisvaltaista elämyksellisyyttä ja miellyttävää kokemusta. Lisäksi valaistusta voidaan ohjelmoida piste pisteeltä, mikä mahdollistaa tilan tunnelman muokkaamisen eri aktiviteettien ja käyttötarkoitusten mukaan."
+    - "Tämä kaikki yhdessä tekee Metaverse Labista paikan, jossa jokainen hetki on vaikuttava ja jokainen vierailu unohtumaton."
+  result:
+    - "Metaverse Lab on erittäin houkutteleva ja vetovoimainen paikka, joka herättää uteliaisuutta ja kiinnostusta sekä asiakkaissa että sidosryhmissä. Lisäksi se tarjoaa sisäisen työntekijä- ja asiakaspolun, mikä edistää sekä sisäistä että ulkoista viestintää ja yhteistyötä."
+    - "Metaverse Lab on sijoitettu luontevasti pääkonttorirakennuksen osaksi ja täydentää siten laajempaa kokonaisuutta. Sen optimaalinen sijainti ja sulautuminen ympäristöönsä tekevät siitä houkuttelevan kohteen niin sisäisille kuin ulkoisille sidosryhmille."
+  roles: ["Arkkitehtuuri I Sisustusarkkitehtuuri I Konsepti I Kalustesuunnittelu", "Projektinhallinta", "Palvelumuotoilu I Graafinen suunnittelu I Valaistussuunnittelu"]
+  tags: ["Showroom", "Pääkaupunkiseutu", "2023"]
+en:
+  title: "Metaverse Lab"
+  headline: "A new kind of innovation environment"
+  kicker: "Commercial spaces · Showroom"
+  summary: "Metaverse Lab creates unique interaction experiences that strengthen the brand and create added value for both the company and customers."
+  before:
+    - "The design and implementation of Metaverse Lab required a comprehensive approach, considering various aspects such as technical requirements, user experience, space functionality, and sustainability. Professional project management was essential for achieving a successful outcome."
+    - "The project for Metaverse Lab had a tight schedule that needed to be adhered to. Additionally, the rapid pace of technological advancements posed its own challenges, requiring the incorporation of new innovations and updates as the project progressed. Effective project management and resource allocation were crucial in this context"
+  change:
+    - "Metaverse Lab creates unique interaction experiences that strengthen the brand and create added value for both the company and customers."
+    - "Unforgettable user experiences and innovative business opportunities through virtual reality (VR), augmented reality (AR), and extended reality (XR)."
+    - "Customers can creatively and effectively utilize the virtual world, whether it’s for testing new product prototypes, organizing customer events, or enhancing team collaboration."
+    - "Metaverse Lab opens doors to collaboration, innovation, and unique interactive experiences through VR, AR, and XR, strengthening the brand and creating significant added value for both the company and its customers."
+    - "The next step in comprehensive development."
+    - "Metaverse Lab serves as a natural continuation of previous innovations at the headquarters. It’s part of a larger framework that integrates the reception area, Business Studio, and demo spaces designed by Kohina into a seamless virtual ecosystem."
+    - "The design of Metaverse Lab required a comprehensive approach, focusing on creating a space that provides a futuristic and organic environment for group interactions and demonstrations of various devices"
+    - "The core idea was to create an unforgettable experience for visitors within a captivating environment."
+    - "The space features a built-in fixture surrounding the entire area, seamlessly integrating screens and all necessary technology. This solution allows visitors to engage in various interactive activities throughout the space."
+    - "Acoustics and sound systems have been finely tuned to support a comprehensive and immersive experience. Additionally, the lighting can be programmed point by point, allowing the ambiance of the space to be tailored to different activities and purposes."
+    - "All of these elements come together to make Metaverse Lab a place where every moment is impactful and every visit is unforgettable."
+  result:
+    - "Metaverse Lab is an extremely attractive and compelling destination, arousing curiosity and interest among both customers and stakeholders. Additionally, it provides an internal employee and customer journey, promoting both internal and external communication and collaboration."
+    - "Strategically positioned as part of the headquarters building, Metaverse Lab seamlessly complements the broader context. Its optimal location and integration into the surroundings make it an appealing destination for both internal and external stakeholders."
+  roles: ["Architecture", "Interior Architecture", "Concept", "Furniture Design", "Project Management", "Service Design", "Graphic Design", "Lighting Design"]
+  tags: ["Showroom", "Southern Finland", "2023"]

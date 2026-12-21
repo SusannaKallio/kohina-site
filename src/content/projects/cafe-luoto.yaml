@@ -1,0 +1,56 @@
+# Lähde: kohina.eu/projekti/cafe-luoto
+order: 44
+year: "2022"
+place: { fi: "Suomi", en: "Finland" }
+area: "200 m²"
+pillars: [commercial]
+cover: ../../assets/projects/cafe-luoto_kortti.jpg
+coverAlt: { fi: "Cafe Luoto", en: "Cafe Luoto" }
+wide: ../../assets/projects/cafe-luoto/01.jpg
+wideAlt: { fi: "Cafe Luoto, avauskuva", en: "Cafe Luoto, opening image" }
+gallery:
+  - src: ../../assets/projects/cafe-luoto/02.jpg
+  - src: ../../assets/projects/cafe-luoto/03.jpg
+  - src: ../../assets/projects/cafe-luoto/04.jpg
+  - src: ../../assets/projects/cafe-luoto/05.jpg
+  - src: ../../assets/projects/cafe-luoto/06.jpg
+fi:
+  title: "Cafe Luoto"
+  headline: "Asiakkaat ovat löytäneet kutsuvan kahvilan organisaation kampuksen sydämessä"
+  kicker: "Kaupalliset tilat · Hospitality"
+  summary: "Kun organisaatiolla on laajalle levittyvä, kampusmainen toimipiste, tärkeä kohtaamispiste tukee sosiaalista elämää: kahvila kutsuu kohtaamaan, mahdollistaa yhteisöllisyyttä ja yhdessä työskentelyä."
+  before:
+    - "Organisaatiossa haluttiin siirtyä hybridityöhön ja monitilaympäristöön. Kiinteistöt olivat peruskorjauksen tarpeessa, toiseen osaan tehtiin perusteellisemmat korjaukset sisäilmaongelmia parantamaan ja samassa yhteydessä huonetoimisto muunnettiin nykyaikaiseksi hybriditoimistoksi. Kun samalla oli käynnissä brändiuudistus ja oli aika työkulttuurin muutokselle, toimivat uudet, uudistetun brändin mukaiset tilat vetovoimaisena rekrytointivalttina."
+    - "Tavoitteena oli, että kaikissa uudistettavissa tiloissa pitää pystyä työskentelemään, eli käytännössä kaikki tilat soveltuvat kalusteiltaan työskentelyyn."
+    - "Kun organisaatiolla on laajalle levittyvä, kampusmainen toimipiste, kohtaamispisteeksi sosiaalista elämää varten suunniteltiin rento kahvila, joka kutsuu kohtaamaan, mahdollistaa yhteisöllisyyttä ja yhdessä työskentelyä."
+  change:
+    - "Kun organisaatiolla on laajalle levittyvä, kampusmainen toimipiste, tärkeä kohtaamispiste tukee sosiaalista elämää: kahvila kutsuu kohtaamaan, mahdollistaa yhteisöllisyyttä ja yhdessä työskentelyä."
+    - "Materiaaleihin ja värivalintoihin haettiin inspiraatiota niin yrityksen brändiväreistä kuin yrityksen toimialasta. Sisustukseen tuotiin erilaisia elementtejä, jotka lisäävät tilan vetovoimaa ja tunnetta."
+    - "Kahvilassa optimoitiin mahdollisimman täydellisesti se, miten yksi henkilö voi operoida sekä kahvilaa että ravintolaa ja hyödyntää ravintolan keittiötä kahvilan tuotteiden esivalmisteluissa."
+  result:
+    - "Laajassa työympäristöparannus-projektissa ensimmäisenä toteutettiin henkilöstöravintolan yhteyteen työskentelykahvila. Kahvilasta suunniteltiin matalan kynnyksen luonteva tapaamispaikka. Suunnittelussa eläydyttiin työntekijäpolkuun, siihen miten työpäivän eri elementit saadaan sujuvaksi ja miten kahvila palvelee työpäivän eri vaiheiden ja työtehtävien aikana."
+    - "Kahvilassa pyrittiin toiminnallisesti optimoimaan täydellisesti se, miten yksi henkilö voi operoida sekä kahvilaa että ravintolaa ja hyödyntää ravintolan keittiötä kahvilan tuotteiden esivalmisteluissa."
+    - "Vitriinit ja muut kahvilan tarjoilukalusteet suunniteltiin niin että tarjolla voi olla kausituotteita ja erilaisia tuotteita pienestä lounaasta välipalaan."
+    - "Kaikki kahvilan kalusteet ja pinnat ovat helppoja ylläpitää, kestävät kulutusta ja soveltuvat ruokailuun. Tilassa akustiikalla ja valaistuksella iso merkitys, se on suunniteltu viihtyisäksi ja siellä puhuminen ja oleskeleminen on miellyttävää. Asiakaspaikkojen määrä on maksimoitu."
+    - "Eri kokoisille ryhmille löytyy erikokoisia kalusteryhmiä ja kasvit luovat viihtyisää tunnelmaa."
+  roles: ["Pääsuunnittelu", "Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Akustiikkasuunnittelu", "Valaistussuunnittelu", "Konsepti", "Kiintokalustesuunnittelu", "Palvelumuotoilu", "Graafinen suunnittelu", "Projektinhallinta"]
+  tags: ["Hospitality", "Suomi", "2022"]
+en:
+  title: "Cafe Luoto"
+  headline: "Customers have found a welcoming cafe in the heart of the organization’s campus"
+  kicker: "Commercial spaces · Hospitality"
+  summary: "When an organization has a widespread, campus-like location, an important meeting point supports social life: the cafe invites you to meet, enables community and working together."
+  before:
+    - "The organization wanted to move to hybrid working and a multi-space environment. The properties required renovation, the second part underwent a more thorough renovation to fix indoor air problems, and at the same time the room office was converted into a modern hybrid office. When the brand renewal and work culture change took place at the same time, the new facilities served as an attractive recruitment tool in line with the renewed brand."
+    - "The goal was that all the premises to be renovated are functional, i.e. practically all the premises are suitable for working from their furniture. When the organization has a large campus-like office, a relaxed cafe was designed as a meeting place for social life, which invites to meet, enables community and working together."
+  change:
+    - "When an organization has a widespread, campus-like location, an important meeting point supports social life: the cafe invites you to meet, enables community and working together."
+    - "The materials and color choices are inspired by the company’s brand colors and the industry. Various elements were introduced into the interior, which increase the appeal and feel of the space."
+    - "In the cafe, the way in which one person can control both the cafe and the restaurant and use the restaurant’s kitchen for the pre-preparation of the cafe’s products was optimized as completely as possible."
+  result:
+    - "In an extensive project to improve the working environment, a functioning cafeteria was first implemented in connection with the staff restaurant. The cafe was designed as a natural meeting place with a low threshold. The planning focused on the employee path, how to make the different elements of the working day run smoothly and how the cafe serves at different stages of the working day and tasks."
+    - "Operationally, the aim was to perfectly optimize how one person can control both the cafe and the restaurant and utilize the restaurant’s kitchen in the pre-preparation of the cafe’s products."
+    - "The showcases and other serving furniture of the cafe were designed in such a way that there are seasonal products and a variety of products from a small lunch to a snack."
+    - "All the cafe’s furniture and surfaces are easy to maintain, durable and suitable for eating. Acoustics and lighting play a big role in the space, it’s designed to be comfortable and it’s nice to chat and hang out there. The number of customer places has been maximized. There are furniture groups of different sizes for groups of different sizes, and plants create a cozy atmosphere."
+  roles: ["Principal Design", "Architecture", "Interior Architecture", "Acoustic Design", "Lighting Design", "Fixed Furniture design", "Concept Design", "Service Design", "Graphic Design", "Project Management"]
+  tags: ["Hospitality", "Finland", "2022"]

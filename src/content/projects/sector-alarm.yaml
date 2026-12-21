@@ -1,0 +1,50 @@
+# Lähde: kohina.eu/projekti/sector-alarm
+order: 32
+year: "2020"
+place: { fi: "Pitäjänmäki, Helsinki", en: "Pitäjänmäki, Helsinki" }
+area: "1 250 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/sector-alarm_kortti.jpg
+coverAlt: { fi: "Sector Alarm", en: "Sector Alarm" }
+wide: ../../assets/projects/sector-alarm/01.jpg
+wideAlt: { fi: "Sector Alarm, avauskuva", en: "Sector Alarm, opening image" }
+gallery:
+  - src: ../../assets/projects/sector-alarm/02.jpg
+  - src: ../../assets/projects/sector-alarm/03.jpg
+  - src: ../../assets/projects/sector-alarm/04.jpg
+  - src: ../../assets/projects/sector-alarm/05.jpg
+  - src: ../../assets/projects/sector-alarm/06.jpg
+  - src: ../../assets/projects/sector-alarm/07.jpg
+fi:
+  title: "Sector Alarm"
+  headline: "Tunnelmallinen toimisto, joka tukee työyhteisön kaikkea toimintaa"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Brändivärien murretut sävyt tekevät Sector Alarmlaisten tiloista ajattomammat ja pehmeämmät."
+  before:
+    - "Sector Alarmin vuokrasopimus Pasilassa oli päättymässä ja he tarvitsivat myös suuremmat tilat kasvun tueksi. Toimiston muuton yhteydessä oli luonteva ajankohta pohtia tilojen toimivuutta ja tunnelmaa yhdessä henkilöstön kanssa. Myyjille ja muille sidosryhmille haluttiin viihtyisä toimisto, johon on kiva tulla. Toiveena olivat tilat, jotka tukevat Sector Alarmin kansainvälistä brändiä ja arvoja, kuitenkin niin, että myös paikallisuudelle jää tilaa."
+    - "Henkilöstö pääsi antamaan palautetta Sector Way -työympäristökyselyssä, jossa pureuduttiin työtiloihin, -käytäntöihin ja -välineisiin. Kyselyssä selvisi, että työympäristön toivottiin olevan ennen kaikkea viihtyisä, muunneltava ja käytännöllinen. Henkilöstö toivoi tilojen ja työtapojen tukevan yhteisöllisyyttä ja vapaata keskustelua. Toisaalta korostettiin tarvetta työrauhalle ja hiljaisille tiloille."
+  change:
+    - "Brändivärien murretut sävyt tekevät Sector Alarmlaisten tiloista ajattomammat ja pehmeämmät."
+    - "Sector Alarmin työyhteisön tilat ovat tunnelmallinen oma maailmansa, jossa rauha ja yhteisöllisyys kohtaavat. Aikaa jää myös vapaamuotoisemmille kohtaamisille, joita varten luotiin tunnelmallinen keittiö- ja lounge-tila."
+  result:
+    - "Tiloista luotiin uniikki kokonaisuus, johon Sector Alarmlaiset voivat kokoontua yhdessä ja joka tukee eri työryhmien tarpeita. Toimistoon suunniteltiin toimivat työskentelytilat jokaisen tiimin tarpeisiin sekä tunnelmaltaan vahvoja lounge- ja kokoustiloja. Tiloihin suunniteltiin myös tarkkaa keskittymistä vaativiin tehtäviin vetäytymishuoneita, joissa voi työskennellä ergonomisesti omassa rauhassa. Toimistossa on huomioitu myös erityistarpeita; jos kärsii esimerkiksi migreenistä, voi vetäytyä täysin pimeään huoneeseen palautumaan."
+    - "Suunnittelussa otettiin huomioon Ruotsin pääkonttorin sisustuskonsepti, johon lisättiin paikallisia elementtejä. Kohteeseen suunniteltiin oma sisustuskonsepti tiiviissä yhteistyössä asiakkaan kanssa. Toimistosta luotiin rauhallinen kokonaisuus käyttämällä skandinaaviseen tyyliin murrettuja sävyjä ja ajattomia kaluste- ja materiaalivalintoja. Sector Alarmin visuaalisen ilmeen tunnusomaisista elementeistä juonnettiin mustat kattoalueet, parkettilattia, punaisen sävyt ja kultainen neuvotteluhuone. Kokonaisuudesta syntyi dynaaminen ja persoonallinen toimistotila."
+  quotes:
+    - { text: "Meillä on aivan valtavan hieno toimisto. Kohinalla oli suuri rooli suunnittelussa.", who: "Operatiivinen johtaja, Sector Alarm" }
+    - { text: "Sen lisäksi, että tiloista tehtiin ulkonäöllisesti upeat, tehtiin niistä myös toimivat, viihtyisät ja käytännölliset. Samassa rakennettiin 100% standardit täyttävä hälytyskeskus.", who: "Operatiivinen johtaja, Sector Alarm" }
+  roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2020"]
+en:
+  title: "Sector Alarm"
+  headline: "An atmospheric office that supports everything the team does"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "A larger office for Sector Alarm’s growth, with team spaces, atmospheric lounges and quiet rooms, and an alarm centre built to full standards."
+  before:
+    - "Sector Alarm’s lease in Pasila was ending, and the company needed more space to grow. Sales staff and other stakeholders were to get an office they enjoy coming to, supporting the international brand while leaving room for local character."
+    - "In the Sector Way workplace survey, staff said the workplace should above all be comfortable, adaptable and practical, support community and open discussion, and also offer quiet places to concentrate."
+  change:
+    - "Kohina created a dedicated interior concept with the client, based on the Swedish headquarters’ concept with local elements added. Black ceiling areas, parquet, shades of red and a golden meeting room come from Sector Alarm’s visual identity."
+    - "Muted Scandinavian tones and timeless furniture and materials make the office calm."
+  result:
+    - "Every team has working spaces that suit its needs, with lounges, meeting rooms and retreat rooms for focused work. Special needs were considered too: someone with a migraine can rest in a completely dark room."
+  tags: ["Headquarters and offices", "Helsinki", "2020"]

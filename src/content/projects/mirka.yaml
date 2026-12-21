@@ -1,0 +1,49 @@
+# Lähde: kohina.eu/projekti/mirka
+order: 31
+year: "2019"
+place: { fi: "Vaasa", en: "Vaasa" }
+area: "500 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/mirka_kortti.jpg
+coverAlt: { fi: "Mirka", en: "Mirka" }
+wide: ../../assets/projects/mirka/01.jpg
+wideAlt: { fi: "Mirka, avauskuva", en: "Mirka, opening image" }
+gallery:
+  - src: ../../assets/projects/mirka/02.jpg
+  - src: ../../assets/projects/mirka/03.jpg
+  - src: ../../assets/projects/mirka/04.jpg
+  - src: ../../assets/projects/mirka/05.jpg
+fi:
+  title: "Mirka"
+  headline: "Vaasan toimitilat pilottina laajemmalle työympäristön muutokselle"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Keittiöstä luotiin kohtaamispaikka, joka kutsuu viettämään aikaa yhdessä työpäivien aikana."
+  before:
+    - "Mirka tarvitsi Vaasasta toimipisteen, joka tukee liikkuvaa työtä ja ilahduttaa työntekijöitä. Työntekijöille haluttiin luoda modernimpi, monipuolisempi ja helpommin saavutettava työympäristö. Business Parkissa sijaitsevat tilat tuli mitoittaa joustavasti 30 – 50 hengelle. Asiakkaan toiveena oli, että Vaasan toimitilat toimisivat pilottina tuleville työympäristön muutoksille. Mirkan brändin tuli välittyä läpi tilojen."
+  change:
+    - "Keittiöstä luotiin kohtaamispaikka, joka kutsuu viettämään aikaa yhdessä työpäivien aikana."
+    - "Yllätyksellisyyttä tiloihin tuovat Mirkan brändin keltaiset ja mustat yksityiskohdat."
+  result:
+    - "Vaasan toimitilat suunniteltiin monitilatoimistoksi, joka tukee joustavaa työntekoa. Työtä tehdään avotilassa, tiimi- ja kohtaamistiloissa sekä sisäisissä tukitiloissa. Neuvotteluhuoneet ja taukotila sekä hiljainen työtila tukevat työpäivien sujuvuutta. Tiloista tehtiin myös vaihtoehtoinen layout, joka mahdollistaa jopa 50 työpisteen mahduttamisen toimistoon."
+    - "Toimiston visuaalinen idea kuvastaa yhtiön skandinaavisia juuria. Mirka-tunnelma välittyy heti sisään astuttaessa. Aulasta luotiin kohtaamispaikka, joka on helppo tunnistaa Mirka-logon ansiosta heti hisseistä tultaessa. Maanläheisen ja aikaa kestävän kokonaisuuden tehosteväreinä käytettiin mustaa ja keltaista. Materiaaleissa korostuu puu, mikä on Mirkan yritysilmeelle tunnusomaista."
+  quotes:
+    - { text: "Täällä on rauha ja harmoninen värimaailma.", who: "Työntekijä, Mirka" }
+  roles: ["Pääsuunnittelu", "Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
+  tags: ["Pääkonttorit ja toimistot", "Vaasa", "2019"]
+en:
+  title: "Mirka"
+  headline: "Vaasa Office as a Pilot for Workplace Renewal"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "The kitchen area was turned into an inviting place for gatherings throughout the day."
+  before:
+    - "Mirka needed a more modern office from Vaasa that supports versatile ways of working. The goal was to create a space that would be easier to access and bring joy to those working there. Located in a business park, the spaces were to be designed for 30 – 50 employees. The focus of the design was to incorporate the Mirka brand and to find potential solutions for future workplace renewals."
+  change:
+    - "The kitchen area was turned into an inviting place for gatherings throughout the day."
+    - "Yellow and black details typical to the Mirka brand create a more interesting overall feel."
+  result:
+    - "The Vaasa office was designed as an activity based office, supporting flexible ways of working. Open work area, team and shared spaces as well as other support spaces can all be used for working. Meeting rooms and a break area as well as a space allocated for silent work further improve the usability. To incorporate up to 50 people, a second version of the layout plan was drawn for possible future growth."
+    - "The visual idea of the office reflects Mirka’s Scandinavian roots. The Mirka-feel can be sensed immediately when entering the office. The lobby serves as a meeting place that can be easily recognized, thanks to the Mirka logo on the wall. Yellow and black were used as accent colors in the otherwise timeless and earthy whole. Customary to Mirka’s corporate identity, plenty of wood was used throughout the workplace."
+  quotes:
+    - { text: "There’s a calm feel and a harmonious color scheme.", who: "Employee, Mirka" }
+  roles: ["Principal design", "Architecture", "Furniture design", "Concept", "Project Management", "Interior architecture", "Workspace development"]
+  tags: ["Headquarters and offices", "Vaasa", "2019"]

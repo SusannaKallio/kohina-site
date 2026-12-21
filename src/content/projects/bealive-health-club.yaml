@@ -1,0 +1,58 @@
+# Lähde: kohina.eu/projekti/bealive-health-club
+order: 36
+year: "2018"
+place: { fi: "Töölö, Helsinki", en: "Töölö, Helsinki" }
+area: "500 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/bealive-health-club_kortti.jpg
+coverAlt: { fi: "BeAlive Health Club", en: "BeAlive Health Club" }
+wide: ../../assets/projects/bealive-health-club/01.jpg
+wideAlt: { fi: "BeAlive Health Club, avauskuva", en: "BeAlive Health Club, opening image" }
+gallery:
+  - src: ../../assets/projects/bealive-health-club/02.jpg
+  - src: ../../assets/projects/bealive-health-club/03.jpg
+  - src: ../../assets/projects/bealive-health-club/04.jpg
+  - src: ../../assets/projects/bealive-health-club/05.jpg
+  - src: ../../assets/projects/bealive-health-club/06.jpg
+  - src: ../../assets/projects/bealive-health-club/07.jpg
+  - src: ../../assets/projects/bealive-health-club/08.jpg
+  - src: ../../assets/projects/bealive-health-club/09.jpg
+  - src: ../../assets/projects/bealive-health-club/10.jpg
+  - src: ../../assets/projects/bealive-health-club/11.jpg
+fi:
+  title: "BeAlive Health Club"
+  headline: "Suunnitteluprojektin kohteena inspiroiva hyvinvointikeidas Töölössä"
+  kicker: "Työympäristöt · Hyvinvointi- ja terveystilat"
+  summary: "Projektin tavoitteena oli luoda uusi toiminnallinen konsepti, joka maksimoi tilatehokkuuden, tarjoaa tilavammat saunat ja peseytymistilat sekä sisältää asiakasloungen."
+  before:
+    - "BeAlive merkitsee elämistä tässä hetkessä. Se pyrkii kannustamaan kaikkia nauttimaan elämästä liikkumalla omien kehojen ja mielensä ehdoilla. Vaikka BeAlive suhtautuu liikuntaan ja elämään vakavasti, se korostaa myös niiden lähestymistapaa nautinnollisena kokemuksena. Tilassa tarjotaan erilaisia palveluita, kuten virvokkeita, smoothieita ja lisäpalveluita, ja kosmetologipalveluita ja -hoitoja samassa tilassa, tarjoten asiakkaille kokonaisvaltaisen hyvinvointikokemuksen. Tätä tarinaa ja ajattelua tilojen haluttiin heijastavan."
+    - "Vanhaan arvokiinteistöön sijoittuminen aiheutti teknisiä haasteita, jotka voitettiin tehokkaan projektinhallinnan ja arkkitehtuuriosaamisen avulla. Lämmitys-, ilmanvaihto- ja putkijärjestelmien koordinointi oli ratkaisevassa asemassa projektin onnistuneessa toteutuksessa. Haasteena oli sisällyttää enemmän toimintoja olemassa olevaan tilaan, tehdä siitä houkutteleva ja kutsuva."
+    - "Tiukka aikataulu oli suurin haaste, mutta Kohinan aktiivinen projektinhallinta auttoi sen saavuttamisessa."
+  change:
+    - "Projektin tavoitteena oli luoda uusi toiminnallinen konsepti, joka maksimoi tilatehokkuuden, tarjoaa tilavammat saunat ja peseytymistilat sekä sisältää asiakasloungen."
+    - "Kohinan arkkitehdin ja sisustusarkkitehdin asiantuntemuksen yhdistäminen mahdollisti sujuvat neuvottelut tämän historiallisen kiinteistön muuttamiseksi."
+    - "Laajamittainen kunnostus, johon kuului uusien märkätilojen lisääminen, toteutettiin onnistuneesti tiukassa aikataulussa. Kohinan ymmärrys niin brändin rakentamisesta kuin arkkitehtuurisuunnittelustakin mahdollisti uuden liiketoiminnan käynnistymisen aikataulussa pysyen."
+    - "Suunnittelussa painotettiin erityisesti asiakaspolkua ja sisäänkäyntialueita varmistaen, että palvelut olivat hyvin järjestettyjä ja harmonisoituja. Asiakaslounge loi tilaan BeAlive:n tarinaa välittävän tunnelman."
+    - "Venyttelyalue erotettiin pääkuntosali-alueesta, ja laitteiden sijoittelua optimoitiin rauhallisia treenialueita luoden. Suunnittelussa korostui myös visuaalisesti houkutteleva brändi-ilme tiloissa, joka vahvisti kokonaisvaltaista tunnelmaa."
+  result:
+    - "Pukeutumis- ja saunatilat suunniteltiin mukavuuden ja kätevyyden maksimoimiseksi, tarjoten riittävästi tilaa kauneushoitoihin sekä tarvittavat työkalut ja tuotteet. Tavoitteena oli tarjota ripaus ylellisyyttä täydentämään kuntosalikokemusta ja tarjota rentoutumisen hetkiä arjen kiireiden keskellä."
+    - "Laadukkaat laitteet sijoitettiin strategisesti varmistaen miellyttävä ja nautinnollinen treenikokemus. Kokonaisuuden suunnittelussa korostui harmonia, eleganssi ja brändin identiteetin noudattaminen, keskittyen asiakkaan asettamiseen keskiöön ja miellyttävän ympäristön luomiseen."
+    - "Palvelukokemus ja asiakaspolku olivat suunnitteluprosessin punainen lanka. Sujuva integraatio palveluiden ja tilojen välillä oli elintärkeää."
+    - "Asiakkaiden lämpimästi vastaanottaminen ja sitouttaminen olivat merkittävässä roolissa kokonaisuuden suunnittelussa. Tilasuunnittelu mahdollisti henkilökunnan sujuvan toiminnan ja loi arvokkuuden ja ammattimaisuuden ilmapiirin. Palvelut ja tilat täydentävät toisiaan saumattomasti."
+    - "Erinomaisen onnistunut asiakaspolun toteutus oli keskeisessä asemassa tarjottaessa ”premium plus” -kokemusta BeAlive Health Clubissa. Klubi kutsuu vierailijoita nauttimaan ajastaan ja rakastumaan liikuntaan."
+  tags: ["Hyvinvointi- ja terveystilat", "Helsinki", "2018"]
+en:
+  title: "BeAlive Health Club"
+  headline: "An inspiring wellbeing oasis in Töölö"
+  kicker: "Workplaces · Wellbeing and healthcare"
+  summary: "A new functional concept for a health club in a historic building: more efficient use of space, roomier saunas and washrooms, and a client lounge."
+  before:
+    - "BeAlive means living in the moment. The club wants everyone to enjoy life by moving on their own body’s and mind’s terms, with refreshments, smoothies and beauty treatments in the same space. The spaces were meant to reflect this story."
+    - "The valuable old building brought technical challenges: heating, ventilation and plumbing had to be coordinated, and more functions had to fit into the existing space. The tight schedule was the biggest challenge."
+  change:
+    - "Kohina’s architects and interior architects worked together, which made negotiations on changing the historic building run smoothly. The large renovation, including new wet rooms, was completed on a tight schedule."
+    - "The design focused on the customer journey and entrances. A client lounge carries BeAlive’s story, the stretching area was separated from the main gym, and the equipment was placed to create calm training areas."
+  result:
+    - "Changing rooms and saunas were designed for comfort, with room for beauty treatments: a touch of luxury to complement the gym experience."
+    - "The customer journey was the common thread of the design and was central to the club’s “premium plus” experience."
+  tags: ["Wellbeing and healthcare", "Helsinki", "2018"]

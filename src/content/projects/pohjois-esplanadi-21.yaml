@@ -6,14 +6,15 @@ area: "2 450 m²"
 pillars: [architecture]
 cover: ../../assets/projects/pe21_kortti.jpg
 coverAlt: { fi: "Cavoniuksen talon uudistettu porrashuone, musta kaide ja pallovalaisin", en: "The renovated staircase of the Cavonius house, a black railing and globe lamp" }
-thenNow:
-  then: { fi: "1819", en: "1819" }
-  now: { fi: "2020", en: "2020" }
+wide: ../../assets/projects/pohjois-esplanadi-21/01.jpg
 gallery:
-  - src: ../../assets/projects/pohjois-esplanadi-21/01.jpg
   - src: ../../assets/projects/pohjois-esplanadi-21/02.jpg
   - src: ../../assets/projects/pohjois-esplanadi-21/03.jpg
   - src: ../../assets/projects/pohjois-esplanadi-21/04.jpg
+  - src: ../../assets/projects/pohjois-esplanadi-21/05.jpg
+thenNow:
+  then: { fi: "1819", en: "1819" }
+  now: { fi: "2020", en: "2020" }
 fi:
   title: "Pohjois-Esplanadi 21"
   headline: "Engelin talo, jossa vuokralainen näkee <em>laadun omin silmin</em>."

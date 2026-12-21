@@ -8,11 +8,7 @@ area: "500 m²"
 pillars: [workplaces]
 cover: ../../assets/projects/ilmatar_kortti.jpg
 coverAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }
-wide: ../../assets/projects/ilmatar_wide.jpg
-wideAlt: { fi: "Ilmatar, tummaa puuta, valkoinen pylväs ja pehmeä valo", en: "Ilmatar, dark wood, a white column and soft light" }
-thenNow:
-  then: { fi: "1830-luku", en: "1830s" }
-  now: { fi: "2021", en: "2021" }
+wide: ../../assets/projects/ilmatar/01.jpg
 gallery:
   - src: ../../assets/projects/ilmatar/02.jpg
   - src: ../../assets/projects/ilmatar/03.jpg
@@ -23,7 +19,9 @@ gallery:
   - src: ../../assets/projects/ilmatar/08.jpg
   - src: ../../assets/projects/ilmatar/09.jpg
   - src: ../../assets/projects/ilmatar/10.jpg
-  - src: ../../assets/projects/ilmatar/11.jpg
+thenNow:
+  then: { fi: "1830-luku", en: "1830s" }
+  now: { fi: "2021", en: "2021" }
 fi:
   title: "Ilmatar"
   headline: "”Meillä on <em>Helsingin viihtyisin</em> toimisto.”"

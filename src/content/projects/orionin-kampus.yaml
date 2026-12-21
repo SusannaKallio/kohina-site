@@ -6,13 +6,19 @@ area: "620 m²"
 pillars: [workplaces]
 cover: ../../assets/projects/orion_kortti.jpg
 coverAlt: { fi: "Orionin kampus, puiset kaarevat työtilat ja terrakotan sävyiset rahit", en: "Orion campus, wooden arched work booths and terracotta poufs" }
+wide: ../../assets/projects/orionin-kampus/01.jpg
 gallery:
-  - src: ../../assets/projects/orionin-kampus/01.jpg
   - src: ../../assets/projects/orionin-kampus/02.jpg
   - src: ../../assets/projects/orionin-kampus/03.jpg
   - src: ../../assets/projects/orionin-kampus/04.jpg
   - src: ../../assets/projects/orionin-kampus/05.jpg
   - src: ../../assets/projects/orionin-kampus/06.jpg
+  - src: ../../assets/projects/orionin-kampus/07.jpg
+  - src: ../../assets/projects/orionin-kampus/08.jpg
+  - src: ../../assets/projects/orionin-kampus/09.jpg
+  - src: ../../assets/projects/orionin-kampus/10.jpg
+  - src: ../../assets/projects/orionin-kampus/11.jpg
+  - src: ../../assets/projects/orionin-kampus/12.jpg
 fi:
   title: "Orionin kampus"
   headline: "”Ensivaikutelma kaikilla on, että <em>wow</em>.”"

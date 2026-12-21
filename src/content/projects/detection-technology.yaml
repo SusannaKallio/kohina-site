@@ -1,0 +1,56 @@
+# Lähde: kohina.eu/projekti/detection-technology
+order: 35
+year: "2024"
+place: { fi: "Oulu", en: "Oulu" }
+area: "1500 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/detection-technology_kortti.jpg
+coverAlt: { fi: "Detection Technology", en: "Detection Technology" }
+wide: ../../assets/projects/detection-technology/01.jpg
+wideAlt: { fi: "Detection Technology, avauskuva", en: "Detection Technology, opening image" }
+gallery:
+  - src: ../../assets/projects/detection-technology/02.jpg
+  - src: ../../assets/projects/detection-technology/03.jpg
+  - src: ../../assets/projects/detection-technology/04.jpg
+  - src: ../../assets/projects/detection-technology/05.jpg
+  - src: ../../assets/projects/detection-technology/06.jpg
+  - src: ../../assets/projects/detection-technology/07.jpg
+fi:
+  title: "Detection Technology"
+  headline: "Teknologiayrityksen tuotantotilat ja toimisto saman katon alle"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Suunnittelu toi konkreettista hyötyä tilojen toiminnallisuuteen ja yrityksen yhteisöllisyyden kehittämiseen."
+  change:
+    - "Suunnittelu toi konkreettista hyötyä tilojen toiminnallisuuteen ja yrityksen yhteisöllisyyden kehittämiseen."
+    - "Suomalainen huipputeknologiayritys sai nostetta yhteisöllisyyteen ja identiteettiin."
+    - "Detection Technology kehittää ja valmistaa huipputeknisiä kuvantamisratkaisuja terveydenhuollon ja teollisuuden tarpeisiin, kuten röntgen- ja muuntajateknologioita. Tilasuunnittelumme mahdollisti paremman vuorovaikutuksen ja innovoinnin poikkitieteellisessä asiantuntijatyössä ja tuotannossa."
+    - "Uudet toimitilat yhdistivät toimintoja ja ihmisiä saman katon alle, mikä tehosti asiakaspalvelua ja paransi työntekijäkokemusta. Yhteiset tilat tukevat tiimien välistä yhteistyötä, lisäävät innovointia ja parantavat osastojen välistä vuorovaikutusta."
+    - "Työympäristöjohtamisen avulla loimme paremmat edellytykset oppimiselle ja tehostimme eri osastojen välisiä kohtaamisia, innovointia ja yhteistyötä."
+    - "Asiakkaan kumppanina projektin alusta loppuun – kokonaisvaltainen tuki ja asiantuntemus kaikissa vaiheissa."
+    - "Työskentelimme tiiviisti asiakkaan kanssa projektin alusta loppuun, tarjoten kattavaa tukea joka vaiheessa. Suunnittelimme tilat, teimme tarvekartoituksia, työympäristökehitystä ja annoimme vuokrasopimusneuvontaa."
+    - "Johdimme projektia huolellisesti, pitäen budjetin hallinnassa ja varmistaen, että kaikki sujui mutkattomasti."
+    - "Yrityksen tarve tilojen laajentamiseen liittyi yhteistyön ja innovoinnin edistämiseen, kun eri toiminnot haluttiin yhdistää saman katon alle."
+    - "Iso muutos tehtiin työympäristökehityksessä ja -johtamisessa, kun omista työpisteistä luovuttiin, mikä mahdollisti eri projektiryhmien joustavan yhteistyön."
+    - "Henkilökunnan osallistaminen oli keskeistä alusta loppuun, ja viestintään panostettiin huolellisesti koko projektin ajan."
+    - "Vastuullisuus oli suunnitelmissa tärkeä näkökulma, ja olemassa olevia resursseja, kuten pöytiä ja tuoleja, hyödynnettiin mahdollisimman tehokkaasti."
+  result:
+    - "Yhteiset selkeät tavoitteet ja toimintakulttuurin muutoksen kommunikointi auttoivat parantamaan asiakaspalvelua ja työntekijäkokemusta, kun kaikki toiminnot tuotiin saman katon alle."
+    - "Henkilökuntaa osallistettiin harkitusti koko projektin ajan, ja muutokselle annettiin aikaa, jotta palautetta voitiin kerätä harkiten eikä välittömästi uusien tilojen avautumisen jälkeen."
+    - "Modulaarinen tilaratkaisu on muuntojoustava, mikä mahdollistaa tilojen helpon mukauttamisen muuttuviin tarpeisiin."
+    - "Työympäristömuutos oli onnistunut, ja työympäristöjohtamisella saavutettiin paremmat oppimisolosuhteet, vahvempi vuorovaikutus, lisääntynyt läpinäkyvyys ja jatkuva palaute kollegoiden ja eri toimintojen välillä."
+  roles: ["Työympäristökehitys I Arkkitehtisuunnittelu", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Vuokrauksen tuki"]
+  tags: ["Pääkonttorit ja toimistot", "Oulu", "2024"]
+en:
+  title: "Detection Technology"
+  headline: "Production and offices of a technology company under one roof"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "A Finnish high-tech company brought its functions and people together under one roof, which strengthened its community and identity."
+  before:
+    - "Detection Technology develops and manufactures high-tech imaging solutions, such as X-ray technologies, for healthcare and industry. The company needed more space and wanted to bring its functions under one roof to support collaboration and innovation."
+  change:
+    - "Kohina worked closely with the client from start to finish: space planning, needs assessments, workplace development and lease advice, while keeping the budget under control."
+    - "Personal desks were given up, which allowed project teams to work together flexibly. Staff were involved from start to finish, and existing tables and chairs were reused as far as possible."
+  result:
+    - "Bringing all functions under one roof improved customer service and the employee experience. Feedback was gathered after people had had time to settle in, not straight after the move."
+    - "The modular space is adaptable to changing needs. Workplace management brought better conditions for learning, stronger interaction and more transparency between colleagues and functions."
+  tags: ["Headquarters and offices", "Oulu", "2024"]

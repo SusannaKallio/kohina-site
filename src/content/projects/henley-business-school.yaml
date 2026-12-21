@@ -1,0 +1,69 @@
+# Lähde: kohina.eu/projekti/henley-business-school
+order: 23
+year: "2022"
+place: { fi: "Pohjois-Esplanadi, Helsinki", en: "Pohjois-Esplanadi, Helsinki" }
+area: "260 m²"
+pillars: [workplaces]
+cover: ../../assets/projects/henley-business-school_kortti.jpg
+coverAlt: { fi: "Henley Business School", en: "Henley Business School" }
+wide: ../../assets/projects/henley-business-school/01.jpg
+wideAlt: { fi: "Henley Business School, avauskuva", en: "Henley Business School, opening image" }
+gallery:
+  - src: ../../assets/projects/henley-business-school/02.jpg
+  - src: ../../assets/projects/henley-business-school/03.jpg
+  - src: ../../assets/projects/henley-business-school/04.jpg
+  - src: ../../assets/projects/henley-business-school/05.jpg
+  - src: ../../assets/projects/henley-business-school/06.jpg
+  - src: ../../assets/projects/henley-business-school/07.jpg
+  - src: ../../assets/projects/henley-business-school/08.jpg
+fi:
+  title: "Henley Business School"
+  headline: "Premium-kohde premium-sijainnilla"
+  kicker: "Työympäristöt · Pääkonttorit ja toimistot"
+  summary: "Henley Business Schoolin uudet tilat antavat ensivaikutelman vieraanvaraisuudesta ja lämmöstä."
+  before:
+    - "Henley Business School on kansainvälisesti arvostettu MBA-kouluttaja ja Suomen ensimmäinen kolmoisakkreditoitu businesskoulu. Se on myös yksi Euroopan suurimmista ja Iso-Britannian ensimmäinen täyden palvelun businesskoulu."
+    - "Henleylle Kohina tarjosi vuokralaisen palvelun, johon kuului kiinteistöjen vertailua ja laatutasokuvauksen laatimista. Kohina oli mukana kartoitusvaiheessa ja sopimusneuvotteluissa. Tilan valintaan vaikuttivat sijainnin ja Kohinan laatiman laatutasokuvauksen lisäksi Kohinan tuki sopimusneuvotteluille. Kohina toimi vuokralaisen edustajana varmistaen, että suunnitelmat toteutuvat suunnitteluprojektin aikana."
+    - "Projektin alussa Kohinan työympäristökehitysasiantuntijat fasilitoivat Culture Hack -työpajan, jonka teemana oli online-työn vaikutus toimistotyöhön, myyntityöhön ja erityisesti koulutusten järjestämiseen tulevaisuudessa. Työpaja tarjosi keskustelufoorumin uusien työtapojen ideointiin sekä tilojen suunnitteluun ja varusteluun liittyvien näkökohtien käsittelyyn. Työpajan tuloksena syntyi myös uusi konsepti myyntityötä varten."
+    - "Työpaja järjestettiin, koska työtavat olivat muuttuneet pandemian jälkeen, ja vaikka etätyötä ja verkossa tapahtuvaa työskentelyä oli tehty paljon, yhteisiä käytäntöjä ei oltu vielä vakiinnutettu. Työpaja tarjosifoorumin keskustella aiheesta ja ideoida uusia työtapoja, jotka otettiin huomioon tilojen suunnittelussa ja varustelussa."
+  change:
+    - "Henley Business Schoolin uudet tilat antavat ensivaikutelman vieraanvaraisuudesta ja lämmöstä. Kokonaisuus on erittäin tyylikäs, eikä sijainti voisi olla parempi."
+    - "Sisustusarkkitehtuurilla luotiin kutsuva ja lämmin ilmapiiri, joka muistuttaa maailmankuulua Henley Business Schoolin kartanoa Thames-joen varrella Iso-Britanniassa."
+    - "Helsingin Henley Business School sijaitsee Cavoniuksen talossa, Pohjoisesplanadi 21:ssä, suojellussa arvorakennuksessa, joka suunniteltiin alun perin Carl Ludvig Engelin toimesta vuonna 1819."
+    - "Kohinan kiinteistöön alun perin suunnittelema pilottitila heijastaa kiinteistön arvoarkkitehtuuria, ja rakennuksen yksityiskohdat kuten suojellut porrashuoneet luovat tyylikkään viihtyisän kaupunkikorttelin Pohjoisesplanadilla. Kohina teki tutkimus- ja kehitystyötä kiinteistöön sopivien kokonaisuuksien suunnittelemiseksi."
+    - "Koulutustilat, joissa on useita pienryhmähuoneita, sijaitsevat rakennuksen kolmannessa kerroksessa, kun taas hallintotoimistot ovat kätevästi yläkerrassa. Tällä tavoin opiskelijat voivat keskittyä opintoihinsa, tietäen samalla, että tuki on lähellä."
+  result:
+    - "Henley Business Schoolille toteutetussa tilaprojektissa Kohinan vastuulla oli projektin johtaminen, työympäristön suunnittelun johtaminen, sisustusarkkitehtuurisuunnittelu sekä kilpailutukset, toteuttaen avaimet käteen -periaatteella."
+    - "Uusi työympäristö sijoittui aiempaa keskitetympään paikkaan, tarjoten edustavat koulutustilat, joissa on käytössä tarvittava AV-tekniikka, tarjoilupisteet, ryhmätöihin sopivat tilat, asiakastilan, sisäänkäyntiaulan, laadukkaat naulakot, näyttävän sisääntuloaulan ja monikäyttöisen koulutustilan erilaisiin tilaisuuksiin."
+    - "Uudessa kampuksessa on luotu Henleyn Business Schoolin Iso-Britannian kotikartanon tunnelmaa mukaileva sisustus, joka korostaa rakennuksen historiaa ja sisältää ylellisiä materiaaleja ja yksityiskohtia. Kokonaisuuden ylläpito ja tilaisuuksien käynnistäminen on vaivatonta."
+    - "Kampuksen sijainti aivan vilkkaan keskustan vieressä luo eläväisen liike-elämän ympäröimän ilmapiirin, jossa eri kulttuureista tulevat turistit tuovat omaa väriään."
+    - "Vierailijat saapuvat sisäpihan kautta tyylikkääseen aulaan, jossa heitä tervehtii Henleyn henkilökunnan jäsen. Tarjolla on kahvia, teetä ja välipaloja, ja aula tarjoaa myös täydellisen ilmapiirin tauoille ja verkostoitumiselle. Ylemmässä kerroksessa sijaitseva henkilökunnan hybriditoimisto tarjoaa synergiaetuja, kun toimistoyksikkö on saman rakennuksen tiloissa."
+    - "Kokonaisuudessaan kyseessä on premium-kiinteistö, premium-toimitilat, premium-sijainti. Sisustus ja sijainti on suunniteltu asiakaskunnan mukaan."
+    - "Tässä projektissa toteutimme Kohinan työympäristökehitysasiantuntijoiden räätälöimän ja fasilitoiman Culture Hack -työpajan, jossa tilatarpeet kirkastuivat, työn tekemisen tapoja päivitettiin ja syntyi jopa uusi konsepti asiakkaan myyntityöhön."
+  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
+en:
+  title: "Henley Business School"
+  headline: "Premium premises in a premium location"
+  kicker: "Workplaces · Headquarters and offices"
+  summary: "Henley Business School’s new facilities exude hospitality and warmth from the first impression."
+  before:
+    - "Henley Business School is internationally renowned as an MBA educator and Finland’s first triple-accredited business school. It is also one of Europe’s largest and the UK’s first full-service business school."
+    - "For Henley, Kohina provided tenant services, including property comparisons and creating a description of quality standards. Kohina was involved in the survey phase and contract negotiations. The choice of space was influenced by location and Kohina’s quality description, along with Kohina’s support in contract negotiations. Kohina acted as the tenant’s representative, ensuring that plans were executed during the design project."
+    - "At the project’s outset, Kohina’s workplace development experts facilitated a Culture Hack workshop focused on the impact of online work on office work, sales, and especially future training. The workshop provided a forum for discussing new work methods as well as addressing aspects of space design and equipment. The workshop also resulted in a new concept for sales."
+    - "The workshop was organized because work practices had changed post-pandemic, and although remote work and online collaboration had been widely used, common practices had not yet been established. The workshop provided a platform to discuss the topic and generate new work methods, which were taken into account in space design and equipment."
+  change:
+    - "Henley Business School’s new facilities exude hospitality and warmth from the first impression. The entirety is exceptionally stylish, and the location couldn’t be better."
+    - "Interior architecture was used to create an inviting and warm atmosphere, reminiscent of the world-renowned Henley Business School estate along the Thames River in the United Kingdom."
+    - "Helsinki’s Henley Business School is located in the Cavonius House at Pohjoisesplanadi 21, a protected heritage building originally designed by Carl Ludvig Engel in 1819."
+    - "The pilot space originally designed by Kohina reflects the property’s valuable architecture, and the building details such as the protected staircases create an elegant and cozy urban block on Pohjoisesplanadi. Kohina conducted research and development to design cohesive solutions that fit the property."
+    - "The training facilities, featuring several small group rooms, are located on the third floor of the building, while administrative offices are conveniently situated on the upper floor. This arrangement allows students to focus on their studies, while knowing that support is readily available."
+  result:
+    - "In the space project carried out for Henley Business School, Kohina was responsible for project management, workplace design leadership, interior architecture design, as well as procurement processes, delivering on a turnkey basis."
+    - "The new workspace was strategically placed in a more centralized location, offering impressive training facilities equipped with necessary AV technology, serving points, spaces suitable for group work, a client area, entrance lobby, high-quality coat racks, a striking entrance hall, and a versatile training space for various occasions."
+    - "The new campus boasts an interior design reminiscent of the ambiance of Henley Business School’s ancestral home in the UK, highlighting the building’s history with luxurious materials and intricate details. The overall upkeep and event hosting are effortless."
+    - "The campus’s location right next to a bustling city center creates a vibrant atmosphere surrounded by business activities, where tourists from different cultures add their own touch."
+    - "Training spaces with multiple small group rooms are situated on the building’s third floor, while administrative offices are conveniently placed on the upper floor. This arrangement allows students to focus on their studies while being aware of nearby support."
+    - "Visitors enter through the courtyard into an elegant lobby, where a member of Henley’s staff greets them. Coffee, tea, and snacks are offered, and the lobby provides the perfect atmosphere for breaks and networking. The upper-floor hybrid office space for staff offers synergy benefits as the office unit is located within the same building."
+    - "Overall, this is a premium property with premium office spaces and a premium location. The design and location are tailored to the clientele."
+    - "In this project, we executed a Culture Hack workshop tailored and facilitated by Kohina’s workplace development experts, where space needs became clear, work methods were updated, and even a new concept for the client’s sales approach was born."
+  tags: ["Headquarters and offices", "Helsinki", "2022"]
