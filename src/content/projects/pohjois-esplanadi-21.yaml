@@ -34,7 +34,7 @@ fi:
     - { value: "2020", label: "valmistui" }
   quotes:
     - { text: "Lopputulos on viehättävä, sopii hyvin taloon. Vastaa toteutettunakin hyvin pitkälti fiiliskuvia ja suunnitelmia.", who: "Asset Manager" }
-  insight: "Talo on nähnyt kodit ja elokuvaillat. Nyt se elää uutta elämäänsä."
+  insight: "Kodeista elokuvateatteriin ja toimistoihin: hyvä talo kestää monta elämää."
   roles: ["Pääsuunnittelu", "Sisustusarkkitehtuuri", "Konsepti", "Projektinhallinta"]
   tags: ["Pääsuunnittelu", "Kiinteistökehitys", "2020"]
 en:
@@ -56,6 +56,6 @@ en:
     - { value: "2020", label: "completed" }
   quotes:
     - { text: "The result is charming and suits the building well. As built, it closely matches the mood boards and plans.", who: "Asset Manager" }
-  insight: "The house has seen homes and film nights. Now it is living its new life."
+  insight: "From homes to a cinema to offices: a good building can hold many lives."
   roles: ["Principal design", "Interior architecture", "Concept", "Project management"]
   tags: ["Principal design", "Property development", "2020"]

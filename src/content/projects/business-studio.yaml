@@ -33,7 +33,7 @@ fi:
   quotes:
     - { text: "Kohinan ideat olivat hyviä yllätyksiä. Innovatiivisuus oli hyvää, enpäs ollut itse ajatellutkaan. Portti vastaa myös muotokieleltään hyvin showroomin ja aulan aikaisempia ratkaisuja – ne vaikuttavat kaikki yhdeltä kokonaisuudelta.", who: "Head of Solutions Showroom" }
     - { text: "Haasteellinen kokonaisuus, koska muutoksia on tehty useiden vuosien aikana. Ratkaisut vaikuttavat edelleen freeseiltä. Lisäksi pysyttiin budjetissa, jopa hieman alitettiin se.", who: "Head of Solutions Showroom" }
-  insight: "Vieras tulee palaveriin ja jää leikkimään tulevaisuudella."
+  insight: "Vieras tulee tapaamiseen ja jää kokeilemaan, mitä tulevaisuus voisi olla."
   roles: ["Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Projektinhallinta", "Valaistus- ja akustiikkasuunnittelu"]
   tags: ["Showroom", "Pääkaupunkiseutu", "2021–2022"]
 en:
@@ -55,6 +55,6 @@ en:
   quotes:
     - { text: "Kohina’s ideas were pleasant surprises. The innovation was impressive; I hadn’t even thought of that myself. The design also harmonizes well with the previous solutions in the showroom and lobby – they all appear as a unified whole.", who: "Head of Solutions Showroom" }
     - { text: "Challenging undertaking, as changes were made over several years. The solutions still appear fresh and vibrant. Additionally, the budget was adhered to, even slightly undercut!", who: "Head of Solutions Showroom" }
-  insight: "A guest comes for a meeting and stays to play with the future."
+  insight: "A guest comes for a meeting and stays to try out what the future could be."
   roles: ["Architecture", "Interior Architecture", "Concept", "Project Management", "Lighting and Acoustic Design"]
   tags: ["Showroom", "Southern Finland", "2021–2022"]

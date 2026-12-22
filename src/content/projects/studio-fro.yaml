@@ -30,7 +30,7 @@ fi:
   nums:
     - { value: "50", label: "m² kivijalassa" }
     - { value: "2023", label: "valmistui" }
-  insight: "Vanha ja kierrätetty sai uuden elämän paikassa, jossa mikään kaunis ei mene hukkaan."
+  insight: "Vanha ja kierrätetty saivat uuden elämän paikassa, jossa mikään kaunis ei mene hukkaan."
   roles: ["Sisustussuunnittelu", "Palvelumuotoilu", "Kalustesuunnittelu", "Graafinen suunnittelu", "Projektinhallinta", "Kustannuslaskenta"]
   tags: ["Myymälä", "Brändi tilassa", "2023"]
 en:
