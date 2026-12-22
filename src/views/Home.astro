@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Cta from '../components/Cta.astro';
 import { routes, projectUrl, pillars, t, type Lang } from '../i18n/ui';
-import { pillarContent, questions, awards, jury, clients, decisionLine } from '../data/site';
+import { pillarContent, questions, awards, jury, clientsShort, decisionLine } from '../data/site';
 import { brand } from '../brand.config';
 import avia from '../assets/projects/avia_wide.jpg';
 
@@ -182,7 +182,8 @@ const copy = fi
     <div class="head"><div><span class="kick">{fi ? 'Tunnustukset' : 'Recognition'}</span><h2 set:html={copy.recog} /></div><a class="more" href={routes.studio[lang]}>{s.nav.studio}</a></div>
     <div class="aw">{awards.map((a) => <div><b>{a.year}</b><h3>{a[lang][0]}</h3><p>{a[lang][1]}</p></div>)}</div>
     <figure class="jury"><blockquote>{jury[lang]}</blockquote><figcaption class="meta">{jury.who[lang]}</figcaption></figure>
-    <p class="clients"><span class="meta">{copy.trusted}</span><br />{clients}</p>
+    <p class="clients"><span class="meta">{copy.trusted}</span><br />{clientsShort.map((x, i) => <>{i > 0 && ' · '}{x.slug ? <a href={projectUrl(lang, x.slug)}>{(!fi && x.en) || x.name}</a> : (!fi && x.en) || x.name}</>)}</p>
+    <a class="more" href={`${routes.studio[lang]}#${fi ? 'asiakkaat' : 'clients'}`}>{fi ? 'Lisää asiakkaitamme' : 'More of our clients'}</a>
   </div></section>
 
   {stories.length > 0 && (
@@ -299,6 +300,9 @@ const copy = fi
   .jury{margin:clamp(36px,5vw,64px) 0 0;max-width:900px}
   .jury blockquote{font-style:italic;font-size:clamp(26px,2.8vw,40px);line-height:1.15;margin-bottom:14px}
   .clients{margin-top:40px;font-size:16px;line-height:1.9;max-width:none}
+  .clients a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+  .clients a:hover{text-decoration-color:var(--accent)}
+  .clients + .more{display:inline-block;margin-top:14px}
   .jr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
   @media(max-width:900px){.jr{grid-template-columns:1fr}}
   .jr a{border-top:1px solid var(--line);padding-top:18px;display:block}

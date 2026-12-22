@@ -183,4 +183,47 @@ export const jury = {
   who: { fi: 'Vuoden Sisustusarkkitehtitoimisto 2025 -raati, SIO', en: 'Jury, Interior Architecture Office of the Year 2025, SIO' },
 };
 
-export const clients = 'ABB · CapMan · CBRE · Elisa · Fortum · Granlund · KONE · LähiTapiola · Microsoft · Orion · Skanska · Sokos Hotels · Varma · Vaasan yliopisto';
+/** A client name, linked to its project page when there is one. `en` only when the name differs. */
+export interface Client { name: string; en?: string; slug?: string }
+
+const c = {
+  abb: { name: 'ABB' },
+  antilooppi: { name: 'Antilooppi' },
+  capman: { name: 'CapMan', slug: 'pohjois-esplanadi-21' },
+  cbre: { name: 'CBRE' },
+  detection: { name: 'Detection Technology', slug: 'detection-technology' },
+  docrates: { name: 'Docrates', slug: 'docrates' },
+  ek: { name: 'Elinkeinoelämän keskusliitto', en: 'Confederation of Finnish Industries', slug: 'ek-tyoskentelykahvila' },
+  elisa: { name: 'Elisa', slug: 'elisa' },
+  fortum: { name: 'Fortum', slug: 'fortum-showroom' },
+  granlund: { name: 'Granlund' },
+  haikko: { name: 'Haikon Kartano', en: 'Haikko Manor', slug: 'haikon-kartano-spa' },
+  handelsbanken: { name: 'Handelsbanken' },
+  haven: { name: 'Hotel Haven' },
+  henley: { name: 'Henley Business School', slug: 'henley-business-school' },
+  kiilto: { name: 'Kiilto', slug: 'kiilto' },
+  kone: { name: 'KONE' },
+  lahitapiola: { name: 'LähiTapiola' },
+  microsoft: { name: 'Microsoft' },
+  mirka: { name: 'Mirka', slug: 'mirka' },
+  orion: { name: 'Orion', slug: 'orionin-kampus' },
+  redi: { name: 'REDI', slug: 'food-port' },
+  sato: { name: 'SATO' },
+  skanska: { name: 'Skanska' },
+  sodexo: { name: 'Sodexo' },
+  sokos: { name: 'Sokos Hotels' },
+  tampere: { name: 'Tampereen kaupunki', en: 'City of Tampere', slug: 'tampereen-kaupungintalo' },
+  energia: { name: 'Tampereen Energia', slug: 'tampereen-energia' },
+  vaasa: { name: 'Vaasan yliopisto', en: 'University of Vaasa' },
+  varma: { name: 'Varma' },
+} satisfies Record<string, Client>;
+
+/** Home page: a short list only. The full, grouped list is on the Studio page. */
+export const clientsShort: Client[] = [c.capman, c.docrates, c.elisa, c.fortum, c.kone, c.microsoft, c.orion, c.sokos, c.tampere, c.varma];
+
+export const clientGroups: { fi: string; en: string; list: Client[] }[] = [
+  { fi: 'Teknologia, teollisuus ja energia', en: 'Technology, industry and energy', list: [c.abb, c.detection, c.elisa, c.fortum, c.granlund, c.kiilto, c.kone, c.microsoft, c.mirka, c.energia] },
+  { fi: 'Kiinteistöt ja rahoitus', en: 'Property and finance', list: [c.antilooppi, c.capman, c.cbre, c.handelsbanken, c.lahitapiola, c.sato, c.skanska, c.varma] },
+  { fi: 'Terveys, koulutus ja yhteiskunta', en: 'Health, education and society', list: [c.docrates, c.ek, c.henley, c.orion, c.tampere, c.vaasa] },
+  { fi: 'Hotellit ja ravintolat', en: 'Hotels and restaurants', list: [c.haikko, c.haven, c.redi, c.sodexo, c.sokos] },
+];

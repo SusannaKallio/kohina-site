@@ -4,7 +4,7 @@ import portrait from '../assets/people/susanna-kallio.jpg';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import { routes, projectUrl, t, type Lang } from '../i18n/ui';
-import { awards, clients } from '../data/site';
+import { awards, clientGroups } from '../data/site';
 import { brand } from '../brand.config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -62,7 +62,11 @@ const values = fi
       <blockquote>{fi ? '”Jury kiittää erityisesti Kohinan toteutuskohteiden moninaisuutta sekä luonnetta ja laatua asiakasta kuuntelevaksi. Erityisesti valon, värin ja materiaalisuuden taitava hyödyntäminen on saanut kiitosta. Kohinan suunnittelemien tilojen tunnelma on erinomaisesti linjassa suunnittelutavoitteiden kanssa, ja valaistus- ja akustiikkaosaaminen on toteutettu ammattimaisesti. Kokonaisvaltainen ote ja vastuullisuus ovat toimiston suunnittelun keskiössä.”' : '“The jury especially commends the diversity of Kohina’s projects and its character and quality as a studio that listens to its clients. The skilful use of light, colour and materiality in particular has been praised. The atmosphere of the spaces designed by Kohina is excellently aligned with the design goals, and lighting and acoustics expertise has been applied professionally. A holistic approach and sustainability are at the heart of the studio’s design.”'}</blockquote>
       <figcaption class="meta">{fi ? 'Vuoden Sisustusarkkitehtitoimisto 2025 -raati, SIO' : 'Jury, Interior Architecture Office of the Year 2025, SIO'}</figcaption>
     </figure>
-    <p class="clients"><span class="meta">{fi ? 'Meihin ovat luottaneet muun muassa' : 'Clients include'}</span><br />{clients}</p>
+  </div></section>
+
+  <section class="g sec" id={fi ? 'asiakkaat' : 'clients'}><div class="w">
+    <div class="head"><div><span class="kick">{fi ? 'Asiakkaat' : 'Clients'}</span><h2 set:html={fi ? 'Meihin ovat <em>luottaneet</em>' : 'They have <em>trusted us</em>'} /></div></div>
+    <div class="cl">{clientGroups.map((g) => <div><h3 class="meta">{g[lang]}</h3><ul>{g.list.map((x) => <li>{x.slug ? <a href={projectUrl(lang, x.slug)}>{(!fi && x.en) || x.name}</a> : (!fi && x.en) || x.name}</li>)}</ul></div>)}</div>
   </div></section>
   <Cta lang={lang} />
 </Base>
@@ -91,5 +95,12 @@ const values = fi
   .aw p{font-size:14px;color:var(--muted);margin:0}
   .jury{margin:clamp(36px,5vw,64px) 0 0;max-width:960px}
   .jury blockquote{font-style:italic;font-size:clamp(24px,2.4vw,34px);line-height:1.2;margin-bottom:14px}
-  .clients{margin-top:40px;font-size:16px;line-height:1.9;max-width:none}
+  .cl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px}
+  .cl > div{border-top:1px solid var(--line);padding-top:18px}
+  .cl h3{margin:0 0 14px}
+  .cl ul{list-style:none;margin:0;padding:0;font-size:17px;line-height:1.9}
+  .cl a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+  .cl a:hover{text-decoration-color:var(--accent)}
+  @media(max-width:900px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:480px){.cl{grid-template-columns:1fr}.cl li{display:inline}.cl li + li::before{content:' · '}}
 </style>
