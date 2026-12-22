@@ -19,7 +19,7 @@ gallery:
     alt: { fi: "Valoisa käytävä", en: "A bright corridor" }
 fi:
   title: "Elisa"
-  headline: "Muuttuvat työn tekemisen tavat osaksi tilaratkaisua"
+  headline: "18 000 neliötä, ja <em>jokaisella kerroksella</em> oma tunnelmansa."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Elisan pääkonttorin tilat eivät vastanneet työskentelykulttuurissa tapahtuneita muutoksia."
   before:
@@ -30,11 +30,12 @@ fi:
   quotes:
     - { text: "Henkilöstömme tyytyväisyys ja palaute tiloista kertovat, että olemme onnistuneet.", who: "Työympäristön kehittämispäällikkö, Elisa Oyj" }
     - { text: "Kohinan tiimin yhteistyö Elisan avainhenkilöiden, rakennuttajakonsultin, TATE-suunnittelijoiden sekä urakoitsijoiden kanssa toimi erinomaisesti.", who: "Jari Salo, toimitilajohtaja, Elisa" }
+  insight: "Arvot eivät elä seinätauluissa. Ne elävät siinä, miten talossa kohdataan."
   roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Pasila", "2016"]
 en:
   title: "Elisa"
-  headline: "New ways of working built into the spaces"
+  headline: "18,000 square metres, and <em>every floor</em> has its own mood."
   kicker: "Workplaces · Headquarters and offices"
   summary: "Elisa’s headquarters in Pasila, designed around the Elisa Ideal Work concept."
   before:
@@ -42,4 +43,5 @@ en:
   change:
     - "Together with Elisa, Kohina developed the Elisa Ideal Work (EIW) workplace concept with different zones. Its aim is to improve staff satisfaction and support processes, so that both productivity and customer satisfaction improve."
     - "The company’s values are woven into the floors through themes, supported by layouts, colours, materials and high-quality furniture. Each floor has its own atmosphere, so the spaces stay interesting for their users."
+  insight: "Values don’t live in framed posters. They live in the way people meet."
   tags: ["Headquarters and offices", "Pasila", "2016"]

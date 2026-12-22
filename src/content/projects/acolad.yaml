@@ -17,6 +17,7 @@ gallery:
   - src: ../../assets/projects/acolad/07.jpg
 fi:
   title: "Acolad"
+  headline: "Vähemmän neliöitä, <em>enemmän syitä tulla</em> paikalle."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Suunnittelun lopputuloksena saatiin täsmäratkaisuja, joilla varmistettiin hybriditoimisto, johon on houkutteleva tulla ja jossa työnteko sujuu."
   before:
@@ -30,9 +31,11 @@ fi:
   result:
     - "Kiinteistönomistajan tarpeet ja pelisäännöt otettiin alusta asti huomioon, jotta voitiin tarjota täsmäratkaisuja ja päästä kustannustehokkaasti toteuttamaan suunnitellut ideat. Kohinan projektinjohto oli tiiviissä yhteistyössä kiinteistönomistajan kanssa, jotta kustannusarviot saatiin pysymään hallinnassa."
     - "Uusiin tiloihin otettiin mukaan vanhoja kalusteita uusiokäyttöön, mutta tilojen pienemmän koon vuoksi pystyttiin karsimaan tarpeettomasta. Valintoja tehtiin huolella ja päädyttiin materiaali- ja kalustemaailmaan, joka oli luonteva ja toimiva. Lopputuloksena saatiin paljon aikaan kustannustehokkaasti."
+  insight: "Kun turhasta luopuu, tärkeälle jää tilaa. Täällä se on kahvila, johon kokoonnutaan."
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
 en:
   title: "Acolad"
+  headline: "Fewer square metres, <em>more reasons to come in</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "The result of the design process yielded targeted solutions that ensured a hybrid office space where it’s inviting to work and operations run smoothly."
   before:
@@ -46,5 +49,5 @@ en:
   result:
     - "The property owner’s needs and regulations were considered from the outset to provide targeted solutions and cost-effectively implement the planned ideas. Kohina’s project management worked closely with the property owner to ensure cost estimates remained under control."
     - "Old furniture was repurposed in the new premises, but due to the smaller space, unnecessary items could be eliminated. Choices were made thoughtfully, resulting in a material and furniture scheme that was seamless and functional. The end result achieved a lot cost-effectively."
-    - "Also, explore these journeys of workplace transformation:"
+  insight: "Let go of what you don’t need, and there is room for what matters. Here it is a café where people gather."
   tags: ["Headquarters and offices", "Helsinki", "2022"]

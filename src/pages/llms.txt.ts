@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { brand } from '../brand.config';
 import { routes, projectUrl } from '../i18n/ui';
-import { awards } from '../data/site';
+import { awards, pillarContent } from '../data/site';
 
 /** llms.txt: a plain-text summary of the site for AI assistants (proposed standard). */
 export const GET: APIRoute = async ({ site }) => {
@@ -27,6 +27,9 @@ export const GET: APIRoute = async ({ site }) => {
     `- [Studio](${base}${routes.studio.en})`,
     `- [Contact](${base}${routes.contact.en})`,
     `- Finnish version: ${base}/`,
+    '',
+    '## Questions and answers',
+    ...Object.values(pillarContent).flatMap((p) => p.en.faq.map(([q, a]) => `- ${q} ${a}`)),
     '',
     '## Reference projects',
     ...projects.map((p) => `- [${p.data.en.title}](${base}${projectUrl('en', p.id)}): ${p.data.en.summary} (${p.data.place.en}, ${p.data.year})`),

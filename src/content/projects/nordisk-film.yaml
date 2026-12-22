@@ -20,7 +20,7 @@ gallery:
   - src: ../../assets/projects/nordisk-film/10.jpg
 fi:
   title: "Nordisk Film"
-  headline: "Tilat joissa tehdään elokuvia, suunniteltiin inspiroimaan ja kertomaan elokuvallista tarinaa"
+  headline: "Toimisto, joka <em>alkaa kuin elokuva</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Projektissa suunniteltiin tilat, joissa yrityksen tarina ja toimiala tulevat esiin sekä visuaalisesti että toiminnallisesti."
   before:
@@ -35,11 +35,11 @@ fi:
     - "Lopputuloksena syntyivät asiakkaalle toimialaan ja yrityksen tarinaan sopivat tilat, joissa työntekijöiden työskentelyä tuetaan optimaalisesti."
     - "Projektin suunnittelussa keskityttiin akustiikkaan, valaistukseen sekä tarinallisuuteen ja elokuvamaisuuteen."
     - "Asiakkaan hyödyksi saatiin tarinalliset ja toimivat tilat, joissa kustannussäästöt ja aikataulun hallinta olivat myös keskeisessä roolissa."
-    - "Kun haluatte rakentaa yrityksen tarinaa näkyväksi toimitiloissanne tai itsellenne omaa yrityskulttuurianne tukevat tilat, jotka inspiroivat työntekoa, olkaa yhteydessä!"
+  insight: "Hyvän tarinan tunnistaa siitä, että siihen haluaa astua sisään."
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
 en:
   title: "Nordisk Film"
-  headline: "Spaces where movies are made, designed to inspire and narrate a cinematic story"
+  headline: "An office that <em>opens like a film</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "In the project, spaces were designed where the company’s story and industry are showcased both visually and functionally."
   before:
@@ -53,4 +53,5 @@ en:
   result:
     - "The end result was the creation of spaces that align with the industry and the company’s narrative, providing optimal support for employees’ work."
     - "In the design process, the focus was on acoustics, lighting, as well as narrative and cinematic elements. The client benefited from spaces that were both narrative-driven and functional, with cost savings and schedule management playing a central role."
+  insight: "You know a good story when you want to step inside it."
   tags: ["Headquarters and offices", "Helsinki", "2022"]

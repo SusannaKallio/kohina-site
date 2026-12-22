@@ -17,7 +17,7 @@ gallery:
   - src: ../../assets/projects/sector-alarm/07.jpg
 fi:
   title: "Sector Alarm"
-  headline: "Tunnelmallinen toimisto, joka tukee työyhteisön kaikkea toimintaa"
+  headline: "Kultainen neuvotteluhuone ja <em>huone ilman valoa</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Brändivärien murretut sävyt tekevät Sector Alarmlaisten tiloista ajattomammat ja pehmeämmät."
   before:
@@ -32,11 +32,12 @@ fi:
   quotes:
     - { text: "Meillä on aivan valtavan hieno toimisto. Kohinalla oli suuri rooli suunnittelussa.", who: "Operatiivinen johtaja, Sector Alarm" }
     - { text: "Sen lisäksi, että tiloista tehtiin ulkonäöllisesti upeat, tehtiin niistä myös toimivat, viihtyisät ja käytännölliset. Samassa rakennettiin 100% standardit täyttävä hälytyskeskus.", who: "Operatiivinen johtaja, Sector Alarm" }
+  insight: "Hyvässä toimistossa on tilaa kohtaamisille. Ja täysin pimeä huone sille, jolla on migreeni."
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2020"]
 en:
   title: "Sector Alarm"
-  headline: "An atmospheric office that supports everything the team does"
+  headline: "A golden meeting room and <em>a room without light</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "A larger office for Sector Alarm’s growth, with team spaces, atmospheric lounges and quiet rooms, and an alarm centre built to full standards."
   before:
@@ -47,4 +48,5 @@ en:
     - "Muted Scandinavian tones and timeless furniture and materials make the office calm."
   result:
     - "Every team has working spaces that suit its needs, with lounges, meeting rooms and retreat rooms for focused work. Special needs were considered too: someone with a migraine can rest in a completely dark room."
+  insight: "A good office has room for people to meet. And a completely dark room for someone with a migraine."
   tags: ["Headquarters and offices", "Helsinki", "2020"]

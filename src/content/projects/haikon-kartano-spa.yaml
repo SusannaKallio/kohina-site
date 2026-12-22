@@ -24,6 +24,7 @@ fi:
     - "Hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään, ja huoneisiin saatiin lisää kategorioita."
   nums:
     - { value: "2013", label: "valmistui" }
+  insight: "Paras uusi hissi on se, joka näyttää aina kuuluneen taloon."
   roles: ["Pääsuunnittelu", "Arkkitehtuuri"]
   tags: ["Hotelli", "Arkkitehtuuri", "Suojeltu"]
 en:
@@ -39,5 +40,6 @@ en:
     - "The hotel’s guest journey and functionality were brought up to date, with more room categories."
   nums:
     - { value: "2013", label: "completed" }
+  insight: "The best new lift is the one that seems to have always belonged to the house."
   roles: ["Principal design", "Architecture"]
   tags: ["Hotel", "Architecture", "Protected"]

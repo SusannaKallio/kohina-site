@@ -8,6 +8,7 @@ const s = t(lang);
 <footer class="g"><div class="w">
   <div>
     <img src={brand.logo.light} alt={brand.name} width={brand.logo.width} height={brand.logo.height} />
+    <p class="claim">{s.footer.claim}</p>
     <p>{brand.legalName}<br />{brand.address.street}, {brand.address.postalCode} {brand.address.city}</p>
     <p><a href={`mailto:${brand.email}`}>{brand.email}</a><br /><a href={`tel:${brand.phone.replace(/\s/g, '')}`}>{brand.phone}</a></p>
   </div>
@@ -27,5 +28,6 @@ const s = t(lang);
   h2{font:400 13px var(--font-text);color:#8E897E;margin:0 0 10px}
   div a{display:block;padding:3px 0}
   a:hover{color:#fff}
+  .claim{font:italic var(--display-weight) 22px/1.25 var(--font-display);color:var(--paper);margin:0 0 16px}
   .copy{margin-top:40px;font-size:12px;color:#8E897E}
 </style>

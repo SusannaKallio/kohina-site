@@ -17,7 +17,7 @@ gallery:
   - src: ../../assets/projects/kito-erikkila/08.jpg
 fi:
   title: "Kito Erikkilä"
-  headline: "Yrityksen toimiala ja tarina suunnittelun suuntaviivoja määrittelevänä tekijänä"
+  headline: "Nosturit, tehdas ja <em>ripaus Japania</em> Masalassa."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Kito Erikkila valmistaa ergonomisia kevytnosturijärjestelmiä, kääntö- ja pukkinostureita."
   before:
@@ -38,11 +38,12 @@ fi:
     - "Kohinan työssä suurin hyöty oli, että syntyi tyylikäs ja toimiva kokonaisuus. Aula ja neuvotteluhuoneet toivottavat vieraat tervetulleiksi ensiluokkaisella tunnelmalla."
     - "Tällä tilaprojektilla luotiin pohjaa tulevaisuuden työnteolle. Toimitilojen suunnittelu on enemmän kuin pelkkää sisustusta – se on mahdollisuus muokata yrityskulttuuria ja edistää hyvinvointia."
     - "Kohina auttoi Kito Erikkilää luomaan tilat, jotka puhuvat heidän tarinaansa ja tavoitteitaan."
+  insight: "Yrityksen tarina kannattaa kertoa heti ovella. Silloin sitä ei tarvitse selittää."
   roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri"]
   tags: ["Pääkonttorit ja toimistot", "Kirkkonummi", "2022"]
 en:
   title: "Kito Erikkilä"
-  headline: "The company’s industry and story as a factor determining design guidelines"
+  headline: "Cranes, a factory and <em>a touch of Japan</em> in Masala."
   kicker: "Workplaces · Headquarters and offices"
   summary: "Kito Erikkilä manufactures ergonomic light crane systems, slewing and gantry cranes."
   before:
@@ -61,5 +62,6 @@ en:
     - "As the project progressed, Kohina added more visual elements derived from the brand identity to the spaces while maintaining elegance and sophistication. Kito Erikkilä’s office space was designed to be a place that immediately communicates the company’s story and industry when you step through the door."
     - "The greatest benefit of Kohina’s work was the creation of a stylish and functional overall environment. The lobby and meeting rooms welcome guests with a first-class ambiance."
     - "With this space project, the foundation was laid for future work. Office space design is more than just interior decoration – it is an opportunity to shape company culture and promote well-being. Kohina helped Kito Erikkilä create spaces that speak their story and goals."
+  insight: "Tell the company’s story at the door, and you won’t have to explain it later."
   roles: ["Furniture design", "Concept", "Project Management", "Interior architecture"]
   tags: ["Headquarters and offices", "Kirkkonummi", "2022"]

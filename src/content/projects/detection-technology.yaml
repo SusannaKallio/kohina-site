@@ -17,7 +17,7 @@ gallery:
   - src: ../../assets/projects/detection-technology/07.jpg
 fi:
   title: "Detection Technology"
-  headline: "Teknologiayrityksen tuotantotilat ja toimisto saman katon alle"
+  headline: "Tuotanto ja toimisto <em>saman katon alla</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Suunnittelu toi konkreettista hyötyä tilojen toiminnallisuuteen ja yrityksen yhteisöllisyyden kehittämiseen."
   change:
@@ -38,11 +38,12 @@ fi:
     - "Henkilökuntaa osallistettiin harkitusti koko projektin ajan, ja muutokselle annettiin aikaa, jotta palautetta voitiin kerätä harkiten eikä välittömästi uusien tilojen avautumisen jälkeen."
     - "Modulaarinen tilaratkaisu on muuntojoustava, mikä mahdollistaa tilojen helpon mukauttamisen muuttuviin tarpeisiin."
     - "Työympäristömuutos oli onnistunut, ja työympäristöjohtamisella saavutettiin paremmat oppimisolosuhteet, vahvempi vuorovaikutus, lisääntynyt läpinäkyvyys ja jatkuva palaute kollegoiden ja eri toimintojen välillä."
+  insight: "Omasta pöydästä voi luopua, kun saa tilalle koko talon."
   roles: ["Työympäristökehitys I Arkkitehtisuunnittelu", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Vuokrauksen tuki"]
   tags: ["Pääkonttorit ja toimistot", "Oulu", "2024"]
 en:
   title: "Detection Technology"
-  headline: "Production and offices of a technology company under one roof"
+  headline: "Production and office, <em>under the same roof</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "A Finnish high-tech company brought its functions and people together under one roof, which strengthened its community and identity."
   before:
@@ -53,4 +54,5 @@ en:
   result:
     - "Bringing all functions under one roof improved customer service and the employee experience. Feedback was gathered after people had had time to settle in, not straight after the move."
     - "The modular space is adaptable to changing needs. Workplace management brought better conditions for learning, stronger interaction and more transparency between colleagues and functions."
+  insight: "It is easier to give up your own desk when you get the whole building in return."
   tags: ["Headquarters and offices", "Oulu", "2024"]

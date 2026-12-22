@@ -16,7 +16,7 @@ gallery:
   - src: ../../assets/projects/destia/09.jpg
 fi:
   title: "Destia"
-  headline: "Muutosmatka huonekonttorista brändi-ilmeen mukaiseksi hybridityötilaksi"
+  headline: "Omista huoneista <em>yhteiseen kotiin</em> keskeisellä paikalla."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Etsittiin laajempaa työkulttuurin muutosta, ei pelkästään toimitilojen muutosta."
   before:
@@ -36,11 +36,12 @@ fi:
     - "Hankkeen merkittävin saavutus oli Destian pääkonttorin uusi keskeinen sijainti, joka löytyi Kohinan avustuksella. Tämä muutos vahvistaa brändin asemaa ja lisää työntekijöiden viihtyvyyttä huomattavasti."
     - "Lisäksi saavutettiin huomattavia säästöjä sekä välillisissä että välittömissä kuluissa, ja tilojen tehokkuus parani peräti 57 prosentilla. Autopaikkojen tarve väheni myös 70 prosenttia."
     - "Uuden ajan hybriditoimitilat viestivät vahvasti yrityksen brändiä ja tarjoavat joustavia työskentelyratkaisuja muuttuviin tarpeisiin. Samalla työkulttuuri on muuttunut avoimemmaksi ja yhteisöllisemmäksi."
+  insight: "Kun ihmisiä kuunnellaan, tilaa tarvitaan vähemmän ja se merkitsee enemmän."
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys", "Graafinen suunnittelu"]
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2023"]
 en:
   title: "Destia"
-  headline: "Transformation journey from office space to hybrid workspace in line with the brand identity"
+  headline: "From private rooms to <em>a shared home</em> in a central location."
   kicker: "Workplaces · Headquarters and offices"
   summary: "In the change, we wanted to actively listen to the employees, and based on this, we decided on a new central headquarters location."
   before:
@@ -59,5 +60,6 @@ en:
     - "“The project’s most significant achievement was the new central location of Destia’s headquarters, which was found with the assistance of Kohina. This change strengthens the brand’s position and significantly enhances employee comfort."
     - "Furthermore, significant cost savings were achieved in both direct and indirect expenses, and space efficiency improved by as much as 57 percent. The need for parking spaces also decreased by 70 percent."
     - "The modern hybrid office spaces strongly convey the company’s brand and provide flexible working solutions for changing needs. At the same time, the work culture has become more open and collaborative."
+  insight: "When people are heard, a company needs less space, and the space means more."
   roles: ["Architecture", "Furniture Design", "Concept", "Project Management", "Principal design", "Interior architecture", "Work environment development", "Graphic design"]
   tags: ["Headquarters and offices", "Helsinki", "2023"]

@@ -20,7 +20,7 @@ gallery:
   - src: ../../assets/projects/koe-nae-tunne/10.jpg
 fi:
   title: "Tilataideteos ”Koe, näe, tunne!”"
-  headline: "Kohinan suunnittelema tilataideteos mullisti tyhjän liiketilan Redin kauppakeskuksessa"
+  headline: "Tule, näe, koe, <em>ennen kuin kaikki muuttuu</em>."
   kicker: "Liiketilat ja hospitality · Showroom"
   summary: "Tyhjä kauppakeskustila hyödynnettiin aktiiviseen käyttöön tilataideteoksella, jossa hyödynnettiin kierrätettäviä ja uusiokäytettäviä materiaaleja."
   before:
@@ -32,10 +32,11 @@ fi:
   result:
     - "Projektissa päästiin testaamaan vastuullisia materiaaleja ja suunnitteluratkaisuja ketterällä tavalla materiaalitoimittajien kanssa yhdessä, sekä synnyttämään uutta kaupunkikulttuuria yhteistyössä paikallisten toimijoiden kanssa. Tila toimi käyntikorttina, tilan muodossa esitteenä, pilottina, kohtaamispaikkana ja tapahtumatilana."
     - "Suunnitteluprosessin helmiä olivat ennakkoluulottomat materiaalikokeilut ja tulevan ravintolamaailman kehittäminen yhdessä käyttäjien kanssa. Asiakas pääsi tilassa testaamaan ja kokeilemaan ennakkoon lopullisen tilan elementtejä ja tunnelmia. Tilataideteos markkinoi tulevaa, Kohinan kauppakeskus Rediin suunnittelemaa ravintolamaailmaa, joka avataan syksyllä 2023."
+  insight: "Tyhjä tila on lupaus. Joskus sen läpi voi jo kurkistaa."
   tags: ["Showroom", "Helsinki", "2022"]
 en:
   title: "Installation art “Experience, see, feel!”"
-  headline: "Installation art piece designed by Kohina transformed an empty retail space in Redi Shopping Center"
+  headline: "Come, see, experience, <em>before everything changes</em>."
   kicker: "Retail & Hospitality · Showroom"
   summary: "An empty shopping center space was brought to life with an installation artwork that utilized recyclable and reusable materials."
   before:
@@ -47,4 +48,5 @@ en:
   result:
     - "The project provided an opportunity to test sustainable materials and design solutions in an agile manner, collaborating closely with material suppliers, as well as fostering new urban culture in partnership with local stakeholders. The space served as a business card, in the form of a brochure, a pilot, a meeting place, and an event space."
     - "Highlights of the design process included bold material experiments and the development of the future restaurant scene in collaboration with users. Customers were able to test and experience elements and atmospheres of the final space in advance. The installation art piece marketed the upcoming restaurant world designed by Kohina for the Redi shopping center, which opened in the fall of 2023."
+  insight: "An empty space is a promise. Sometimes you can already peek through it."
   tags: ["Showroom", "Helsinki", "2022"]

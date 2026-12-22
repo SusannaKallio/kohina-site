@@ -1,13 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import { routes, t, type Lang } from '../i18n/ui';
+import { routes, projectUrl, t, type Lang } from '../i18n/ui';
 import { awards, clients } from '../data/site';
 import { brand } from '../brand.config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t(lang);
 const fi = lang === 'fi';
+// Scale through finished work. Areas come from the project files.
+const scale = [
+  { slug: 'studio-fro', v: '50 m²', fi: 'Studio Frö, kukkakauppa kivijalassa', en: 'Studio Frö, a flower shop at street level' },
+  { slug: 'food-port', v: fi ? '3 770 m²' : '3,770 m²', fi: 'REDIn Food Port, ravintolamaailma', en: 'REDI Food Port, a restaurant world' },
+  { slug: 'elisa', v: fi ? '18 000 m²' : '18,000 m²', fi: 'Elisan pääkonttori Pasilassa', en: 'Elisa’s headquarters in Pasila' },
+  { slug: 'tampereen-kaupungintalo', v: fi ? '18 200 brm²' : '18,200 gross m²', fi: 'Tampereen kaupungintalo, 950 työntekijän työympäristö', en: 'Tampere City Hall, a workplace for 950 people' },
+];
 // Sources: kohina.eu/tarina (story, values, jury statement, Susanna's quote)
 const values = fi
   ? [['Vaikuttavuus', 'Erottuvat ratkaisut eivät ole sattumaa. Suunnittelemme tiloja, jotka tukevat yritysten menestystä ja tekevät vaikutuksen käyttäjiinsä.'],
@@ -21,7 +28,7 @@ const values = fi
   description={fi ? `Kohina on arkkitehti ${brand.founder.name}n vuonna ${brand.founded} perustama arkkitehti- ja designtoimisto Helsingissä. Vuoden 2025 Sisustusarkkitehtitoimisto.` : `Kohina is an architecture and design studio in Helsinki, founded in ${brand.founded} by architect ${brand.founder.name}. Interior Architecture Office of the Year 2025.`}>
   <header class="g pagehead"><div class="w">
     <span class="kick">Studio · {fi ? 'vuodesta' : 'since'} {brand.founded}</span>
-    <h1 set:html={fi ? 'Uutta elämää <em>merkittäville</em> paikoille.' : 'New life for <em>significant</em> places.'} />
+    <h1 set:html={fi ? 'Paikkoja, joihin haluat <em>jäädä</em>.' : 'Places you want to <em>stay</em>.'} />
     <p class="lead">{fi ? `Kohina on arkkitehti ${brand.founder.name}n vuonna ${brand.founded} perustama arkkitehti- ja designtoimisto. Kohina valittiin vuoden 2025 Sisustusarkkitehtitoimistoksi, tunnustuksena pitkäjänteisestä työstä, rohkeasta suunnittelusta ja tiimin vahvasta osaamisesta.` : `Kohina is an architecture and design studio founded in ${brand.founded} by architect ${brand.founder.name}. Kohina was named Interior Architecture Office of the Year 2025, in recognition of long-term work, bold design and the team’s strong expertise.`}</p>
   </div></header>
 
@@ -37,6 +44,12 @@ const values = fi
     <div class="vals">{values.map(([h, x]) => <div><h3>{h}</h3><p>{x}</p></div>)}</div>
   </div></section>
 
+  <section class="g sec"><div class="w">
+    <div class="head"><div><span class="kick">{fi ? 'Mittakaava' : 'Scale'}</span><h2 set:html={fi ? 'Kukkakaupasta <em>kaupungintaloon</em>' : 'From a flower shop to <em>a city hall</em>'} /></div></div>
+    <div class="scale">{scale.map((x) => <a href={projectUrl(lang, x.slug)}><b>{x.v}</b><span>{x[lang]}</span></a>)}</div>
+    {fi && <figure class="jury"><blockquote>”Kohinan tiimin yhteistyö Elisan avainhenkilöiden, rakennuttajakonsultin, TATE-suunnittelijoiden sekä urakoitsijoiden kanssa toimi erinomaisesti.”</blockquote><figcaption class="meta">Jari Salo, toimitilajohtaja, Elisa</figcaption></figure>}
+  </div></section>
+
   <section class="g sec stone"><div class="w">
     <div class="head"><div><span class="kick">{fi ? 'Tunnustukset' : 'Recognition'}</span><h2 set:html={fi ? 'Palkinnot ja <em>tunnustukset</em>' : 'Awards and <em>recognition</em>'} /></div></div>
     <div class="aw">{awards.map((a) => <div><b>{a.year}</b><h3>{a[lang][0]}</h3><p>{a[lang][1]}</p></div>)}</div>
@@ -49,6 +62,11 @@ const values = fi
   <Cta lang={lang} />
 </Base>
 <style>
+  .scale{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+  .scale a{border-top:1px solid var(--line);padding-top:18px;color:var(--ink);text-decoration:none}
+  .scale b{display:block;font:400 clamp(24px,2.3vw,34px)/1.1 var(--font-caps);color:var(--accent);margin-bottom:10px}
+  .scale a:hover span{text-decoration:underline}
+  @media(max-width:900px){.scale{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .voice{background:var(--forest);color:var(--paper)}
   .voice blockquote{font-style:italic;font-size:clamp(30px,3.6vw,54px);line-height:1.12;max-width:26ch}
   .who{color:var(--on-dark-muted);font-size:14px;margin:24px 0 18px}

@@ -15,7 +15,7 @@ gallery:
   - src: ../../assets/projects/ruoholahden-sulka/05.jpg
 fi:
   title: "Ruoholahden Sulka"
-  headline: "Kiinteistön aulatilojen facelift suunniteltiin vuokraamisen vetovoimaa kasvattamaan"
+  headline: "Aula, joka ennen piti etäisyyttä. <em>Nyt se kutsuu sisään.</em>"
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Sisustusarkkitehtonisissa valinnoissa näkyvät linjakkaat ja ryhdikkäät, mutta lämpivät ja laadukkaat materiaalit."
   before:
@@ -30,10 +30,11 @@ fi:
     - "Suunnittelutyössä hyödynnettiin sopivia väri- ja materiaaliyhdistelmiä, jotka loivat vanhoista pinnoista uuden, raikkaan kokonaisuuden. Vanha ”business-aula” sai modernin ja kutsuvan ilmeen, kun etäännyttävä olemus korvattiin lämpimällä tunnelmalla."
     - "Uusi valaistuskonsepti suunniteltiin hyödyntäen jo olemassa olevia valaistusreittejä, mikä minimoi muutosten tarpeen. Lisäksi erilaiset kasvit ja huomaamaton akustiikka loivat yhdessä pehmeän ja kutsuvan tunnelman aulaan. Uudistettu aula edistää vuokrausta vetovoimaisuudellaan."
     - "Sulka tarjoaa kävijöilleen hyvät työskentelypuitteet ja upean merimaiseman. Sisätiloissa korostuvat huonekorkeus, avaruus ja valoisuus, jotka luovat miellyttävän ilmapiirin ja parantavat työntekijöiden viihtyvyyttä. Aulan uudistettu konsepti toimii käyntikorttina kiinteistöön tulijoille ja virkistävänä kohtaamispisteenä."
+  insight: "Pieni panostus voi muuttaa sen, miltä koko talo tuntuu."
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
 en:
   title: "Sulka, Ruoholahti"
-  headline: "The facelift of the property’s lobby areas was designed to enhance leasing appeal"
+  headline: "The lobby used to keep its distance. <em>Now it invites you in.</em>"
   kicker: "Workplaces · Headquarters and offices"
   summary: "The interior architectural choices showcase clean and structured yet warm and high-quality materials."
   before:
@@ -49,4 +50,5 @@ en:
     - "A new lighting concept was devised, utilizing existing lighting routes to minimize the need for major changes. Additionally, various plants and subtle acoustics worked together to create a soft and inviting atmosphere in the lobby. The revamped lobby enhances leasing appeal through its attractiveness."
     - "Sulka provides its visitors with excellent working conditions and stunning sea views. The indoor spaces emphasize room height, spaciousness, and brightness, creating a pleasant atmosphere that enhances employee well-being. The renewed lobby concept serves as a welcoming touchpoint for visitors to the property and a refreshing meeting point."
     - "To explore our work further, please visit:"
+  insight: "A small investment can change how a whole building feels."
   tags: ["Headquarters and offices", "Helsinki", "2022"]

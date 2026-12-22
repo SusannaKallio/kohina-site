@@ -21,7 +21,7 @@ gallery:
     alt: { fi: "Valoisa linjasto", en: "The bright serving line" }
 fi:
   title: "Elisan henkilöstöravintola"
-  headline: "Monipuolinen henkilöstöravintola käytössä koko työpäivän ajan"
+  headline: "Ravintola, joka <em>ei hiljene lounaan jälkeen</em>."
   kicker: "Liiketilat ja hospitality · Ravintolat ja kahvilat"
   summary: "Henkilöstöravintolan ja kokouskeskuksen osalta noudatettiin Elisa Ideal Work -konseptia: tilojen tuli mukautua monipuolisiin työtapoihin ja kohtaamisiin."
   before:
@@ -33,11 +33,12 @@ fi:
     - "Elisan Pasilan Kampuksen ravintolamaailmassa yhdistyvät neuvottelut ja muut kohtaamiset, tapahtumat, hyvä ruoka ja kahvilakulttuuri. Tilat muodostavat vetovoimaisen keskuksen, jonka laadukas ravintola ja kahvila toimivat kohtaamispaikkana ja houkuttelevat työntekijöitä yhteistyökumppaneineen syömään, virkistäytymään, tapaamaan toisiaan ja tekemään töitä yksin tai yhdessä."
   quotes:
     - { text: "Kiitos Kohinan, pääsimme ajoissa mukaan hankkeeseen. Arvostan heidän ammattitaitoaan ravintolamaailman suunnittelussa. Kohinan projektipäälliköllä narut pysyivät tiukasti käsissä läpi projektin.", who: "Kristiina Ahopelto, Concept Manager, Sodexo" }
+  insight: "Lounas kestää hetken. Hyvä pöytä kutsuu koko päivän."
   roles: ["Pääsuunnittelu", "Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Valaistussuunnittelu", "Akustiikkasuunnittelu", "Kiintokalustesuunnittelu", "Graafinen suunnittelu", "Palvelumuotoilu", "Projektinhallinta"]
   tags: ["Hospitality", "Henkilöstöravintola", "Pasila", "2016"]
 en:
   title: "Elisa staff restaurant"
-  headline: "A staff restaurant in use all through the working day"
+  headline: "A restaurant that <em>doesn’t go quiet after lunch</em>."
   kicker: "Retail & Hospitality · Restaurants and cafés"
   summary: "The staff restaurant and meeting centre follow the Elisa Ideal Work concept: the spaces had to adapt to many ways of working and meeting."
   before:
@@ -46,5 +47,6 @@ en:
     - "Work with Sodexo, which runs the restaurants on Elisa’s Pasila campus, began by defining the customer journey. The layout, the positions of service points, serving lines and tills, and the placing of café furniture took shape in close dialogue."
   result:
     - "Juurakko is designed for different diners and for working as well as eating. Varied furniture, colours and space-dividing elements make it suit many uses through the day. Its heart, the Assembly event square and Kivi café, forms a living room for work and refreshment in the spirit of Sodexo’s Coffice idea, surrounded by bookable meeting rooms for Elisa staff and partners."
+  insight: "Lunch takes a moment. A good table is inviting all day."
   roles: ["Lead Design", "Architectural Design", "Interior Architecture", "Lighting Design", "Acoustic Design", "Fixed Furniture Design", "Graphic Design", "Service Design", "Project Management"]
   tags: ["Hospitality", "Staff restaurant", "Pasila", "2016"]

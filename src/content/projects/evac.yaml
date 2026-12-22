@@ -15,7 +15,7 @@ gallery:
   - src: ../../assets/projects/evac/05.jpg
 fi:
   title: "Evac"
-  headline: "Moderni toimisto, johon on ilo tulla"
+  headline: "Paljon matkustaville <em>paikka, johon palata</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Cleantech-ratkaisuita toimittavan Evacin pääkonttorin uudeksi sijainniksi valikoitui NCC:n kehittämä Vallilan Fredriksberg."
   before:
@@ -28,11 +28,12 @@ fi:
     - "Raakatilat muokattiin asiakkaan toiveen mukaisiksi kompakteiksi, joustaviksi toimistotiloiksi. Sekä johto että muu henkilöstö sitoutuivat työskentelemään joustavasti avotilassa, työhuoneissa ja muissa tiloissa. Lähtökohtana suunnittelulle toimivat Evacin brändin näköiset, aikaa kestävät suunnitteluvalinnat. Asiakkaat ovat olleet tyytyväisiä ja tiloista on tullut hyvää palautetta."
     - "Layoutista saatiin joustavaa työskentelyä tukeva toimiva kokonaisuus. Huomioelementeiksi muodostuivat sisääntulon aula eli ”working lounge”, keittiö ja pääneuvotteluhuone, joiden sijoittelussa on hyödynnetty toimiston hienot näköalat. Kiintokalustesuunnittelun avulla keittiöstä saatiin mahdollisimman toimiva kokonaisuus. Toimistossa on lisäksi 12 avotyöpistettä, projektitila sekä 7 työhuonetta, joita käytetään joustavasti riippuen matkustusaikatauluista ja työtehtävän luonteesta."
     - "Visuaalinen kokonaisuus muodostui skandinaavisen raikkaaksi. Puuta täydentävät vesiteemaiset vihreä ja sininen sekä 3D-mallit laivojen vesijärjestelmistä. Kalusteet ovat pääosin skandinaavisilta brändeiltä, aaltomaisesti muotoillut teippaukset ja akustiikkaseinä täydentävät ilmeen. Toimitiloihin tehtiin lisäksi tulevaisuuden kasvun mahdollistava layout-ehdotus, jota asiakas pystyy itse tarpeen tullen hyödyntämään."
+  insight: "Kun työ vie maailmalle, toimiston tärkein tehtävä on toivottaa tervetulleeksi takaisin."
   roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Vallila", "2019"]
 en:
   title: "Evac"
-  headline: "A modern office people enjoy coming to"
+  headline: "For people who travel a lot, <em>a place to come back to</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "Evac, a provider of cleantech solutions, chose NCC’s Fredriksberg development in Vallila as the new location for its headquarters."
   before:
@@ -44,5 +45,6 @@ en:
     - "The raw space was turned into compact, flexible offices. Management and staff alike committed to working flexibly across the open area, work rooms and other spaces. The design started from timeless choices that look like Evac. Clients have been satisfied and the spaces have received good feedback."
     - "The entrance “working lounge”, the kitchen and the main meeting room became focal points, placed to make the most of the office’s fine views. The office also has 12 open workstations, a project room and 7 work rooms, used flexibly depending on travel schedules and the nature of the work."
     - "The overall look is fresh and Scandinavian. Wood is complemented by water-themed green and blue and by 3D models of ships’ water systems. Furniture comes mainly from Scandinavian brands, and wave-shaped graphics and an acoustic wall complete the look. Kohina also prepared a layout for future growth that the client can use when needed."
+  insight: "When work takes you around the world, the office’s most important task is to welcome you back."
   roles: ["Furniture Design", "Concept", "Project Management", "Lead Design", "Interior Architecture", "Workplace Development"]
   tags: ["Headquarters and offices", "Vallila", "2019"]
