@@ -30,6 +30,7 @@ fi:
   nums:
     - { value: "50", label: "m² kivijalassa" }
     - { value: "2023", label: "valmistui" }
+  insight: "Tilan koko mitataan neliöissä. Sen tunnelma ei."
   roles: ["Sisustussuunnittelu", "Palvelumuotoilu", "Kalustesuunnittelu", "Graafinen suunnittelu", "Projektinhallinta", "Kustannuslaskenta"]
   tags: ["Myymälä", "Brändi tilassa", "2023"]
 en:
@@ -47,5 +48,6 @@ en:
   nums:
     - { value: "50", label: "m² at street level" }
     - { value: "2023", label: "completed" }
+  insight: "A space is measured in square metres. Its mood is not."
   roles: ["Interior design", "Service design", "Furniture design", "Graphic design", "Project management", "Cost calculation"]
   tags: ["Shop", "Brand in space", "2023"]

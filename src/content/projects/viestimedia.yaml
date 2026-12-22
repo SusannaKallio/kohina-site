@@ -17,7 +17,7 @@ gallery:
   - src: ../../assets/projects/viestimedia/07.jpg
 fi:
   title: "Viestimedia"
-  headline: "Huolellisella suunnittelulla toteutettiin rohkea loikka huonetoimistosta hybriditoimistoon"
+  headline: "Vanhan talon tarinoita <em>uusilla äänillä</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Projektin tärkein saavutus oli historiallisen rakennuksen muuttaminen moderniksi hybriditoimistoksi, jossa yhdistyvät vanhan kunnioittaminen ja tulevaisuus."
   before:
@@ -34,9 +34,11 @@ fi:
     - "Projektin tärkein saavutus oli historiallisessa rakennuksessa sijaitsevan perinteisen huonetoimiston muuntaminen moderniksi hybriditoimistoksi, jossa yhdistyvät tarinoiden kautta menneisyys ja tulevaisuus."
     - "Rakennuksen omistaja sai myös arvon nousua peruskorjauksen myötä. Työtilat tarjoavat nyt monipuoliset tilat ja mahdollisuuden erilaisiin aktiviteetteihin, kuten podcastien äänittämiseen, tuotekuvaamiseen, videotuotantoon ja haastatteluihin."
     - "Historiallinen rakennus on muutettu kestävästi, vanhaa kunnioittaen nykypäivän tarpeisiin sopivaksi hybridityötilaksi, joka yhdistää vanhan ja uuden. Projektissa onnistuttiin toteuttamaan vahva osallistamisen prosessi ja kehittämään kiinteistöä kestävän kehityksen periaatteiden mukaisesti, mikä johti sekä parannettuun ekologisuuteen että kustannussäästöihin toimitilakuluissa. Projektissa korostui työympäristökehitys Kohinan työkalujen avulla muutoksen johtaminen, jotta muutos voitiin johtaa tiedolla ja toimialaa ymmärtävällä osaamisella."
+  insight: "1920-luvun talo osaa kuunnella. Nyt siellä myös äänitetään."
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
 en:
   title: "Viestimedia"
+  headline: "Old house, <em>new voices</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "The most significant achievement of the project was the transformation of a historic building into a modern hybrid office space that combines respect for the old and consideration for the future."
   before:
@@ -52,4 +54,5 @@ en:
     - "The most significant achievement of the project was the transformation of a traditional individual office located in a historic building into a modern hybrid office, where the past and future converge through narratives."
     - "The building owner also experienced an increase in value due to the renovation. The workspace now offers versatile areas and opportunities for various activities, such as recording podcasts, product photography, video production, and interviews."
     - "The historic building has been transformed sustainably, respecting the old, into a hybrid workspace that suits the needs of today, seamlessly blending the old and the new. The project successfully executed a strong participatory process and developed the property according to sustainable development principles, resulting in both improved ecological aspects and cost savings in office space expenses. The project emphasized workplace development through Kohina’s tools for change management, ensuring that the transformation was guided by data and expertise that understood the industry."
+  insight: "A house from the 1920s knows how to listen. Now it records, too."
   tags: ["Headquarters and offices", "Helsinki", "2022"]

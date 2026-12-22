@@ -42,6 +42,7 @@ fi:
   quotes:
     - { text: "Saavun tänne tuntematta itseäni sairaaksi – on kuin astuisin mihin tahansa, missä saan erinomaista palvelua.", who: "Asiakas, Docrates" }
     - { text: "Täällä on nyt niin hyvä työskennellä, etten halua koskaan jäädä eläkkeelle.", who: "Mammografiatilan työntekijä, Docrates" }
+  insight: "Ihmisenä ihmisen rinnalla. Se tuntuu tilassa jo ennen ensimmäistä sanaa."
   roles: ["Pääsuunnittelu", "Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Palvelumuotoilu", "Graafinen suunnittelu", "Projektinhallinta"]
   tags: ["Työympäristö", "Hyvinvointi", "2023"]
   recognition: ["RAKLI Workplace Awards 2024, voittaja", "Dezeen Awards 2024, finalisti"]
@@ -65,6 +66,7 @@ en:
   quotes:
     - { text: "I come here without feeling ill – it’s like stepping into any place where I get excellent service.", who: "Patient, Docrates" }
     - { text: "It’s so good to work here now that I never want to retire.", who: "Mammography staff member, Docrates" }
+  insight: "Human alongside another human. You feel it in the space before the first word."
   roles: ["Principal design", "Architectural design", "Interior architecture", "Concept", "Furniture design", "Service design", "Graphic design", "Project management"]
   tags: ["Workplace", "Wellbeing", "2023"]
   recognition: ["RAKLI Workplace Awards 2024, winner", "Dezeen Awards 2024, finalist"]

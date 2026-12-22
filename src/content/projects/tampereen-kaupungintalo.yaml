@@ -34,6 +34,7 @@ fi:
   change:
     - "Talon identiteetti oli lähtökohta ja osa tarinaa. Arkkitehtuuri, tilat ja kulttuurihistoriallinen arvo säilytettiin rakennusosissa, ja osin myös kalusteissa, taiteessa ja veistoksissa."
     - "Vanha talo ja laajennus liitettiin yhdeksi kokonaisuudeksi, ja katutaso avattiin osaksi keskustaa. Neljä palvelualuetta ja noin 950 työntekijää muuttivat kotikerroksiin ilman omia työpisteitä. Tilat ja tekniikka joustavat tuleviin tarpeisiin: jatkossa liikkuvat vain ihmiset."
+    - "Ihmiset otettiin mukaan kekseliäästi: kyselyillä, nimikilpailuilla, työpajoilla, äänestyksillä, henkilöstöjuhlilla ja muutosagenttien piloteilla."
   result:
     - "Rakennukselle uusi tehtävä, yksi yhteinen työkulttuuri ja kaupungille avautuva katutaso. Ja ehkä tärkein palaute: ”Lähden mielelläni konttorille silloinkin, kun ei olisi pakko.”"
   nums:
@@ -43,7 +44,7 @@ fi:
   quotes:
     - { text: "Ennen piti pyytää lupaa päästä taloon, nyt toivotetaan lämpimästi tervetulleeksi.", who: "Johanna Ahlgren-Holappa, tietopalvelupäällikkö, Tampereen kaupunki" }
     - { text: "Yhteinen kerros yhdistää, tekee naamat tutuiksi ja mahdollistaa spontaanit kohtaamiset.", who: "Kaisa Tuomarla, Tampereen kaupunki" }
-  insight: "Ota ihmiset mukaan kekseliäästi: kyselyt, nimikilpailut, työpajat, äänestykset, henkilöstöjuhlat ja muutosagenttien pilotit."
+  insight: "Talo säilyi. Ovet avautuivat."
   roles: ["Työympäristön kehittäminen ja konseptisuunnittelu", "Käyttäjähankinnat", "Irtokalusteiden suunnittelu"]
   tags: ["Työympäristö", "Suojeltu rakennus", "2026"]
   recognition: ["RAKLI Workplace Awards 2026, pääsarjan finalisti"]
@@ -59,6 +60,7 @@ en:
   change:
     - "The identity of the building was the starting point and part of the story. Its architectural, spatial and cultural-historical value was preserved in building elements, and partly in furniture, art and sculptures."
     - "The old building and the extension were joined into one whole, and the street level opened up as part of the city centre. Four service areas and around 950 employees moved onto home floors without assigned desks. Spaces and technology flex for future needs: from now on, only people move."
+    - "People were brought along in inventive ways: surveys, naming contests, workshops, votes, staff celebrations and change-agent pilots."
   result:
     - "A new role for the building, one shared workplace culture and a street level open to the city. And perhaps the most important feedback: “I’m happy to go to the office even when I don’t have to.”"
   nums:
@@ -68,7 +70,7 @@ en:
   quotes:
     - { text: "You used to have to ask permission to enter the building. Now you are warmly welcomed.", who: "Johanna Ahlgren-Holappa, City of Tampere" }
     - { text: "A shared floor connects people, makes faces familiar and makes spontaneous encounters possible.", who: "Kaisa Tuomarla, City of Tampere" }
-  insight: "Bring people along in inventive ways: surveys, naming contests, workshops, votes, staff celebrations and change-agent pilots."
+  insight: "The building was preserved. The doors were opened."
   roles: ["Workplace development and concept design", "User procurement", "Loose furniture design"]
   tags: ["Workplace", "Protected building", "2026"]
   recognition: ["RAKLI Workplace Awards 2026, finalist, main category"]

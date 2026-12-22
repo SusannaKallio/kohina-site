@@ -44,6 +44,15 @@ export function organizationLd(lang: Lang) {
   };
 }
 
+export function faqLd(items: [string, string, string][], lang: Lang) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: lang,
+    mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  };
+}
+
 export function projectLd(opts: { url: string; name: string; description: string; image: string; year: string; place: string; lang: Lang }) {
   return {
     '@context': 'https://schema.org',

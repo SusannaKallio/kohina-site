@@ -21,7 +21,7 @@ gallery:
   - src: ../../assets/projects/bealive-health-club/11.jpg
 fi:
   title: "BeAlive Health Club"
-  headline: "Suunnitteluprojektin kohteena inspiroiva hyvinvointikeidas Töölössä"
+  headline: "Vanha arvokiinteistö Töölössä sai <em>uuden sykkeen</em>."
   kicker: "Liiketilat ja hospitality · Liiketilat"
   summary: "Projektin tavoitteena oli luoda uusi toiminnallinen konsepti, joka maksimoi tilatehokkuuden, tarjoaa tilavammat saunat ja peseytymistilat sekä sisältää asiakasloungen."
   before:
@@ -40,10 +40,11 @@ fi:
     - "Palvelukokemus ja asiakaspolku olivat suunnitteluprosessin punainen lanka. Sujuva integraatio palveluiden ja tilojen välillä oli elintärkeää."
     - "Asiakkaiden lämpimästi vastaanottaminen ja sitouttaminen olivat merkittävässä roolissa kokonaisuuden suunnittelussa. Tilasuunnittelu mahdollisti henkilökunnan sujuvan toiminnan ja loi arvokkuuden ja ammattimaisuuden ilmapiirin. Palvelut ja tilat täydentävät toisiaan saumattomasti."
     - "Erinomaisen onnistunut asiakaspolun toteutus oli keskeisessä asemassa tarjottaessa ”premium plus” -kokemusta BeAlive Health Clubissa. Klubi kutsuu vierailijoita nauttimaan ajastaan ja rakastumaan liikuntaan."
+  insight: "Hyvä olo alkaa jo ovelta, ennen ensimmäistäkään liikettä."
   tags: ["Liiketilat", "Helsinki", "2018"]
 en:
   title: "BeAlive Health Club"
-  headline: "An inspiring wellbeing oasis in Töölö"
+  headline: "A grand old building in Töölö found <em>a new pulse</em>."
   kicker: "Retail & Hospitality · Retail"
   summary: "A new functional concept for a health club in a historic building: more efficient use of space, roomier saunas and washrooms, and a client lounge."
   before:
@@ -55,4 +56,5 @@ en:
   result:
     - "Changing rooms and saunas were designed for comfort, with room for beauty treatments: a touch of luxury to complement the gym experience."
     - "The customer journey was the common thread of the design and was central to the club’s “premium plus” experience."
+  insight: "Feeling good begins at the door, before the first movement."
   tags: ["Retail", "Helsinki", "2018"]

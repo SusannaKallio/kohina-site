@@ -15,6 +15,7 @@ gallery:
   - src: ../../assets/projects/business-studio/06.jpg
 fi:
   title: "Elisa Business Studio"
+  headline: "Pääkonttorin aula, joka <em>näyttää, mihin talo pystyy</em>."
   kicker: "Liiketilat ja hospitality · Showroom"
   summary: "Tavoitteena oli luoda elämyksellinen, viihtyisä, viihdyttävä ja moniaistillinen asiakaspolku osaksi Kohinan aiemmin suunnittelemaa aulakokonaisuutta."
   before:
@@ -32,10 +33,12 @@ fi:
   quotes:
     - { text: "Kohinan ideat olivat hyviä yllätyksiä. Innovatiivisuus oli hyvää, enpäs ollut itse ajatellutkaan. Portti vastaa myös muotokieleltään hyvin showroomin ja aulan aikaisempia ratkaisuja – ne vaikuttavat kaikki yhdeltä kokonaisuudelta.", who: "Head of Solutions Showroom" }
     - { text: "Haasteellinen kokonaisuus, koska muutoksia on tehty useiden vuosien aikana. Ratkaisut vaikuttavat edelleen freeseiltä. Lisäksi pysyttiin budjetissa, jopa hieman alitettiin se.", who: "Head of Solutions Showroom" }
+  insight: "Parasta tekniikkaa ei huomaa. Sen, mitä se sai tuntemaan, muistaa."
   roles: ["Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Projektinhallinta", "Valaistus- ja akustiikkasuunnittelu"]
   tags: ["Showroom", "Pääkaupunkiseutu", "2021–2022"]
 en:
   title: "Elisa Business Studio"
+  headline: "A headquarters lobby that <em>shows what the company can do</em>."
   kicker: "Retail & Hospitality · Showroom"
   summary: "The goal was to create an experiential, pleasant, entertaining, and multi-sensory customer journey as an extension of Kohina’s previously designed lobby concept."
   before:
@@ -52,5 +55,6 @@ en:
   quotes:
     - { text: "Kohina’s ideas were pleasant surprises. The innovation was impressive; I hadn’t even thought of that myself. The design also harmonizes well with the previous solutions in the showroom and lobby – they all appear as a unified whole.", who: "Head of Solutions Showroom" }
     - { text: "Challenging undertaking, as changes were made over several years. The solutions still appear fresh and vibrant. Additionally, the budget was adhered to, even slightly undercut!", who: "Head of Solutions Showroom" }
+  insight: "The best technology goes unnoticed. What it made you feel stays with you."
   roles: ["Architecture", "Interior Architecture", "Concept", "Project Management", "Lighting and Acoustic Design"]
   tags: ["Showroom", "Southern Finland", "2021–2022"]

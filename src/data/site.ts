@@ -15,7 +15,8 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     fi: {
       title: '<em>Työ</em>ympäristöt',
       promise: 'Työpaikkoja, joissa on ilo työskennellä.',
-      text: 'Hyvä työympäristö lisää tuottavuutta, yhteistyötä ja hyvinvointia. Suunnittelemme tiloja, jotka tukevat yrityskulttuuria ja liiketoiminnan kasvua. Olemme työympäristökehityksen pioneereja: työtä lähes kahden vuosikymmenen ajan muun muassa Fortumille, Elisalle ja KONEelle.',
+      lead: { text: 'Täällä on nyt niin hyvä työskennellä, etten halua koskaan jäädä eläkkeelle.', who: 'Mammografiatilan työntekijä, Docrates' },
+      text: 'Näin puhutaan sairaalasta, joka voitti RAKLI Workplace Awardsin vuonna 2024. Hyvä työympäristö lisää tuottavuutta, yhteistyötä ja hyvinvointia, ja sen huomaa siitä, mitä ihmiset siitä sanovat. Olemme työympäristökehityksen pioneereja: työtä lähes kahden vuosikymmenen ajan muun muassa Fortumille, Elisalle ja KONEelle.',
       subs: [
         ['Pääkonttorit ja toimistot', 'Tilat, jotka ovat selkeä kilpailuetu myös rekrytoinnissa.'],
         ['Työympäristökehitys', 'Nykytilan analyysi, tarpeet ja tavoitteet, hybridityön pelisäännöt ja muutoksen johtaminen.'],
@@ -26,12 +27,19 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Konseptointi', 'Kiteytämme tilakonseptin, visuaalisen ilmeen ja toimintamallit, jotka tekevät arjesta sujuvaa.'],
         ['Toteutus', 'Johdamme muutoksen hallitusti ja osallistavasti, jotta uusi työympäristö toimii heti ensimmäisestä päivästä.'],
       ],
+      faq: [
+        ['Milloin Kohina kannattaa ottaa mukaan?', 'Ennen kuin on päätetty, mitä rakennetaan. Orionin kampuksella kysymys oli, mitä rakennusta kannattaa käyttää mihinkin. Vaihtoehdot, budjetti ja aikataulu suunniteltiin yhtenä kokonaisuutena, ja siirtyminen monitilatoimistoon vähentää tarvetta saneerata kaikkia taloja tai rakentaa uusia.', 'orionin-kampus'],
+        ['Mitä tehdä, kun tilaa on liikaa?', 'Ensin kuunnellaan ja lasketaan. Tampereen Energialla oli tyhjiä tiloja kolmella kampuksella. Laskelmat näyttivät, mitkä tilat kannattaa kehittää ja mistä voi luopua.', 'tampereen-energia'],
+        ['Miten ihmiset saadaan mukaan muutokseen?', 'Kutsumalla heidät tekemään sitä. Tampereen kaupungintalossa pidettiin nimikilpailuja, työpajoja ja äänestyksiä. 505 vastaajasta 86 % tulee toimistolle vähintään yhtä usein kuin ennen.', 'tampereen-kaupungintalo'],
+        ['Pysyykö hanke aikataulussa ja budjetissa?', 'Nordisk Filmin toimistossa tavoitteena olivat kustannussäästöt ja tarkasti hallittu aikataulu. Molemmat toteutuivat, ja tiloista tuli silti yrityksensä näköiset, jääkarhua myöten.', 'nordisk-film'],
+      ],
       description: 'Työympäristöt, jotka lisäävät tuottavuutta, yhteistyötä ja hyvinvointia: pääkonttorit, työympäristökehitys sekä hyvinvointi- ja terveystilat. Kohina, Helsinki.',
     },
     en: {
       title: '<em>Work</em>places',
       promise: 'Workplaces where it is a joy to work.',
-      text: 'A good workplace increases productivity, collaboration and wellbeing. We design spaces that support company culture and business growth. We are pioneers in workplace development, with almost two decades of work for clients including Fortum, Elisa and KONE.',
+      lead: { text: 'It’s so good to work here now that I never want to retire.', who: 'Mammography staff member, Docrates' },
+      text: 'That is how people talk about a hospital that won the RAKLI Workplace Awards in 2024. A good workplace increases productivity, collaboration and wellbeing, and you can tell by what people say about it. We are pioneers in workplace development, with almost two decades of work for clients including Fortum, Elisa and KONE.',
       subs: [
         ['Headquarters and offices', 'Spaces that are a clear competitive advantage, in recruitment too.'],
         ['Workplace development', 'Current-state analysis, needs and goals, hybrid work ground rules and change management.'],
@@ -41,6 +49,12 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Development', 'We analyse the current state, map needs and set goals. Participatory workshops and data-driven tools make sure the direction is right.'],
         ['Concept', 'We crystallise the space concept, visual identity and ways of working that make everyday life run smoothly.'],
         ['Delivery', 'We lead the change in a controlled, participatory way, so the new workplace works from day one.'],
+      ],
+      faq: [
+        ['When should we bring Kohina in?', 'Before it is decided what to build. On the Orion campus the question was which building should be used for what. Alternatives, budget and schedule were planned as a whole, and moving to an activity-based office reduces the need to renovate every building or construct new ones.', 'orionin-kampus'],
+        ['What if we have too much space?', 'First we listen and calculate. Tampereen Energia had empty space on three campuses. The calculations showed which spaces were worth developing and which could be given up.', 'tampereen-energia'],
+        ['How do you bring people along in the change?', 'By inviting them to make it. At Tampere City Hall there were naming contests, workshops and votes. Of 505 respondents, 86 % come to the office at least as often as before.', 'tampereen-kaupungintalo'],
+        ['Will the project stay on schedule and on budget?', 'For Nordisk Film’s office the goals were cost savings and a tightly managed schedule. Both were met, and the spaces still look like the company they belong to, polar bear included.', 'nordisk-film'],
       ],
       description: 'Workplaces that increase productivity, collaboration and wellbeing: headquarters, workplace development, healthcare and wellbeing spaces. Kohina, Helsinki.',
     },
@@ -58,22 +72,36 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     fi: {
       title: 'Liiketilat ja <em>hospitality</em>',
       promise: 'Tilat, joihin asiakkaat haluavat palata, ja jotka vauhdittavat liiketoimintaa.',
-      text: 'Suunnittelemme tiloja, jotka toimivat kaupallisesti ja teknisesti ja erottuvat kilpailijoista. Huomioimme asiakasvirrat, myymäläratkaisut ja tilan tehokkuuden. Olemme saaneet erityistä kiitosta akustiikka- ja valaistussuunnittelustamme, jotka luovat tunnelman ja parantavat asiakaskokemusta.',
+      lead: { text: 'Sisääntulo on valoportti. Aaltoileva katto ohjaa eteenpäin, ja valo vaihtuu vuorokauden mukaan. Lähes tyhjästä liiketilasta tuli oma maailmansa.' },
+      text: 'REDIn Food Port on yksi esimerkki. Suunnittelemme tiloja, jotka toimivat kaupallisesti ja teknisesti ja erottuvat kilpailijoista. Huomioimme asiakasvirrat, myymäläratkaisut ja tilan tehokkuuden. Olemme saaneet erityistä kiitosta akustiikka- ja valaistussuunnittelustamme, jotka luovat tunnelman ja parantavat asiakaskokemusta.',
       subs: [
         ['Liiketilat ja myymälät', 'Myyntiä tukevat ja erottuvat konseptit.'],
         ['Showroomit', 'Brändi muuttuu tilaksi, jonka asiakas kokee kaikilla aisteilla.'],
         ['Hospitality: hotellit ja ravintolat', 'Elämyksellisiä ja toimivia tiloja, joihin asiakkaat palaavat.'],
+      ],
+      faq: [
+        ['Voiko lähes tyhjä liiketila herätä eloon?', 'Voi. REDIn Food Portissa lähes tyhjästä 3 770 neliön liiketilasta tuli oma ravintolamaailmansa. Ravintolamyynti kasvoi 4 % vuonna 2025 ja yli 20 % vuonna 2026.', 'food-port'],
+        ['Miten brändistä tulee tila?', 'Etsimällä yksi asia, joka jää mieleen. Studio Frön 50 neliön kivijalassa se on kukkapilvi, joka muuttuu sesongin mukaan.', 'studio-fro'],
+        ['Mistä ravintolan suunnittelu alkaa?', 'Asiakkaan reitistä. Elisan henkilöstöravintolassa määrittelimme sen yhdessä ravintolaa pyörittävän Sodexon kanssa ennen kuin linjastot, kassat ja kalusteet löysivät paikkansa.', 'elisa-henkilostoravintola'],
+        ['Pysyykö hanke budjetissa?', 'Annetaan asiakkaan vastata: ”Lisäksi pysyttiin budjetissa, jopa hieman alitettiin se.” Näin sanoi Elisa Business Studion Head of Solutions Showroom.', 'business-studio'],
       ],
       description: 'Liiketilat, showroomit sekä hotellit ja ravintolat, jotka houkuttelevat asiakkaita ja tukevat myyntiä. Valaistus ja akustiikka suunnitellaan huolella. Kohina, Helsinki.',
     },
     en: {
       title: 'Retail & <em>Hospitality</em>',
       promise: 'Spaces customers want to return to, and that accelerate business.',
-      text: 'We design spaces that work commercially and technically and stand out from the competition. We take customer flows, retail solutions and space efficiency into account. Our acoustic and lighting design has received special praise for creating atmosphere and improving the customer experience.',
+      lead: { text: 'The entrance is a gate of light. A wavy ceiling leads you on, and the lighting changes with the time of day. A place that stood almost empty is now a world of its own.' },
+      text: 'REDI Food Port is one example. We design spaces that work commercially and technically and stand out from the competition. We take customer flows, retail solutions and space efficiency into account. Our acoustic and lighting design has received special praise for creating atmosphere and improving the customer experience.',
       subs: [
         ['Retail and shops', 'Distinctive concepts that support sales.'],
         ['Showrooms', 'The brand becomes a space that customers experience with all their senses.'],
         ['Hospitality: hotels and restaurants', 'Experiential, functional spaces that guests return to.'],
+      ],
+      faq: [
+        ['Can a nearly empty retail space come alive?', 'Yes. At REDI Food Port, 3,770 square metres of almost empty retail space became a restaurant world of its own. Restaurant sales grew by 4 % in 2025 and by more than 20 % in 2026.', 'food-port'],
+        ['How does a brand become a space?', 'By finding the one thing people remember. In Studio Frö’s 50 square metres at street level, it is a cloud of flowers that changes with the season.', 'studio-fro'],
+        ['Where does restaurant design begin?', 'With the customer’s journey. For Elisa’s staff restaurant we defined it together with Sodexo, who run the restaurant, before the serving lines, tills and furniture found their places.', 'elisa-henkilostoravintola'],
+        ['Will the project stay on budget?', 'Let the client answer: “Additionally, the budget was adhered to, even slightly undercut!” That is how the Head of Solutions Showroom at Elisa Business Studio put it.', 'business-studio'],
       ],
       description: 'Shops, showrooms, hotels and restaurants that attract customers and support sales, with carefully designed lighting and acoustics. Kohina, Helsinki.',
     },
@@ -84,6 +112,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     fi: {
       title: 'Arkkitehtuuri ja <em>pääsuunnittelu</em>',
       promise: 'Vajaakäyttöinen kiinteistö houkuttelevaksi ja tuottavaksi.',
+      lead: { text: 'Uutta elämää merkittäville paikoille.' },
       text: 'Kehitämme kiinteistöjä ja liiketiloja, jotka houkuttelevat käyttäjiä ja kasvattavat arvoaan. Parannamme käyttöastetta yhdistämällä markkinaymmärryksen, analytiikan ja arkkitehtuurin. Hyödynnämme mahdollisimman paljon olemassa olevaa.',
       subs: [
         ['Arkkitehti- ja pääsuunnittelu', 'Pääsuunnittelusta sisustussuunnitteluun, vastuullisesti ja käyttäjän tarpeet huomioiden.'],
@@ -95,11 +124,17 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Konsepti', 'Suunnittelemme konseptin, toimintamallit ja strategiat, jotka tukevat kiinteistön kaupallista menestystä.'],
         ['Muutos', 'Tarvittaessa johdamme koko muutosprosessin, jotta kiinteistö löytää oikeat käyttäjät ja käyttöaste maksimoidaan.'],
       ],
+      faq: [
+        ['Voiko suojeltua taloa muuttaa niin, että sen henki säilyy?', 'Voi. Haikon Kartanossa uusi hissi sovitettiin aulan haastavimpaan kohtaan niin, ettei rakennuksen arkkitehtuuri, henki tai arvokkuus kärsinyt.', 'haikon-kartano-spa'],
+        ['Sopiiko vanhaan taloon nykyaikainen työ?', 'Sopii. 1920-luvulla rakennetussa Maalaistentalossa huonetoimistosta tuli hybriditoimisto, jossa äänitetään podcasteja ja kuvataan videoita. Toimitilakuluissa säästettiin, ja omistajan talon arvo nousi.', 'viestimedia'],
+        ['Mistä tyhjenevän kiinteistön kehittäminen alkaa?', 'Kuuntelemisesta ja laskemisesta. Tampereen Energialle mallinsimme tilat ja kustannukset ja teimme ulosvuokrattaville tiloille markkinointimateriaalin.', 'tampereen-energia'],
+      ],
       description: 'Arkkitehti- ja pääsuunnittelu sekä kiinteistökehitys: vajaakäyttöinen kiinteistö houkuttelevaksi ja tuottavaksi. Kohina, Helsinki.',
     },
     en: {
       title: 'Architecture and <em>principal design</em>',
       promise: 'Turning under-used property into attractive, productive space.',
+      lead: { text: 'New life for significant places.' },
       text: 'We develop properties and commercial spaces that attract users and grow in value. We raise occupancy by combining market insight, analytics and architecture, and we reuse as much of what exists as possible.',
       subs: [
         ['Architecture and principal design', 'From principal design to interiors, responsibly and with the users’ needs in mind.'],
@@ -111,11 +146,17 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Concept', 'We design the concept, operating models and strategies that support the property’s commercial success.'],
         ['Change', 'When needed, we lead the whole transformation so the property finds the right users and occupancy is maximised.'],
       ],
+      faq: [
+        ['Can a protected building change and keep its spirit?', 'Yes. At Haikko Manor a new lift was fitted into the most challenging spot in the lobby without compromising the building’s architecture, spirit or dignity.', 'haikon-kartano-spa'],
+        ['Does modern work fit in an old building?', 'It does. In the 1920s Maalaistentalo building, a traditional office of private rooms became a hybrid office where podcasts are recorded and videos produced. Office costs went down, and the value of the owner’s building went up.', 'viestimedia'],
+        ['Where does developing an emptying property begin?', 'With listening and calculating. For Tampereen Energia we modelled the spaces and costs, and produced marketing material for the spaces to be let.', 'tampereen-energia'],
+      ],
       description: 'Architecture, principal design and property development: turning under-used property into attractive, productive space. Kohina, Helsinki.',
     },
   },
 };
-type PillarText = { title: string; promise: string; text: string; subs: [string, string][]; process?: [string, string][]; description: string };
+/** lead: opening line or client quote (who). faq: decision-maker questions, each answered with one project (slug); also published as FAQPage JSON-LD. */
+type PillarText = { title: string; promise: string; text: string; lead: { text: string; who?: string }; faq: [string, string, string][]; subs: [string, string][]; process?: [string, string][]; description: string };
 
 /** kohina.eu closing line, addressed to decision-makers. */
 export const decisionLine = {

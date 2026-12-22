@@ -14,7 +14,7 @@ gallery:
   - src: ../../assets/projects/fortum-showroom/05.jpg
 fi:
   title: "Fortum Showroom"
-  headline: "Tervetuloa energian maailmaan!"
+  headline: "Valo, joka <em>vastaa liikkeeseesi</em>."
   kicker: "Liiketilat ja hospitality · Showroom"
   summary: "Fortumin pääkonttori sai uuden ulottuvuuden, kun strateginen suunnittelutoimisto Kohina astui kuvaan rakentamaan visiota näyttävästä ja immersiivisesta showroomista."
   before:
@@ -28,10 +28,11 @@ fi:
     - "Showroomissa käytettiin digitaalisia sisältöjä, vesiputousseinää erilaisia, näyttöseiniä, hologrammeja ja mahdollisuutta jakaa sisältöjä sosiaalisessa mediassa."
   result:
     - "Kohina vastasi suunnitteluprojektin johtamisesta, arkkitehtisuunnittelusta, erikoiskalusteista, sisustusarkkitehtuurista ja valotilataideteoksen konseptin ideoinnista. Palkittu teos toteutettiin yhdessä Lightning Design Collectiven kanssa, ja tulos oli häkellyttävä: tila, joka reagoi ihmisten liikkeeseen ja loi unohtumattoman kokemuksen."
+  insight: "Energiaa ei näe. Täällä sen läpi käveltiin."
   tags: ["Showroom", "Espoo", "2017"]
 en:
   title: "Fortum Showroom"
-  headline: "Welcome to the world of energy"
+  headline: "Light that <em>responds to your movement</em>."
   kicker: "Retail & Hospitality · Showroom"
   summary: "An immersive showroom at Fortum’s headquarters, linked to the company’s brand renewal, with a light art “transition tunnel” that reacts to people’s movement."
   before:
@@ -42,4 +43,5 @@ en:
     - "Kohina was responsible for managing the design project, architectural design, special furniture, interior architecture and the concept for the light artwork, which was made with Lightning Design Collective."
   result:
     - "Fortum gained a unique communication tool: not a slideshow, but a concrete tour of the company’s work. It is used for sales, marketing, stakeholder relations, internal communication and training."
+  insight: "You can’t see energy. Here, people walked through it."
   tags: ["Showroom", "Espoo", "2017"]

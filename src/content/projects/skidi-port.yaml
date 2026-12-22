@@ -16,7 +16,7 @@ gallery:
   - src: ../../assets/projects/skidi-port/06.jpg
 fi:
   title: "Skidi Port"
-  headline: "Merellinen lasten leikkipaikka Food Port ravintolamaailman läheisyydessä"
+  headline: "Vanhat myymäläelementit saivat uuden elämän <em>lasten satamassa</em>."
   kicker: "Liiketilat ja hospitality · Liiketilat"
   summary: "Redin Skidi Port on ainutlaatuinen lastenmaailma, joka on suunniteltu erityisesti Food Port ravintolamaailman perheille."
   before:
@@ -40,11 +40,12 @@ fi:
     - "Kohinan suunnittelema karuselli sekä palloseinä upotettuine kalusteineen tuovat tilaan kaivattua toiminnallisuutta ilman irrallisia leluja."
     - "Myös päätös hyödyntää vanhoja varastossa olleita myymäläelementtejä alakatossa ja sisääntuloporteissa osoittautui vaivan arvoiseksi. Ne tuovat tilaan paitsi kaivattua lämpöä ja kodikkuutta, myös ainutlaatuisen ja persoonallisen ilmeen."
     - "Leikkipaikalle annettiin nimeksi Skidi Port, merellisen sijainnin ja laajenevan Food Port ravintolamaailman inspiroimana. Nimi ja graafinen ilme satuhahmoineen ovat herättäneet ihastusta, tuoden paikkaan lähestyttävyyttä ja tukien kauppakeskuksen viestintää."
+  insight: "Aikuinen näkee vanhan myymäläelementin. Lapsi näkee portin satumaailmaan."
   roles: ["Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Projektinhallinta", "Palvelumuotoilu", "Graafinen suunnittelu", "Valaistussuunnittelu", "Vastuullisuusraportointi"]
   tags: ["Liiketilat", "Helsinki", "2023"]
 en:
   title: "Skidi Port"
-  headline: "A Maritime Children’s Playground near Food Port Restaurant World"
+  headline: "Old shop fittings found a new life in <em>a harbour for children</em>."
   kicker: "Retail & Hospitality · Retail"
   summary: "Skidi Port is a unique children’s world designed especially for families visiting the Food Port restaurant world."
   before:
@@ -68,5 +69,6 @@ en:
     - "The carousel designed by Kohina and the ball wall with embedded furniture brings much-needed activity to the space without loose toys."
     - "Also, the decision to utilize old retail elements in the lower ceiling and entrance gates proved worth the effort. They bring much-needed warmth and coziness to the space."
     - "The playground was named Skidi Port, inspired by the maritime location and the expanding Food Port restaurant world. The name and graphic look with fairy tale characters have aroused admiration, bringing approachability to the place and supporting the shopping center’s communication."
+  insight: "An adult sees an old shop fitting. A child sees a gate to a fairy tale."
   roles: ["Interior Architecture", "Concept", "Furniture Design", "Project Management", "Service Design", "Graphic Design I Lighting Design", "Sustainability Reporting"]
   tags: ["Retail", "Helsinki", "2023"]

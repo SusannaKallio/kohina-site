@@ -51,8 +51,8 @@ export const ui = {
     filterAll: 'Kaikki',
     index: 'Muita töitä',
     next: 'Seuraava tarina',
-    footer: { site: 'Sivusto', follow: 'Seuraa', also: 'Myös' },
-    cta: { title: 'Onko sinulla paikka, joka ansaitsee <em>uuden luvun</em>?', text: 'Kerro siitä meille. Aloitetaan kahvikupin ääressä.', button: 'Ota yhteyttä' },
+    footer: { site: 'Sivusto', follow: 'Seuraa', also: 'Myös', claim: 'Paikkoja, joihin haluat jäädä.' },
+    cta: { title: 'Onko sinulla paikka, joka ansaitsee <em>uuden luvun</em>?', text: 'Kerro siitä meille. Valmista suunnitelmaa ei tarvita, pelkkä aavistus riittää. Aloitetaan kahvikupin ääressä.', button: 'Ota yhteyttä' },
     photoCredit: 'Kuvat',
   },
   en: {
@@ -84,8 +84,8 @@ export const ui = {
     filterAll: 'All',
     index: 'More work',
     next: 'Next story',
-    footer: { site: 'Site', follow: 'Follow', also: 'Also' },
-    cta: { title: 'Do you have a place that deserves <em>a new chapter</em>?', text: 'Tell us about it. Let’s start over a cup of coffee.', button: 'Get in touch' },
+    footer: { site: 'Site', follow: 'Follow', also: 'Also', claim: 'Places you want to stay.' },
+    cta: { title: 'Do you have a place that deserves <em>a new chapter</em>?', text: 'Tell us about it. You don’t need a finished plan, a hunch is enough. Let’s start over a cup of coffee.', button: 'Get in touch' },
     photoCredit: 'Photos',
   },
 } as const;

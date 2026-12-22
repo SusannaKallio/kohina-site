@@ -4,17 +4,20 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Cta from '../components/Cta.astro';
-import { routes, t, type Lang, type Pillar } from '../i18n/ui';
+import { routes, projectUrl, t, type Lang, type Pillar } from '../i18n/ui';
 import { pillarContent, questions } from '../data/site';
+import { faqLd } from '../lib/seo';
 
 interface Props { lang: Lang; pillar: Pillar }
 const { lang, pillar } = Astro.props;
 const s = t(lang);
 const fi = lang === 'fi';
 const pc = pillarContent[pillar]; const x = pc[lang];
-const projects = (await getCollection('projects', (p) => p.data.published && p.data.pillars.includes(pillar))).sort((a, b) => a.data.order - b.data.order);
+const published = await getCollection('projects', (p) => p.data.published);
+const faq = x.faq.map(([q, a, slug]) => ({ q, a, p: published.find((p) => p.id === slug) }));
+const projects = published.filter((p) => p.data.pillars.includes(pillar)).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base lang={lang} title={s.nav[pillar]} description={x.description} alt={routes[pillar][fi ? 'en' : 'fi']} image={pc.image}>
+<Base lang={lang} title={s.nav[pillar]} description={x.description} alt={routes[pillar][fi ? 'en' : 'fi']} image={pc.image} jsonld={[faqLd(x.faq, lang)]}>
   <header class="g pagehead"><div class="w top">
     <div>
       <span class="kick">{fi ? 'Osaaminen' : 'Practice'}</span>
@@ -24,7 +27,12 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
     <Image src={pc.image} alt={pc.alt[lang]} widths={[500, 800, 1100]} sizes="(max-width:900px) 100vw, 40vw" loading="eager" />
   </div></header>
   <section class="g"><div class="w two">
-    <p class="dek">{x.text}</p>
+    <div>
+      {x.lead.who
+        ? <figure class="lead1"><blockquote>{fi ? `”${x.lead.text}”` : `“${x.lead.text}”`}</blockquote><figcaption>{x.lead.who}</figcaption></figure>
+        : <p class="lead1 big">{x.lead.text}</p>}
+      <p>{x.text}</p>
+    </div>
     <ul class="items">{x.subs.map(([h, d]) => <li><b>{h}</b><span>{d}</span></li>)}</ul>
   </div></section>
   {x.process && (
@@ -44,6 +52,10 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
       }) : <div class="grid">{projects.map((p) => <ProjectCard project={p} lang={lang} />)}</div>}
     </div></section>
   )}
+  <section class="g sec"><div class="w two faq">
+    <div><span class="kick">{fi ? 'Päättäjän kysymyksiä' : 'Questions from decision-makers'}</span><h2 class="h" set:html={fi ? 'Vastaus löytyy <em>talosta</em>.' : 'The answer is in <em>the building</em>.'} /></div>
+    <div>{faq.map(({ q, a, p }) => <div class="qa"><h3>{q}</h3><p>{a}</p>{p && <a class="more" href={projectUrl(lang, p.id)}>{p.data[lang].title}</a>}</div>)}</div>
+  </div></section>
   <section class="g sec stone"><div class="w two">
     <h2 class="h" set:html={fi ? 'Kun projekti alkaa, tärkein työ on <em>kuunnella</em>.' : 'When a project begins, the most important work is <em>listening</em>.'} />
     <div><ul class="qs">{questions[lang].map((q) => <li>{q}</li>)}</ul><a class="more" href={routes.approach[lang]}>{s.nav.approach}</a></div>
@@ -59,6 +71,16 @@ const projects = (await getCollection('projects', (p) => p.data.published && p.d
   .prom{font:italic var(--display-weight) clamp(24px,2.4vw,34px)/1.2 var(--font-display);margin-top:24px}
   .two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:start}
   @media(max-width:900px){.two{grid-template-columns:1fr}}
+  .lead1{margin:0 0 28px}
+  .lead1 blockquote,.big{font:italic var(--display-weight) clamp(28px,3.2vw,48px)/1.16 var(--font-display);color:var(--forest)}
+  .lead1 blockquote{margin:0}
+  .lead1 figcaption{margin-top:16px;font:400 12px var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;color:var(--muted)}
+  .lead1 + p{font-size:18px;line-height:1.7;max-width:60ch}
+  .faq{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+  .qa{border-top:1px solid var(--line);padding:24px 0 30px}
+  .qa h3{font-size:clamp(23px,2.1vw,31px);line-height:1.2;margin:0 0 12px}
+  .qa p{max-width:62ch;margin:0 0 12px}
+  @media(max-width:900px){.faq{grid-template-columns:1fr}}
   .items{list-style:none;padding:0;margin:0;font-size:17px}
   .items li{padding:14px 0;border-top:1px solid var(--line)}
   .items b{display:block;font:400 14px/1.3 var(--font-caps);letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}

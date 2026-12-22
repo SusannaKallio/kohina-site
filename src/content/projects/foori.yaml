@@ -15,7 +15,7 @@ gallery:
   - src: ../../assets/projects/foori/06.jpg
 fi:
   title: "Fööri"
-  headline: "Kolme erilaista sisustuskonseptia kiinteistömarkkinoinnin tueksi"
+  headline: "Kattopuutarhat, meri ja <em>kolme tapaa viihtyä</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Fööri tarjoaa kestävän kehityksen edelläkävijätason tiloja, joissa muuntojoustavuus ja kattopuutarhojen vehreys kohtaavat merellisen Keilaniemen maisemat."
   change:
@@ -31,10 +31,11 @@ fi:
     - "Föörille suunnitellut sisustuskonseptit vahvistavat kohteen houkuttelevuutta ja erottuvuutta kiinteistömarkkinoilla. Näyttävät 3D-mallinnukset tarjoavat selkeän visuaalisen tuen kiinteistömarkkinoinnille ja auttavat potentiaalisia vuokralaisia näkemään tilojen mahdollisuudet."
     - "Fööri tarjoaa käyttäjilleen inspiroivan, kestävän ympäristön, jossa vehreät kattopuutarhat ja vähäpäästöiset materiaalit tukevat sekä hyvinvointia että kestävää kehitystä."
     - "Tilojen joustavat ratkaisut vastaavat modernin työelämän tarpeisiin, parantaen käyttäjien tyytyväisyyttä ja sitoutumista. Näiden suunnitteluratkaisujen ansiosta Fööri on kilpailukykyinen ja pitkäikäinen työympäristö, jonka arvo säilyy tulevaisuudessakin."
+  insight: "Ennen kuin tila on valmis, siihen voi jo ihastua."
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2024"]
 en:
   title: "Fööri"
-  headline: "Three interior concepts to support property marketing"
+  headline: "Roof gardens, the sea and <em>three ways to feel at home</em>."
   kicker: "Workplaces · Headquarters and offices"
   summary: "Three interior concepts and 3D visualisations that strengthen Fööri’s identity and set it apart in the property market."
   before:
@@ -45,4 +46,5 @@ en:
   result:
     - "The concepts make Fööri more attractive and distinctive in the property market, and the 3D visualisations help potential tenants see what the spaces can be."
     - "Flexible solutions meet the needs of modern working life, making Fööri a competitive and long-lasting workplace that keeps its value."
+  insight: "You can fall for a space before it even exists."
   tags: ["Headquarters and offices", "Helsinki", "2024"]

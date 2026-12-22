@@ -15,7 +15,7 @@ gallery:
   - src: ../../assets/projects/ek-tyoskentelykahvila/05.jpg
 fi:
   title: "Elinkeinoelämän Keskusliitto"
-  headline: "Kotoisa työskentelykahvila"
+  headline: "Kahvila, joka on koko kerroksen <em>olohuone</em>."
   kicker: "Työympäristöt · Pääkonttorit ja toimistot"
   summary: "Elinkeinoelämän keskusliiton kahvila palvelee monipuolisesti tilojen kaikkia vuokralaisia."
   before:
@@ -25,11 +25,12 @@ fi:
     - "Erilaiset istuinryhmät tuovat monipuolisuutta tilaan, johon kokoontuu tilan eri vuokralaisia. Kahvila tarjoaa rennon ja viihtyisän ympäristön monipuolisiin tilaisuuksiin."
   result:
     - "Huolellisen layout- ja kiintokalustesuunnittelun ansiosta uudessa työskentelykahvilassa toteutuvat samanaikaisesti sekä yksityisyys että vuorovaikutus. Tila toimii joustavasti henkilökunnan olohuoneena, erilaisissa tilaisuuksissa sekä monipuolisena kohtaamis- ja kokoustamistilana."
+  insight: "Hyvässä olohuoneessa voi olla yhdessä. Ja silti rauhassa."
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri"]
   tags: ["Pääkonttorit ja toimistot", "Eteläranta", "2014"]
 en:
   title: "Confederation of Finnish Industries"
-  headline: "A homely working café"
+  headline: "A café that is <em>the living room</em> of the whole floor."
   kicker: "Workplaces · Headquarters and offices"
   summary: "The café of the Confederation of Finnish Industries serves all the tenants on the floor: coffee, meetings and contacts."
   before:
@@ -38,4 +39,5 @@ en:
     - "Different seating groups bring variety to a space where the different tenants gather. The café offers a relaxed setting for many kinds of events."
   result:
     - "Careful layout and fixed furniture design give the café both privacy and interaction. It works as the staff’s living room, for events and as a place to meet and hold meetings."
+  insight: "In a good living room you can be together. And still be left in peace."
   tags: ["Headquarters and offices", "Eteläranta", "2014"]
