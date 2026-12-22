@@ -32,7 +32,7 @@ fi:
     - "Vitriinit ja muut kahvilan tarjoilukalusteet suunniteltiin niin että tarjolla voi olla kausituotteita ja erilaisia tuotteita pienestä lounaasta välipalaan."
     - "Kaikki kahvilan kalusteet ja pinnat ovat helppoja ylläpitää, kestävät kulutusta ja soveltuvat ruokailuun. Tilassa akustiikalla ja valaistuksella iso merkitys, se on suunniteltu viihtyisäksi ja siellä puhuminen ja oleskeleminen on miellyttävää. Asiakaspaikkojen määrä on maksimoitu."
     - "Eri kokoisille ryhmille löytyy erikokoisia kalusteryhmiä ja kasvit luovat viihtyisää tunnelmaa."
-  insight: "Kampus on suuri. Kahvikupin ääressä se on juuri sopivan kokoinen."
+  insight: "Rento kahvila antoi laajalle kampukselle yhteisen paikan, jota yksi ihminen pystyy pyörittämään ravintolan rinnalla."
   roles: ["Pääsuunnittelu", "Arkkitehtisuunnittelu", "Sisustusarkkitehtuuri", "Akustiikkasuunnittelu", "Valaistussuunnittelu", "Konsepti", "Kiintokalustesuunnittelu", "Palvelumuotoilu", "Graafinen suunnittelu", "Projektinhallinta"]
   tags: ["Hospitality", "Suomi", "2022"]
 en:
@@ -52,6 +52,6 @@ en:
     - "Operationally, the aim was to perfectly optimize how one person can control both the cafe and the restaurant and utilize the restaurant’s kitchen in the pre-preparation of the cafe’s products."
     - "The showcases and other serving furniture of the cafe were designed in such a way that there are seasonal products and a variety of products from a small lunch to a snack."
     - "All the cafe’s furniture and surfaces are easy to maintain, durable and suitable for eating. Acoustics and lighting play a big role in the space, it’s designed to be comfortable and it’s nice to chat and hang out there. The number of customer places has been maximized. There are furniture groups of different sizes for groups of different sizes, and plants create a cozy atmosphere."
-  insight: "The campus is large. Over a cup of coffee, it is just the right size."
+  insight: "A relaxed café gave a sprawling campus a shared place that one person can run alongside the restaurant."
   roles: ["Principal Design", "Architecture", "Interior Architecture", "Acoustic Design", "Lighting Design", "Fixed Furniture design", "Concept Design", "Service Design", "Graphic Design", "Project Management"]
   tags: ["Hospitality", "Finland", "2022"]

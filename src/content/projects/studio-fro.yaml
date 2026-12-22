@@ -30,7 +30,7 @@ fi:
   nums:
     - { value: "50", label: "m² kivijalassa" }
     - { value: "2023", label: "valmistui" }
-  insight: "Tilan koko mitataan neliöissä. Sen tunnelma ei."
+  insight: "Kierrätetystä ja olemassa olevasta syntyi kukkakauppa, joka herätti koko brändin eloon."
   roles: ["Sisustussuunnittelu", "Palvelumuotoilu", "Kalustesuunnittelu", "Graafinen suunnittelu", "Projektinhallinta", "Kustannuslaskenta"]
   tags: ["Myymälä", "Brändi tilassa", "2023"]
 en:
@@ -48,6 +48,6 @@ en:
   nums:
     - { value: "50", label: "m² at street level" }
     - { value: "2023", label: "completed" }
-  insight: "A space is measured in square metres. Its mood is not."
+  insight: "From what was recycled and what was already there came a flower shop that brought the whole brand to life."
   roles: ["Interior design", "Service design", "Furniture design", "Graphic design", "Project management", "Cost calculation"]
   tags: ["Shop", "Brand in space", "2023"]

@@ -46,7 +46,7 @@ fi:
   quotes:
     - { text: "Työtilat ovat selkeä kilpailuetu rekrytoinneissa. Meillä on Helsingin viihtyisin toimisto sekä näköalojen, sisustuksen ja eri tyyppisten työtilojen puolesta.", who: "Chairman and co-founder, Ilmatar" }
     - { text: "Lopputulos on kyllä huikean hieno. Se on arvokas ja tyylikäs, mutta ei kuitenkaan liiaksi.", who: "Head of Sales and Marketing, Ilmatar" }
-  insight: "Tuulen voi tuntea, vaikka ikkunat ovat kiinni."
+  insight: "Akustiikka räätälöitiin ja kokoustekniikka piilotettiin, jotta 1830-luvun talo ja luonnonvalo saavat puhua."
   roles: ["Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Työympäristökehitys", "Projektinhallinta"]
   tags: ["Työympäristö", "Historiallinen rakennus", "2021"]
   recognition: ["Sisustusarkkitehtikilpailun voitto"]
@@ -71,7 +71,7 @@ en:
   quotes:
     - { text: "Our workspaces are a clear competitive advantage in recruitment. We have the most pleasant office in Helsinki, in terms of views, interiors and different types of workspaces.", who: "Chairman and co-founder, Ilmatar" }
     - { text: "The end result is truly stunning. It is dignified and stylish, but not overly so.", who: "Head of Sales and Marketing, Ilmatar" }
-  insight: "You can feel the wind here, even with the windows closed."
+  insight: "The acoustics were tailored and the meeting technology hidden, so that the 1830s house and its natural light can speak."
   roles: ["Architecture", "Interior architecture", "Concept", "Furniture design", "Workplace development", "Project management"]
   tags: ["Workplace", "Historic building", "2021"]
   recognition: ["Interior architecture competition, winning entry"]

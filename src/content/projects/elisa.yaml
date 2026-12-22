@@ -30,7 +30,7 @@ fi:
   quotes:
     - { text: "Henkilöstömme tyytyväisyys ja palaute tiloista kertovat, että olemme onnistuneet.", who: "Työympäristön kehittämispäällikkö, Elisa Oyj" }
     - { text: "Kohinan tiimin yhteistyö Elisan avainhenkilöiden, rakennuttajakonsultin, TATE-suunnittelijoiden sekä urakoitsijoiden kanssa toimi erinomaisesti.", who: "Jari Salo, toimitilajohtaja, Elisa" }
-  insight: "Arvot eivät elä seinätauluissa. Ne elävät siinä, miten talossa kohdataan."
+  insight: "Arvot kudottiin kerroksiin väreinä, materiaaleina ja tunnelmina, ja henkilöstön palaute kertoo, että siinä onnistuttiin."
   roles: ["Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Pasila", "2016"]
 en:
@@ -43,5 +43,5 @@ en:
   change:
     - "Together with Elisa, Kohina developed the Elisa Ideal Work (EIW) workplace concept with different zones. Its aim is to improve staff satisfaction and support processes, so that both productivity and customer satisfaction improve."
     - "The company’s values are woven into the floors through themes, supported by layouts, colours, materials and high-quality furniture. Each floor has its own atmosphere, so the spaces stay interesting for their users."
-  insight: "Values don’t live in framed posters. They live in the way people meet."
+  insight: "Values were woven into the floors as colours, materials and moods, and staff feedback shows that it worked."
   tags: ["Headquarters and offices", "Pasila", "2016"]

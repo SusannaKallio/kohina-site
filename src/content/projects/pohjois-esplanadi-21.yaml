@@ -34,7 +34,7 @@ fi:
     - { value: "2020", label: "valmistui" }
   quotes:
     - { text: "Lopputulos on viehättävä, sopii hyvin taloon. Vastaa toteutettunakin hyvin pitkälti fiiliskuvia ja suunnitelmia.", who: "Asset Manager" }
-  insight: "Talo on ollut kaikkea asunnoista elokuvateatteriin. Hyvä talo ehtii vielä moneen."
+  insight: "Engelin arkkitehtuuri nostettiin esiin portaissa ja sisäänkäynneissä, joissa vuokralainen kohtaa talon historian joka päivä."
   roles: ["Pääsuunnittelu", "Sisustusarkkitehtuuri", "Konsepti", "Projektinhallinta"]
   tags: ["Pääsuunnittelu", "Kiinteistökehitys", "2020"]
 en:
@@ -56,6 +56,6 @@ en:
     - { value: "2020", label: "completed" }
   quotes:
     - { text: "The result is charming and suits the building well. As built, it closely matches the mood boards and plans.", who: "Asset Manager" }
-  insight: "It has been everything from apartments to a cinema. A good building has many lives ahead."
+  insight: "Engel’s architecture was brought forward in the stairways and entrances, where tenants meet the building’s history every day."
   roles: ["Principal design", "Interior architecture", "Concept", "Project management"]
   tags: ["Principal design", "Property development", "2020"]

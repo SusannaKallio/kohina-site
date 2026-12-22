@@ -33,7 +33,7 @@ fi:
   result:
     - "Kiillon uusittujen toimistotilojen ja valopihan lähtökohtana olivat ihmiset, eivät tilat. Uusittu monitilatoimisto suunniteltiin it:n, markkinoinnin, rakennuttamisen, tilaustenhallinnan, hr:n ja johdon tarpeiden mukaisiksi. Jokainen tiimi pääsi kommentoimaan alustavia suunnitelmia ja antamaan palautetta siitä, miten tilat voisivat parhaiten toimia heille. Layoutin suunnittelussa kiinnitettiin erityistä huomiota väljyyteen ja yksiköiden sijoittamiseen."
     - "Toimistotilat on jaettu hiljaisempaan ja aktiivisempaan siipeen. Näistä löytyy kunkin tiimin työtilan lisäksi monipuolisia kohtaamis- ja työnteon paikkoja, joissa näkyvät Kiillon historia ja kotoisuus. Kohtaamispaikkana toimii Kiilto Café, jossa tehdas- ja laboratoriopuolten ihmiset voivat vaihtaa ajatuksia rennommassa ympäristössä. Rakennuksen labran ja toimiston yhdistää lisäksi valopiha, josta rakentui keidasmainen kokonaisuus. Viherkasvit, huolellisesti suunniteltu valaistus, puurimoitukset ja pehmeät tekstiilit tuovat tiloihin kodin tuntua."
-  insight: "Yli sata vuotta sitten kaikki alkoi pienestä tehtaasta. Perheen tuntu on yhä tallella."
+  insight: "Valopiha ja Kiilto Café tuovat tehtaan, laboratorion ja toimiston väen yhteen, kuten perheyritykseen kuuluu."
   roles: ["Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Lempäälä", "2021"]
 en:
@@ -54,6 +54,6 @@ en:
   result:
     - "The guiding principle behind Kiilto’s renovated office spaces and illuminated courtyard was centered around people, not just the spaces. The redesigned open-plan office was tailored to the needs of IT, marketing, project management, order management, HR, and management. Each team had the opportunity to provide input on preliminary plans and offer feedback on how the spaces could work best for them. The layout design placed special emphasis on spaciousness and the arrangement of units."
     - "The office spaces are divided into quieter and more active wings. In addition to each team’s workspace, these areas feature a variety of meeting and collaborative spots that reflect Kiilto’s history and coziness. The Kiilto Café serves as a meeting point, where people from the factory and laboratory areas can exchange ideas in a more relaxed environment. The illuminated courtyard seamlessly connects the laboratory and office sections of the building, creating an oasis-like ensemble. Green plants, thoughtfully designed lighting, wooden elements, and soft textiles contribute to a homely atmosphere in the spaces."
-  insight: "It all began in a small factory more than a century ago. It still feels like family."
+  insight: "The light court and Kiilto Café bring together people from the factory, the laboratory and the office, as befits a family company."
   roles: ["Principal Design", "Architecture", "Furniture Design", "Concept", "Project Management", "Interior Architecture", "Workspace Development"]
   tags: ["Headquarters and offices", "Lempäälä", "2021"]
