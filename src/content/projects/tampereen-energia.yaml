@@ -40,7 +40,7 @@ fi:
     - { value: "2023", label: "valmistui" }
   quotes:
     - { text: "Toimintatapojen muutos on ollut järisyttävä ja kiihtyvä!", who: "Jyri Parpola, tilaturvallisuusvastaava, Tampereen Energia" }
-  insight: "Uusi työtapa löysi kodin talon omasta historiasta, jossa vanhat kalusteetkin saivat uuden elämän."
+  insight: "Vanhat kalusteet saivat jäädä, ja talo sai uuden elämän."
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Pääsuunnittelu", "Sisustusarkkitehtuuri", "Työympäristökehitys", "Hiilijalanjäljen laskenta"]
   tags: ["Työympäristö", "Pääsuunnittelu", "2023"]
   recognition: ["RAKLI Workplace Awards 2026, finalisti"]
@@ -63,7 +63,7 @@ en:
     - { value: "2023", label: "completed" }
   quotes:
     - { text: "The change in our ways of working has been staggering, and it keeps accelerating!", who: "Jyri Parpola, Premises Security Officer, Tampereen Energia" }
-  insight: "A new way of working found its home in the building’s own history, where even the old furniture was given a new life."
+  insight: "The old furniture was allowed to stay, and the house was given a new life."
   roles: ["Architecture", "Furniture design", "Concept", "Project management", "Principal design", "Interior architecture", "Workplace development", "Carbon footprint calculation"]
   tags: ["Workplace", "Principal design", "2023"]
   recognition: ["RAKLI Workplace Awards 2026, finalist"]

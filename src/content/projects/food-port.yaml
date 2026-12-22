@@ -37,7 +37,7 @@ fi:
     - { value: "+4 %", label: "ravintolamyynti 2025" }
     - { value: "+20 %", label: "yli, ravintolamyynti 2026 edellisvuoden päälle" }
     - { value: "17,5", label: "kg CO2e/m²/a, arviointijakso 50 vuotta" }
-  insight: "Valoportit, aaltoileva katto ja sataman tarina herättivät tyhjän liiketilan, ja ravintolamyynti kasvoi yli 20 prosenttia vuonna 2026."
+  insight: "Hiljainen liiketila sai uuden elämän: ruoan tuoksun, puheensorinan ja valon, jossa ilta venyy."
   roles: ["Sisustusarkkitehtuuri", "Konsepti", "Opastesuunnittelu", "Food Port -logo", "Kalustesuunnittelu", "Palvelumuotoilu", "Graafinen suunnittelu", "Valaistussuunnittelu", "Projektinhallinta"]
   tags: ["Ravintolamaailma", "Brändi tilassa", "2023"]
   recognition: ["Vuoden kauppakeskusteko 2026, Suomen Kauppakeskusyhdistys"]
@@ -59,7 +59,7 @@ en:
     - { value: "+4 %", label: "restaurant sales 2025" }
     - { value: "+20 %", label: "and more, restaurant sales 2026 on top of the previous year" }
     - { value: "17.5", label: "kg CO2e/m²/a, 50-year assessment period" }
-  insight: "Gates of light, a wavy ceiling and the story of a harbour woke an empty retail space, and restaurant sales grew by more than 20 per cent in 2026."
+  insight: "A silent retail space was given a new life: the scent of food, the hum of voices and a light in which evenings grow longer."
   roles: ["Interior architecture", "Concept", "Wayfinding design", "Food Port logo", "Furniture design", "Service design", "Graphic design", "Lighting design", "Project management"]
   tags: ["Restaurant world", "Brand in space", "2023"]
   recognition: ["Shopping Centre Act of the Year 2026, Finnish Council of Shopping Centers"]

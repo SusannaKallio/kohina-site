@@ -36,7 +36,7 @@ fi:
     - { value: "2020", label: "valmistui" }
   quotes:
     - { text: "Ensivaikutelma kaikilla on, että wow, nää tilat on tosi mageet. Ajattomuutta, mutta silti niissä on jotain hienoa.", who: "Kehityshankkeen johtaja, Orion" }
-  insight: "Johdon kerros avattiin kaikille. Kun tilat jaetaan, tarve saneerata ja rakentaa uutta vähenee."
+  insight: "Johdon kerros avattiin kaikille. Kun talo saa uuden elämän, uutta tarvitsee rakentaa vähemmän."
   roles: ["Hankesuunnittelu", "Työympäristökehitys", "Pääsuunnittelu", "Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Projektinhallinta"]
   tags: ["Työympäristö", "Espoo", "2020"]
 en:
@@ -58,6 +58,6 @@ en:
     - { value: "2020", label: "completed" }
   quotes:
     - { text: "Everyone’s first impression is: wow, these spaces are really cool. Timeless, but there’s still something special about them.", who: "Development Project Director, Orion" }
-  insight: "The executive floor was opened to everyone. When space is shared, there is less need to renovate or build new."
+  insight: "The executive floor was opened to everyone. When a building gets a new life, less needs to be built."
   roles: ["Project planning", "Workplace development", "Principal design", "Architecture", "Interior architecture", "Concept", "Furniture design", "Project management"]
   tags: ["Workplace", "Espoo", "2020"]

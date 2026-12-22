@@ -32,7 +32,7 @@ fi:
   result:
     - "Projektissa päästiin testaamaan vastuullisia materiaaleja ja suunnitteluratkaisuja ketterällä tavalla materiaalitoimittajien kanssa yhdessä, sekä synnyttämään uutta kaupunkikulttuuria yhteistyössä paikallisten toimijoiden kanssa. Tila toimi käyntikorttina, tilan muodossa esitteenä, pilottina, kohtaamispaikkana ja tapahtumatilana."
     - "Suunnitteluprosessin helmiä olivat ennakkoluulottomat materiaalikokeilut ja tulevan ravintolamaailman kehittäminen yhdessä käyttäjien kanssa. Asiakas pääsi tilassa testaamaan ja kokeilemaan ennakkoon lopullisen tilan elementtejä ja tunnelmia. Tilataideteos markkinoi tulevaa, Kohinan kauppakeskus Rediin suunnittelemaa ravintolamaailmaa, joka avataan syksyllä 2023."
-  insight: "Kierrätettävistä materiaaleista tehty teos avasi tyhjän liiketilan ja antoi kokea tulevan ravintolamaailman ennakkoon."
+  insight: "Tyhjä liiketila heräsi eloon ja antoi koskettaa jotain, mitä ei vielä ollut."
   tags: ["Showroom", "Helsinki", "2022"]
 en:
   title: "Installation art “Experience, see, feel!”"
@@ -48,5 +48,5 @@ en:
   result:
     - "The project provided an opportunity to test sustainable materials and design solutions in an agile manner, collaborating closely with material suppliers, as well as fostering new urban culture in partnership with local stakeholders. The space served as a business card, in the form of a brochure, a pilot, a meeting place, and an event space."
     - "Highlights of the design process included bold material experiments and the development of the future restaurant scene in collaboration with users. Customers were able to test and experience elements and atmospheres of the final space in advance. The installation art piece marketed the upcoming restaurant world designed by Kohina for the Redi shopping center, which opened in the fall of 2023."
-  insight: "An installation made of recyclable materials opened up an empty shop and let people experience the coming restaurant world in advance."
+  insight: "An empty shop came to life and let you touch something that did not yet exist."
   tags: ["Showroom", "Helsinki", "2022"]

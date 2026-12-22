@@ -24,7 +24,7 @@ fi:
     - "Hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään, ja huoneisiin saatiin lisää kategorioita."
   nums:
     - { value: "2013", label: "valmistui" }
-  insight: "Tekniikka upotettiin osaksi taloa, ja suojeltu kartano palvelee tämän päivän vierasta omalla hengellään."
+  insight: "Hissi nousee, ja kartano on yhä kartano, johon haluaa jäädä yöksi."
   roles: ["Pääsuunnittelu", "Arkkitehtuuri"]
   tags: ["Hotelli", "Arkkitehtuuri", "Suojeltu"]
 en:
@@ -40,6 +40,6 @@ en:
     - "The hotel’s guest journey and functionality were brought up to date, with more room categories."
   nums:
     - { value: "2013", label: "completed" }
-  insight: "Technology was embedded into the building, and the protected manor serves today’s guests in its own spirit."
+  insight: "The lift rises, and the manor is still a manor where you want to stay the night."
   roles: ["Principal design", "Architecture"]
   tags: ["Hotel", "Architecture", "Protected"]

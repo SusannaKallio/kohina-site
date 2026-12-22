@@ -35,7 +35,7 @@ fi:
     - "Mediconsultin toimitilasuunnittelu alkoi sijainnin etsinnästä. Kohina loi tilaohjelman, joka perustui työympäristökehitystyökalujen avulla kehitettyyn työympäristösuunnitteluun. Tämän perusteella tutkittiin tilan tarvetta ja sopivaa sijaintia, ja varmistettiin, että tiloihin integroitiin kaikki tunnistetut tarpeet. Kohina huolehti myös peruslaatutasokuvauksesta, joka auttoi varmistamaan, että Mediconsult sai juuri sitä, mitä he halusivat."
     - "Lopputuloksena syntyneet tilat ovat vetovoimaisia ja kutsuvia. Valo tulvii sisään ikkunoista, ja merinäköala kruunaa kokonaisuuden. Tilat on suunniteltu erilaisiin tarpeisiin niin että ne palvelevat erilaisissa työtehtävissä. Ihmisillä ei ole syytä olla tulematta konttorille, sillä tilat tarjoavat kaiken tarvittavan. Työntekijät jotka olleet aiemmissa tiloissa ja sanovat että muutos on huomattava!"
     - "Kohina ja Mediconsultin yhteistyö on esimerkki siitä, kuinka suunnittelutoimisto voi ymmärtää asiakkaan tarpeet ja luoda tilat, jotka heijastavat asiakkaan arvoja ja kulttuuria."
-  insight: "Valo, merinäköala ja oma paikka sekä puheelle että keskittymiselle. Entiset tilat muistavat sanovat, että muutos on huomattava."
+  insight: "Tänne ei tulla, koska on pakko. Tänne jäädään, koska valo tulvii sisään ja meri näkyy."
   roles: ["Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Graafinen suunnittelu", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Helsinki", "2022"]
 en:
@@ -57,6 +57,6 @@ en:
     - "The resulting spaces are attractive and inviting. Light floods in from the windows and the sea view crowns the whole. The facilities are designed for different needs to serve different tasks. People have no reason not to come to the office, as the facilities offer everything they need. Employees who were in the previous premises and say that the change is significant!"
     - "The cooperation between Kohina and Mediconsult is an example of how a design office can understand the client’s needs and create spaces that reflect the client’s values ​​and culture."
     - "Are your current facilities a good fit for your needs? Do they promote well-being at work and reflect your organization’s identity? Are you considering a makeover to align your premises with your brand? Feel free to reach out to us and request a quote!"
-  insight: "Light, a sea view, and a place for both talking and focusing. Those who remember the old office say the change is remarkable."
+  insight: "People don’t come here because they have to. They stay because the light floods in and the sea is in view."
   roles: ["Architecture", "Furniture design", "Concept", "Project Management", "Graphic design", "Interior architecture", "Workspace development"]
   tags: ["Headquarters and offices", "Helsinki", "2022"]

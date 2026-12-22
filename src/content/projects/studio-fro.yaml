@@ -30,7 +30,7 @@ fi:
   nums:
     - { value: "50", label: "m² kivijalassa" }
     - { value: "2023", label: "valmistui" }
-  insight: "Kierrätetystä ja olemassa olevasta syntyi kukkakauppa, joka herätti koko brändin eloon."
+  insight: "Vanha ja kierrätetty sai uuden elämän paikassa, jossa mikään kaunis ei mene hukkaan."
   roles: ["Sisustussuunnittelu", "Palvelumuotoilu", "Kalustesuunnittelu", "Graafinen suunnittelu", "Projektinhallinta", "Kustannuslaskenta"]
   tags: ["Myymälä", "Brändi tilassa", "2023"]
 en:
@@ -48,6 +48,6 @@ en:
   nums:
     - { value: "50", label: "m² at street level" }
     - { value: "2023", label: "completed" }
-  insight: "From what was recycled and what was already there came a flower shop that brought the whole brand to life."
+  insight: "The old and the recycled were given a new life in a place where nothing beautiful goes to waste."
   roles: ["Interior design", "Service design", "Furniture design", "Graphic design", "Project management", "Cost calculation"]
   tags: ["Shop", "Brand in space", "2023"]
