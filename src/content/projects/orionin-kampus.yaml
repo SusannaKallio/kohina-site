@@ -36,7 +36,7 @@ fi:
     - { value: "2020", label: "valmistui" }
   quotes:
     - { text: "Ensivaikutelma kaikilla on, että wow, nää tilat on tosi mageet. Ajattomuutta, mutta silti niissä on jotain hienoa.", who: "Kehityshankkeen johtaja, Orion" }
-  insight: "Ennen ylin kerros oli johdon. Nyt siellä kokeilevat kaikki."
+  insight: "Johdon kerroksesta tuli yhteinen, ja talo sai elämän, jonka vuoksi uutta tarvitsee rakentaa vähemmän."
   roles: ["Hankesuunnittelu", "Työympäristökehitys", "Pääsuunnittelu", "Arkkitehtuuri", "Sisustusarkkitehtuuri", "Konsepti", "Kalustesuunnittelu", "Projektinhallinta"]
   tags: ["Työympäristö", "Espoo", "2020"]
 en:
@@ -58,6 +58,6 @@ en:
     - { value: "2020", label: "completed" }
   quotes:
     - { text: "Everyone’s first impression is: wow, these spaces are really cool. Timeless, but there’s still something special about them.", who: "Development Project Director, Orion" }
-  insight: "The top floor used to belong to the executives. Now everyone goes there to try something new."
+  insight: "The executive floor became shared, and the building gained a life that means less needs to be built."
   roles: ["Project planning", "Workplace development", "Principal design", "Architecture", "Interior architecture", "Concept", "Furniture design", "Project management"]
   tags: ["Workplace", "Espoo", "2020"]

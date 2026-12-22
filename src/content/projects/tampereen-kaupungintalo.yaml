@@ -44,7 +44,7 @@ fi:
   quotes:
     - { text: "Ennen piti pyytää lupaa päästä taloon, nyt toivotetaan lämpimästi tervetulleeksi.", who: "Johanna Ahlgren-Holappa, tietopalvelupäällikkö, Tampereen kaupunki" }
     - { text: "Yhteinen kerros yhdistää, tekee naamat tutuiksi ja mahdollistaa spontaanit kohtaamiset.", who: "Kaisa Tuomarla, Tampereen kaupunki" }
-  insight: "Talo säilyi. Ovet avautuivat."
+  insight: "Talo, johon ennen pyydettiin lupa, on nyt paikka, johon kaupunki kutsuu jäämään."
   roles: ["Työympäristön kehittäminen ja konseptisuunnittelu", "Käyttäjähankinnat", "Irtokalusteiden suunnittelu"]
   tags: ["Työympäristö", "Suojeltu rakennus", "2026"]
   recognition: ["RAKLI Workplace Awards 2026, pääsarjan finalisti"]
@@ -70,7 +70,7 @@ en:
   quotes:
     - { text: "You used to have to ask permission to enter the building. Now you are warmly welcomed.", who: "Johanna Ahlgren-Holappa, City of Tampere" }
     - { text: "A shared floor connects people, makes faces familiar and makes spontaneous encounters possible.", who: "Kaisa Tuomarla, City of Tampere" }
-  insight: "The building was preserved. The doors were opened."
+  insight: "A building people once needed permission to enter is now a place where the city invites them to stay."
   roles: ["Workplace development and concept design", "User procurement", "Loose furniture design"]
   tags: ["Workplace", "Protected building", "2026"]
   recognition: ["RAKLI Workplace Awards 2026, finalist, main category"]

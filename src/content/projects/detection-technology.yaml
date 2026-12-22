@@ -38,7 +38,7 @@ fi:
     - "Henkilökuntaa osallistettiin harkitusti koko projektin ajan, ja muutokselle annettiin aikaa, jotta palautetta voitiin kerätä harkiten eikä välittömästi uusien tilojen avautumisen jälkeen."
     - "Modulaarinen tilaratkaisu on muuntojoustava, mikä mahdollistaa tilojen helpon mukauttamisen muuttuviin tarpeisiin."
     - "Työympäristömuutos oli onnistunut, ja työympäristöjohtamisella saavutettiin paremmat oppimisolosuhteet, vahvempi vuorovaikutus, lisääntynyt läpinäkyvyys ja jatkuva palaute kollegoiden ja eri toimintojen välillä."
-  insight: "Omasta pöydästä voi luopua, kun saa tilalle koko talon."
+  insight: "Kun omasta pöydästä luovuttiin, tilalle saatiin yhteinen talo."
   roles: ["Työympäristökehitys I Arkkitehtisuunnittelu", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Vuokrauksen tuki"]
   tags: ["Pääkonttorit ja toimistot", "Oulu", "2024"]
 en:
@@ -54,5 +54,5 @@ en:
   result:
     - "Bringing all functions under one roof improved customer service and the employee experience. Feedback was gathered after people had had time to settle in, not straight after the move."
     - "The modular space is adaptable to changing needs. Workplace management brought better conditions for learning, stronger interaction and more transparency between colleagues and functions."
-  insight: "It is easier to give up your own desk when you get the whole building in return."
+  insight: "When private desks were given up, a shared house was gained."
   tags: ["Headquarters and offices", "Oulu", "2024"]

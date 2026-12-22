@@ -27,7 +27,7 @@ fi:
     - "Toimiston visuaalinen idea kuvastaa yhtiön skandinaavisia juuria. Mirka-tunnelma välittyy heti sisään astuttaessa. Aulasta luotiin kohtaamispaikka, joka on helppo tunnistaa Mirka-logon ansiosta heti hisseistä tultaessa. Maanläheisen ja aikaa kestävän kokonaisuuden tehosteväreinä käytettiin mustaa ja keltaista. Materiaaleissa korostuu puu, mikä on Mirkan yritysilmeelle tunnusomaista."
   quotes:
     - { text: "Täällä on rauha ja harmoninen värimaailma.", who: "Työntekijä, Mirka" }
-  insight: "Työkulttuuri ei muutu käskemällä. Se voi muuttua keittiön pöydän ääressä."
+  insight: "”Täällä on rauha”, sanoo työntekijä. Se on toimistolle suuri kiitos."
   roles: ["Pääsuunnittelu", "Arkkitehtuuri", "Kalustesuunnittelu", "Konsepti", "Projektinhallinta", "Sisustusarkkitehtuuri", "Työympäristökehitys"]
   tags: ["Pääkonttorit ja toimistot", "Vaasa", "2019"]
 en:
@@ -45,6 +45,6 @@ en:
     - "The visual idea of the office reflects Mirka’s Scandinavian roots. The Mirka-feel can be sensed immediately when entering the office. The lobby serves as a meeting place that can be easily recognized, thanks to the Mirka logo on the wall. Yellow and black were used as accent colors in the otherwise timeless and earthy whole. Customary to Mirka’s corporate identity, plenty of wood was used throughout the workplace."
   quotes:
     - { text: "There’s a calm feel and a harmonious color scheme.", who: "Employee, Mirka" }
-  insight: "You can’t order a culture to change. It can change around a kitchen table."
+  insight: "“There is peace here,” says an employee. For an office, that is high praise."
   roles: ["Principal design", "Architecture", "Furniture design", "Concept", "Project Management", "Interior architecture", "Workspace development"]
   tags: ["Headquarters and offices", "Vaasa", "2019"]

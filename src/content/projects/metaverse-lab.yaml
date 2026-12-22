@@ -39,7 +39,7 @@ fi:
   result:
     - "Metaverse Lab on erittäin houkutteleva ja vetovoimainen paikka, joka herättää uteliaisuutta ja kiinnostusta sekä asiakkaissa että sidosryhmissä. Lisäksi se tarjoaa sisäisen työntekijä- ja asiakaspolun, mikä edistää sekä sisäistä että ulkoista viestintää ja yhteistyötä."
     - "Metaverse Lab on sijoitettu luontevasti pääkonttorirakennuksen osaksi ja täydentää siten laajempaa kokonaisuutta. Sen optimaalinen sijainti ja sulautuminen ympäristöönsä tekevät siitä houkuttelevan kohteen niin sisäisille kuin ulkoisille sidosryhmille."
-  insight: "Virtuaalinenkin maailma tarvitsee oven, josta on hyvä astua sisään."
+  insight: "Virtuaalinen maailma alkaa kiinnostaa, kun sinne on hyvä astua sisään."
   roles: ["Arkkitehtuuri I Sisustusarkkitehtuuri I Konsepti I Kalustesuunnittelu", "Projektinhallinta", "Palvelumuotoilu I Graafinen suunnittelu I Valaistussuunnittelu"]
   tags: ["Showroom", "Pääkaupunkiseutu", "2023"]
 en:
@@ -65,6 +65,6 @@ en:
   result:
     - "Metaverse Lab is an extremely attractive and compelling destination, arousing curiosity and interest among both customers and stakeholders. Additionally, it provides an internal employee and customer journey, promoting both internal and external communication and collaboration."
     - "Strategically positioned as part of the headquarters building, Metaverse Lab seamlessly complements the broader context. Its optimal location and integration into the surroundings make it an appealing destination for both internal and external stakeholders."
-  insight: "Even a virtual world needs a door that feels good to walk through."
+  insight: "A virtual world becomes interesting when it feels good to step inside."
   roles: ["Architecture", "Interior Architecture", "Concept", "Furniture Design", "Project Management", "Service Design", "Graphic Design", "Lighting Design"]
   tags: ["Showroom", "Southern Finland", "2023"]
