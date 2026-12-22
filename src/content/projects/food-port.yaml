@@ -21,11 +21,11 @@ gallery:
   - src: ../../assets/projects/street-food/09.jpg
 fi:
   title: "REDIn Food Port"
-  headline: "Lähes tyhjä liiketila muuttui <em>Vuoden kauppakeskusteoksi</em>."
+  headline: "Pieniä ravintoloita oli vaikea löytää. Nyt <em>valoportit johtavat ruokasatamaan</em>."
   kicker: "Liiketilat ja hospitality · Ravintolat ja kahvilat"
-  summary: "Lähes tyhjillään ollut liiketila muuttui omaksi ravintolamaailmakseen, jonka myynti kasvaa."
+  summary: "Sekava joukko pieniä ravintoloita muuttui ruokakeitaaksi ja kohtaamispaikaksi, jonka myynti kasvaa."
   before:
-    - "Kauppakeskuksessa oli 3 770 neliötä lähes tyhjillään ollutta liiketilaa, vain muutama vuosi avaamisen jälkeen."
+    - "Kauppakeskuksen pienet ravintolat muodostivat sekavan kokonaisuuden, ja niitä oli vaikea löytää. Kauppakeskuksessa suunnistaminen oli koettu hankalaksi."
   change:
     - "Halusimme luoda paljon enemmän kuin ravintola-alueen: oman, tunnistettavan maailman, jossa arkkitehtuuri, sisustus, taide, valaistus, akustiikka ja äänimaisema muodostavat yhden kokemuksen."
     - "Suunnittelu lähti alueen historiasta ja merellisestä sijainnista: Redi viittaa satamaan tai ankkuripaikkaan. Sisääntuloista muotoiltiin valoportteja, ja aaltoileva alumiinikatto ohjaa kävijää ja yhdistää koko alueen. Valaistus vaihtelee vuorokauden mukaan. Paikallinen taide, tilaan integroitu äänimaailma ja yhtenäiset opasteet viimeistelevät kokonaisuuden."
@@ -37,17 +37,17 @@ fi:
     - { value: "+4 %", label: "ravintolamyynti 2025" }
     - { value: "+20 %", label: "yli, ravintolamyynti 2026 edellisvuoden päälle" }
     - { value: "17,5", label: "kg CO2e/m²/a, arviointijakso 50 vuotta" }
-  insight: "Tyhjä liiketila sai uuden elämän, jonka tunnistaa valosta, äänestä ja ruoan tuoksusta."
+  insight: "Ravintolat, joita oli vaikea löytää, ovat nyt yhteinen ruokasatama. Valo näyttää tien, ja äänimaailma kutsuu jäämään."
   roles: ["Sisustusarkkitehtuuri", "Konsepti", "Opastesuunnittelu", "Food Port -logo", "Kalustesuunnittelu", "Palvelumuotoilu", "Graafinen suunnittelu", "Valaistussuunnittelu", "Projektinhallinta"]
   tags: ["Ravintolamaailma", "Brändi tilassa", "2023"]
   recognition: ["Vuoden kauppakeskusteko 2026, Suomen Kauppakeskusyhdistys"]
 en:
   title: "REDI Food Port"
-  headline: "A near-empty retail space became <em>Shopping Centre Act of the Year</em>."
+  headline: "The small restaurants were hard to find. Now <em>gates of light lead to a food harbour</em>."
   kicker: "Retail & Hospitality · Restaurants and cafés"
-  summary: "A retail space that stood nearly empty became a restaurant world of its own, with growing sales."
+  summary: "A confusing cluster of small restaurants became a food oasis and a meeting place, with growing sales."
   before:
-    - "The shopping centre had 3,770 square metres of almost empty retail space, only a few years after it opened."
+    - "The shopping centre’s small restaurants formed a confusing whole and were hard to find. People had found it difficult to navigate the centre."
   change:
     - "We wanted to create much more than a food court: a world of its own, where architecture, interiors, art, lighting, acoustics and soundscape form one experience."
     - "The design started from the area’s history and maritime setting: “Redi” refers to a harbour or anchorage. The entrances became gates of light, and a wavy aluminium ceiling guides visitors and ties the whole area together. The lighting changes with the time of day. Local art, an integrated soundscape and unified signage complete the whole."
@@ -59,7 +59,7 @@ en:
     - { value: "+4 %", label: "restaurant sales 2025" }
     - { value: "+20 %", label: "and more, restaurant sales 2026 on top of the previous year" }
     - { value: "17.5", label: "kg CO2e/m²/a, 50-year assessment period" }
-  insight: "An empty retail space was given a new life, one you recognise by its light, its sound and the scent of food."
+  insight: "Restaurants that were hard to find now share one food harbour. Light shows the way, and the soundscape invites you to stay."
   roles: ["Interior architecture", "Concept", "Wayfinding design", "Food Port logo", "Furniture design", "Service design", "Graphic design", "Lighting design", "Project management"]
   tags: ["Restaurant world", "Brand in space", "2023"]
   recognition: ["Shopping Centre Act of the Year 2026, Finnish Council of Shopping Centers"]

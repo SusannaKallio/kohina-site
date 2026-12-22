@@ -72,7 +72,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     fi: {
       title: 'Liiketilat ja <em>hospitality</em>',
       promise: 'Tilat, joihin asiakkaat haluavat palata, ja jotka vauhdittavat liiketoimintaa.',
-      lead: { text: 'Sisääntulo on valoportti. Aaltoileva katto ohjaa eteenpäin, ja valo vaihtuu vuorokauden mukaan. Lähes tyhjästä liiketilasta tuli oma maailmansa.' },
+      lead: { text: 'Sisääntulo on valoportti. Aaltoileva katto ohjaa eteenpäin, ja valo vaihtuu vuorokauden mukaan. Vaikeasti löydettävistä ravintoloista tuli yhteinen ruokasatama.' },
       text: 'REDIn Food Port on yksi esimerkki. Suunnittelemme tiloja, jotka toimivat kaupallisesti ja teknisesti ja erottuvat kilpailijoista. Huomioimme asiakasvirrat, myymäläratkaisut ja tilan tehokkuuden. Olemme saaneet erityistä kiitosta akustiikka- ja valaistussuunnittelustamme, jotka luovat tunnelman ja parantavat asiakaskokemusta.',
       subs: [
         ['Liiketilat ja myymälät', 'Myyntiä tukevat ja erottuvat konseptit.'],
@@ -80,7 +80,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Hospitality: hotellit ja ravintolat', 'Elämyksellisiä ja toimivia tiloja, joihin asiakkaat palaavat.'],
       ],
       faq: [
-        ['Voiko lähes tyhjä liiketila herätä eloon?', 'Voi. REDIn Food Portissa lähes tyhjästä 3 770 neliön liiketilasta tuli oma ravintolamaailmansa. Ravintolamyynti kasvoi 4 % vuonna 2025 ja yli 20 % vuonna 2026.', 'food-port'],
+        ['Voiko sekavasta ravintola-alueesta tulla kohtaamispaikka?', 'Voi. REDIn Food Portissa pienistä, vaikeasti löydettävistä ravintoloista tuli 3 770 neliön ruokasatama, johon valoportit johdattavat. Ravintolamyynti kasvoi 4 % vuonna 2025 ja yli 20 % vuonna 2026.', 'food-port'],
         ['Miten brändistä tulee tila?', 'Etsimällä yksi asia, joka jää mieleen. Studio Frön 50 neliön kivijalassa se on kukkapilvi, joka muuttuu sesongin mukaan.', 'studio-fro'],
         ['Mistä ravintolan suunnittelu alkaa?', 'Asiakkaan reitistä. Elisan henkilöstöravintolassa määrittelimme sen yhdessä ravintolaa pyörittävän Sodexon kanssa ennen kuin linjastot, kassat ja kalusteet löysivät paikkansa.', 'elisa-henkilostoravintola'],
         ['Pysyykö hanke budjetissa?', 'Annetaan asiakkaan vastata: ”Lisäksi pysyttiin budjetissa, jopa hieman alitettiin se.” Näin sanoi Elisa Business Studion Head of Solutions Showroom.', 'business-studio'],
@@ -90,7 +90,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
     en: {
       title: 'Retail & <em>Hospitality</em>',
       promise: 'Spaces customers want to return to, and that accelerate business.',
-      lead: { text: 'The entrance is a gate of light. A wavy ceiling leads you on, and the lighting changes with the time of day. A place that stood almost empty is now a world of its own.' },
+      lead: { text: 'The entrance is a gate of light. A wavy ceiling leads you on, and the lighting changes with the time of day. Restaurants that were hard to find now share one food harbour.' },
       text: 'REDI Food Port is one example. We design spaces that work commercially and technically and stand out from the competition. We take customer flows, retail solutions and space efficiency into account. Our acoustic and lighting design has received special praise for creating atmosphere and improving the customer experience.',
       subs: [
         ['Retail and shops', 'Distinctive concepts that support sales.'],
@@ -98,7 +98,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Hospitality: hotels and restaurants', 'Experiential, functional spaces that guests return to.'],
       ],
       faq: [
-        ['Can a nearly empty retail space come alive?', 'Yes. At REDI Food Port, 3,770 square metres of almost empty retail space became a restaurant world of its own. Restaurant sales grew by 4 % in 2025 and by more than 20 % in 2026.', 'food-port'],
+        ['Can a confusing restaurant area become a meeting place?', 'Yes. At REDI Food Port, small restaurants that were hard to find became a food harbour of 3,770 square metres, with gates of light leading the way. Restaurant sales grew by 4 % in 2025 and by more than 20 % in 2026.', 'food-port'],
         ['How does a brand become a space?', 'By finding the one thing people remember. In Studio Frö’s 50 square metres at street level, it is a cloud of flowers that changes with the season.', 'studio-fro'],
         ['Where does restaurant design begin?', 'With the customer’s journey. For Elisa’s staff restaurant we defined it together with Sodexo, who run the restaurant, before the serving lines, tills and furniture found their places.', 'elisa-henkilostoravintola'],
         ['Will the project stay on budget?', 'Let the client answer: “Additionally, the budget was adhered to, even slightly undercut!” That is how the Head of Solutions Showroom at Elisa Business Studio put it.', 'business-studio'],
@@ -125,7 +125,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Muutos', 'Tarvittaessa johdamme koko muutosprosessin, jotta kiinteistö löytää oikeat käyttäjät ja käyttöaste maksimoidaan.'],
       ],
       faq: [
-        ['Voiko suojeltua taloa muuttaa niin, että sen henki säilyy?', 'Voi. Haikon Kartanossa uusi hissi sovitettiin aulan haastavimpaan kohtaan niin, ettei rakennuksen arkkitehtuuri, henki tai arvokkuus kärsinyt.', 'haikon-kartano-spa'],
+        ['Voiko suojeltua taloa muuttaa niin, että sen henki säilyy?', 'Voi. Haikon Kartanon mittavassa remontissa huonejaot muuttuivat, tekniikka parani ja aulaan sovitettiin uusi hissi. Rakennuksen arkkitehtuuri, henki ja arvokkuus säilyivät.', 'haikon-kartano-spa'],
         ['Sopiiko vanhaan taloon nykyaikainen työ?', 'Sopii. 1920-luvulla rakennetussa Maalaistentalossa huonetoimistosta tuli hybriditoimisto, jossa äänitetään podcasteja ja kuvataan videoita. Toimitilakuluissa säästettiin, ja omistajan talon arvo nousi.', 'viestimedia'],
         ['Mistä tyhjenevän kiinteistön kehittäminen alkaa?', 'Kuuntelemisesta ja laskemisesta. Tampereen Energialle mallinsimme tilat ja kustannukset ja teimme ulosvuokrattaville tiloille markkinointimateriaalin.', 'tampereen-energia'],
       ],
@@ -147,7 +147,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
         ['Change', 'When needed, we lead the whole transformation so the property finds the right users and occupancy is maximised.'],
       ],
       faq: [
-        ['Can a protected building change and keep its spirit?', 'Yes. At Haikko Manor a new lift was fitted into the most challenging spot in the lobby without compromising the building’s architecture, spirit or dignity.', 'haikon-kartano-spa'],
+        ['Can a protected building change and keep its spirit?', 'Yes. In the major renovation of Haikko Manor, room layouts changed, building services were improved and a new lift was fitted into the lobby. The building’s architecture, spirit and dignity remained.', 'haikon-kartano-spa'],
         ['Does modern work fit in an old building?', 'It does. In the 1920s Maalaistentalo building, a traditional office of private rooms became a hybrid office where podcasts are recorded and videos produced. Office costs went down, and the value of the owner’s building went up.', 'viestimedia'],
         ['Where does developing an emptying property begin?', 'With listening and calculating. For Tampereen Energia we modelled the spaces and costs, and produced marketing material for the spaces to be let.', 'tampereen-energia'],
       ],

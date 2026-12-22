@@ -13,15 +13,15 @@ gallery:
 homeCard: ../../assets/projects/haikko.jpg
 fi:
   title: "Haikon Kartano & Spa"
-  headline: "Uusi hissi suojeltuun kartanoon, <em>talon arvokkuus</em> säilyi."
+  headline: "Suojeltu kartano uudistui huoneita ja tekniikkaa myöten. <em>Sen henki säilyi.</em>"
   kicker: "Liiketilat ja hospitality · Hotellit"
-  summary: "Rakennushistoriallisesti arvokkaan hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään."
+  summary: "Mittava remontti uudisti suojellun hotellin huonejaot, aulan ja tekniikan ja toi palvelupolun tähän päivään."
   before:
-    - "Rakennussuojelun alainen hotellirakennus kaipasi uudistusta: aulatilojen ja toimintojen uudelleenjärjestelyä, uuden henkilöhissin, uusia huonetyyppejä ja paremmin toimivan ilmastoinnin."
+    - "Rakennushistoriallisesti arvokas, suojeltu hotellirakennus kaipasi mittavaa remonttia. Huoneita haluttiin uudistaa ja saada niitä erityyppisiä, ilmastoinnin piti toimia paremmin, ja aula toimintoineen oli järjestettävä uudelleen. Taloon tarvittiin myös henkilöhissi."
   change:
-    - "Hissi sovitettiin aulan haastavimpaan kohtaan niin, ettei rakennuksen arkkitehtuuri, henki tai arvokkuus kärsinyt. Huonejaot mietittiin uudelleen, ja tekniset ratkaisut upotettiin osaksi kokonaisuutta."
+    - "Huonejaot suunniteltiin uudelleen ja huoneet remontoitiin. Ilmastointia ja muuta tekniikkaa parannettiin, ja tekniset ratkaisut upotettiin osaksi kokonaisuutta. Uusi hissi sovitettiin aulan haastavaan kohtaan. Rakennuksen arkkitehtuuri, henki ja arvokkuus säilyivät."
   result:
-    - "Hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään, ja huoneisiin saatiin lisää kategorioita."
+    - "Hotellin palvelupolku ja toiminnallisuus tuotiin tähän päivään. Huoneisiin saatiin lisää kategorioita, ja ne toimivat aiempaa paremmin."
   nums:
     - { value: "2013", label: "valmistui" }
   insight: "Paras muutos suojellussa talossa on se, joka antaa kartanon yhä olla kartano."
@@ -29,15 +29,15 @@ fi:
   tags: ["Hotelli", "Arkkitehtuuri", "Suojeltu"]
 en:
   title: "Haikko Manor & Spa"
-  headline: "A new lift in a protected manor, <em>its dignity intact</em>."
+  headline: "A protected manor renewed, from its rooms to its building services. <em>Its spirit remained.</em>"
   kicker: "Retail & Hospitality · Hotels"
-  summary: "The guest journey and functionality of a historically valuable hotel were brought up to date."
+  summary: "A major renovation renewed the room layouts, lobby and building services of a protected hotel and brought the guest journey up to date."
   before:
-    - "The protected hotel building needed renewal: a reorganised lobby and functions, a new passenger lift, new room types and better ventilation."
+    - "The historically valuable, protected hotel building needed a major renovation. The rooms were to be renewed and offered in different types, the ventilation had to work better, and the lobby and its functions needed reorganising. The building also needed a passenger lift."
   change:
-    - "The lift was fitted into the most challenging spot in the lobby without compromising the building’s architecture, spirit or dignity. Room layouts were rethought, and technical systems were integrated into the whole."
+    - "The room layouts were redesigned and the rooms renovated. Ventilation and other building services were improved, and the technical solutions were integrated into the whole. A new lift was fitted into a challenging spot in the lobby. The building’s architecture, spirit and dignity remained."
   result:
-    - "The hotel’s guest journey and functionality were brought up to date, with more room categories."
+    - "The hotel’s guest journey and functionality were brought up to date. There are more room categories, and the rooms work better than before."
   nums:
     - { value: "2013", label: "completed" }
   insight: "The best change in a protected building is the one that lets the manor still be a manor."
