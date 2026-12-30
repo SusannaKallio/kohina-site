@@ -11,7 +11,7 @@ const s = t(lang);
 const fi = lang === 'fi';
 const projects = (await getCollection('projects', (p) => p.data.published)).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base lang={lang} title={s.nav.work} alt={routes.work[fi ? 'en' : 'fi']}
+<Base lang={lang} title={s.nav.work} seoTitle={fi ? 'Referenssit: toimistot, liiketilat, ravintolat ja hotellit' : 'Work: offices, retail, restaurants and hotels'} alt={routes.work[fi ? 'en' : 'fi']}
   description={fi ? 'Kohinan työt: työympäristöt, liiketilat, showroomit, hotellit ja historiallisten rakennusten uusi elämä. Jokainen referenssi on tarina muutoksesta.' : 'Kohina’s work: workplaces, shops, showrooms, hotels and new life for historic buildings. Every reference is a story of change.'}>
   <header class="g pagehead"><div class="w">
     <span class="kick">{fi ? 'Valittuja töitä' : 'Selected work'}</span>

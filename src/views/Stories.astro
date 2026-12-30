@@ -11,7 +11,7 @@ const fi = lang === 'fi';
 const stories = (await getCollection('stories', (x) => x.data.lang === lang)).sort((a, b) => +b.data.date - +a.data.date);
 const fmt = new Intl.DateTimeFormat(fi ? 'fi-FI' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
-<Base lang={lang} title={s.nav.stories} alt={routes.stories[fi ? 'en' : 'fi']}
+<Base lang={lang} title={s.nav.stories} noindex={stories.length === 0} alt={routes.stories[fi ? 'en' : 'fi']}
   description={fi ? 'Kohinan tarinat: näkökulmia työympäristöihin, kaupallisiin tiloihin ja rakennusten uuteen elämään.' : 'Kohina stories: perspectives on workplaces, commercial spaces and new life for buildings.'}>
   <header class="g pagehead"><div class="w">
     <span class="kick">{fi ? 'Tarinat' : 'Journal'}</span>

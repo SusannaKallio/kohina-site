@@ -4,7 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import { pillars, projectUrl, routes, t, type Lang } from '../i18n/ui';
-import { projectLd } from '../lib/seo';
+import { projectLd, projectSeoTitle } from '../lib/seo';
 
 interface Props { lang: Lang; project: CollectionEntry<'projects'> }
 const { lang, project } = Astro.props;
@@ -28,7 +28,7 @@ const crumbs = {
     { '@type': 'ListItem', position: 3, name: c.title, item: url },
   ],
 };
-const ld = projectLd({ url, name: c.title, description: c.summary, image: new URL(og.src, Astro.site).href, year: d.year, place: d.place[lang], lang });
+const ld = projectLd({ url, name: c.title, description: c.summary, image: new URL(og.src, Astro.site).href, year: d.year, place: d.place[lang], lang, roles: c.roles, awards: c.recognition });
 
 const chapters = [
   { n: '1.0', label: s.chapters[0], body: c.before },
@@ -64,7 +64,7 @@ for (let k = 0; k < rest.length; k++) {
   else { rows.push({ kind: 'tall', side: ti++ % 2 === 0 ? 'r' : 'l', items: [x] }); }
 }
 ---
-<Base lang={lang} title={c.title} description={c.summary} alt={projectUrl(other, project.id)} image={d.wide ?? d.cover} jsonld={[ld, crumbs]} type="article">
+<Base lang={lang} title={c.title} seoTitle={projectSeoTitle(project.id, c.title, d.fi.kicker, lang)} description={c.summary} alt={projectUrl(other, project.id)} image={d.wide ?? d.cover} jsonld={[ld, crumbs]} type="article">
   <article>
     <div class="hero">
       <Image src={hero} alt={heroAlt} widths={[900, 1600, 2400]} sizes="100vw" loading="eager" fetchpriority="high" style={heroFocus ? `object-position:${heroFocus}` : undefined} />

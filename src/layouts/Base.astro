@@ -6,12 +6,16 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { brand } from '../brand.config';
 import { t, type Lang } from '../i18n/ui';
-import { organizationLd } from '../lib/seo';
+import { organizationLd, websiteLd } from '../lib/seo';
 import defaultOg from '../assets/projects/energia_ulko.jpg';
 
 interface Props {
   lang: Lang;
   title: string;
+  /** Longer <title> for search results, with the words people search for. Falls back to `title`. */
+  seoTitle?: string;
+  /** Keep a page out of search engines even on the live site (e.g. an empty listing). */
+  noindex?: boolean;
   description: string;
   /** Address of the same page in the other language. */
   alt: string;
@@ -19,7 +23,7 @@ interface Props {
   jsonld?: object[];
   type?: 'website' | 'article';
 }
-const { lang, title, description, alt, image = defaultOg, jsonld = [], type = 'website' } = Astro.props;
+const { lang, title, seoTitle, noindex = false, description, alt, image = defaultOg, jsonld = [], type = 'website' } = Astro.props;
 const s = t(lang);
 const site = Astro.site!;
 const canonical = new URL(Astro.url.pathname, site).href;
@@ -30,8 +34,8 @@ const og = await getImage({ src: image, width: 1200, height: 630, fit: 'cover', 
 const ogUrl = new URL(og.src, site).href;
 // The site is indexed only when PUBLIC_LIVE=true is set in the production build.
 const live = import.meta.env.PUBLIC_LIVE === 'true';
-const fullTitle = title === brand.name ? `${brand.name} · Architecture · Interiors · Transformation` : `${title} · ${brand.name}`;
-const ld = [organizationLd(lang), ...jsonld];
+const fullTitle = title === brand.name ? `${brand.name} · ${seoTitle}` : `${seoTitle ?? title} · ${brand.name}`;
+const ld = [organizationLd(lang), websiteLd(lang), ...jsonld];
 ---
 <!DOCTYPE html>
 <html lang={s.htmlLang}>
@@ -40,7 +44,7 @@ const ld = [organizationLd(lang), ...jsonld];
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
-  {!live && <meta name="robots" content="noindex, nofollow" />}
+  {(!live || noindex) && <meta name="robots" content="noindex, nofollow" />}
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang="fi" href={fiUrl} />
   <link rel="alternate" hreflang="en" href={enUrl} />

@@ -10,7 +10,7 @@ const s = t(lang);
 const fi = lang === 'fi';
 const tel = brand.phone.replace(/\s/g, '');
 ---
-<Base lang={lang} title={s.nav.contact} alt={routes.contact[fi ? 'en' : 'fi']}
+<Base lang={lang} title={s.nav.contact} seoTitle={fi ? 'Yhteystiedot, Helsinki' : 'Contact, Helsinki'} alt={routes.contact[fi ? 'en' : 'fi']}
   description={fi ? `Ota yhteyttä Kohinaan: ${brand.founder.name}, ${brand.email}, ${brand.phone}. ${brand.address.street}, ${brand.address.city}.` : `Contact Kohina: ${brand.founder.name}, ${brand.email}, ${brand.phone}. ${brand.address.street}, ${brand.address.city}, Finland.`}>
   <header class="g pagehead"><div class="w hero">
     <div>
@@ -37,6 +37,18 @@ const tel = brand.phone.replace(/\s/g, '');
       <h2>{s.footer.follow}</h2>
       <a href={brand.social.linkedin} rel="noopener">LinkedIn</a>
       <a href={brand.social.instagram} rel="noopener">Instagram</a>
+    </div>
+    <div>
+      <h2>{fi ? 'Media ja PR' : 'Media and PR'}</h2>
+      <a href={`mailto:${brand.pressEmail}`}>{brand.pressEmail}</a>
+    </div>
+    <div>
+      <h2>{fi ? 'Töihin Kohinaan' : 'Work with us'}</h2>
+      <span>{fi ? 'Arvostamme laadukasta tekemistä, sinnikästä asennetta ja suunnittelijan ammattitaitoa. Jos arvomme ja tekemisemme resonoivat, ota yhteyttä.' : 'We value high-quality work, a persistent attitude and a designer’s professional skill. If our values and work resonate with you, get in touch.'}</span>
+    </div>
+    <div>
+      <h2>{fi ? 'Laskutus' : 'Invoicing'}</h2>
+      <span>{fi ? 'Y-tunnus' : 'Business ID'} {brand.businessId}<br />{fi ? 'Verkkolaskuosoite' : 'E-invoice address'} {brand.invoicing.address}<br />{fi ? 'Välittäjä' : 'Operator'} {brand.invoicing.operator}</span>
     </div>
   </div></section>
 </Base>

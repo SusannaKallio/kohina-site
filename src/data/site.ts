@@ -16,7 +16,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
       title: '<em>Työ</em>ympäristöt',
       promise: 'Työpaikkoja, joissa on ilo työskennellä.',
       lead: { text: 'Täällä on nyt niin hyvä työskennellä, etten halua koskaan jäädä eläkkeelle.', who: 'Mammografiatilan työntekijä, Docrates' },
-      text: 'Näin puhutaan sairaalasta, joka voitti RAKLI Workplace Awardsin vuonna 2024. Hyvä työympäristö lisää tuottavuutta, yhteistyötä ja hyvinvointia, ja sen huomaa siitä, mitä ihmiset siitä sanovat. Olemme työympäristökehityksen pioneereja: työtä lähes kahden vuosikymmenen ajan muun muassa Fortumille, Elisalle ja KONEelle.',
+      text: 'Näin puhutaan sairaalasta, joka voitti RAKLI Workplace Awardsin vuonna 2024. Hyvä työympäristö lisää tuottavuutta, yhteistyötä ja hyvinvointia, ja sen huomaa siitä, mitä ihmiset siitä sanovat. Olemme työympäristökehityksen pioneereja: työtä lähes kahden vuosikymmenen ajan muun muassa Fortumille, Elisalle ja KONEelle. Työmme on saanut tunnustusta myös Great Place to Work -kilpailussa.',
       subs: [
         ['Pääkonttorit ja toimistot', 'Tilat, jotka ovat selkeä kilpailuetu myös rekrytoinnissa.'],
         ['Työympäristökehitys', 'Nykytilan analyysi, tarpeet ja tavoitteet, hybridityön pelisäännöt ja muutoksen johtaminen.'],
@@ -39,7 +39,7 @@ export const pillarContent: Record<Pillar, { image: ImageMetadata; alt: Record<L
       title: '<em>Work</em>places',
       promise: 'Workplaces where it is a joy to work.',
       lead: { text: 'It’s so good to work here now that I never want to retire.', who: 'Mammography staff member, Docrates' },
-      text: 'That is how people talk about a hospital that won the RAKLI Workplace Awards in 2024. A good workplace increases productivity, collaboration and wellbeing, and you can tell by what people say about it. We are pioneers in workplace development, with almost two decades of work for clients including Fortum, Elisa and KONE.',
+      text: 'That is how people talk about a hospital that won the RAKLI Workplace Awards in 2024. A good workplace increases productivity, collaboration and wellbeing, and you can tell by what people say about it. We are pioneers in workplace development, with almost two decades of work for clients including Fortum, Elisa and KONE. Our work has also been recognised in the Great Place to Work competition.',
       subs: [
         ['Headquarters and offices', 'Spaces that are a clear competitive advantage, in recruitment too.'],
         ['Workplace development', 'Current-state analysis, needs and goals, hybrid work ground rules and change management.'],

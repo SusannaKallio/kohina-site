@@ -73,7 +73,7 @@ const copy = fi
       trusted: 'Clients include',
     };
 ---
-<Base lang={lang} title={copy.title} description={copy.description} alt={routes.home[fi ? 'en' : 'fi']}>
+<Base lang={lang} title={copy.title} seoTitle={fi ? 'Arkkitehti- ja sisustusarkkitehtitoimisto, Helsinki' : 'Architecture and interior design studio, Helsinki'} description={copy.description} alt={routes.home[fi ? 'en' : 'fi']}>
   <section class="cover">
     {slides.map((sl, i) => (
       <img class:list={['slide', { on: i === 0 }]} src={sl.img.src} srcset={sl.img.srcSet.attribute} sizes="100vw" alt={sl.alt} style={`object-position:${sl.focus}`} data-cap={sl.cap} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
