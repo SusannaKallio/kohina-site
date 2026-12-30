@@ -23,8 +23,22 @@ const fourD = fi
       ['RE-Design', 'Develop sustainable solutions', 'We choose environmentally friendly materials and calculate CO₂ emissions transparently, creating spaces that are both functional and ecologically responsible.'],
       ['RE-Deliver', 'Verify and evaluate the result', 'We make sure the plans are carried out and the sustainability goals are met. A final sustainability report confirms the results.'],
     ];
+// Source: kohina.eu/vastuullisuus. Kohina's own climate targets, memberships and commitments.
+const own = fi
+  ? [
+      ['Oma jalanjälki', '12,2 tCO₂e vuonna 2023', 'Olemme laskeneet oman hiilijalanjälkemme (Scope 1 ja 2) Suomen kauppakamarin ilmasto-ohjelmassa.'],
+      ['Tavoite', 'Hiilineutraali 2030', 'Puolitamme päästömme vuoteen 2027 mennessä ja olemme hiilineutraaleja vuoteen 2030 mennessä.'],
+      ['Jäsenyys', 'Green Building Council Finland', 'Olemme kehittäneet alan muiden toimijoiden kanssa arviointiohjeita ja raportointipohjia, jotka täydentävät perinteisiä sertifiointijärjestelmiä.'],
+      ['Sitoumus', 'Ilmasto ja luonto', 'Kuulumme Helsingin kaupungin kiertotalousklusteriin ja olemme allekirjoittaneet arkkitehtien ilmaston ja luonnon monimuotoisuuden julistuksen.'],
+    ]
+  : [
+      ['Our footprint', '12.2 tCO₂e in 2023', 'We have calculated our own carbon footprint (Scope 1 and 2) in the Finnish Chamber of Commerce’s climate programme.'],
+      ['Target', 'Carbon neutral by 2030', 'We will halve our emissions by 2027 and be carbon neutral by 2030.'],
+      ['Membership', 'Green Building Council Finland', 'Together with others in the field, we have developed assessment guidelines and reporting templates that complement traditional certification systems.'],
+      ['Commitment', 'Climate and nature', 'We belong to the City of Helsinki’s circular economy cluster and have signed the architects’ declaration on climate and biodiversity.'],
+    ];
 ---
-<Base lang={lang} title={s.nav.approach} alt={routes.approach[fi ? 'en' : 'fi']}
+<Base lang={lang} title={s.nav.approach} seoTitle={fi ? 'Toimintatapa ja vastuullisuus' : 'Approach and sustainability'} alt={routes.approach[fi ? 'en' : 'fi']}
   description={fi ? 'Näin Kohina työskentelee: kuuntelu ja kirkastaminen, koko hanke samalla tiimillä, ja vastuullisuus mitattuna 4D-prosessilla ja hiilijalanjäljen laskennalla.' : 'How Kohina works: listening and clarifying, one team for the whole project, and sustainability measured with a 4D process and carbon footprint calculation.'}>
   <header class="g pagehead"><div class="w">
     <span class="kick">{fi ? 'Toimintatapa' : 'Approach'}</span>
@@ -44,13 +58,14 @@ const fourD = fi
       <a href={routes[k][lang]}><h3 set:html={x.title} /><p class="pr">{x.promise}</p><ul>{x.subs.map(([h]) => <li>{h}</li>)}</ul><span class="more">{s.nav[k]}</span></a>
     ); })}</div>
   </div></section>
-  <section class="g sec stone"><div class="w">
+  <section class="g sec stone" id={fi ? 'vastuullisuus' : 'sustainability'}><div class="w">
     <div class="head"><div><span class="kick">{fi ? 'Vastuullisuus' : 'Sustainability'}</span><h2 set:html={fi ? 'Vastuullisuus <em>mitattuna</em>' : 'Sustainability, <em>measured</em>'} /></div></div>
     <div class="four">{fourD.map(([k, h, x]) => <div><b>{k}</b><h3>{h}</h3><p>{x}</p></div>)}</div>
     <div class="two co2">
       <p>{fi ? 'Laskemme projektin hiilijalanjäljen ympäristöministeriön rakennuksen vähähiilisyyden arviointimenetelmällä ja FIGBC:n tilasuunnittelun hiilijalanjäljen arviointiohjeilla. Se tekee päätöksistä datalähtöisiä ja kustannustehokkaita.' : 'We calculate each project’s carbon footprint using the Finnish Ministry of the Environment’s low-carbon assessment method for buildings and FIGBC’s guidelines for interior design. It makes decisions data-driven and cost-effective.'}</p>
-      <p>{fi ? 'Kohina on sitoutunut hiilineutraaliuteen omassa toiminnassaan vuoteen 2030 mennessä.' : 'Kohina is committed to carbon neutrality in its own operations by 2030.'}</p>
+      <p>{fi ? 'Esimerkiksi Tampereen Energian tilamuutoksessa suurimmat päästölähteet olivat erityiskiintokalusteet (36 %), sähköosat (30 %), lattiapinnat (18 %) ja vakiokiintokalusteet (14 %). Kun jakauma on näkyvissä, päästöjä voidaan vähentää siellä, missä se vaikuttaa eniten.' : 'In the Tampereen Energia renovation, for example, the largest sources of emissions were special fixed furniture (36%), electrical components (30%), flooring (18%) and standard fixed furniture (14%). Once the breakdown is visible, emissions can be cut where it matters most.'}</p>
     </div>
+    <div class="four own">{own.map(([k, h, x]) => <div><b>{k}</b><h3>{h}</h3><p>{x}</p></div>)}</div>
   </div></section>
   <Cta lang={lang} />
 </Base>
@@ -76,5 +91,6 @@ const fourD = fi
   .four b{font:400 12px var(--font-caps);letter-spacing:var(--caps-tracking);color:var(--accent)}
   .four h3{font-size:26px;margin:10px 0}
   .four p{font-size:15px;color:var(--muted)}
+  .own{margin-top:clamp(36px,5vw,64px)}
   .co2{margin-top:clamp(36px,5vw,64px)}
 </style>

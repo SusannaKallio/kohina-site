@@ -1,0 +1,3 @@
+# The test address never belongs in search results, also after kohina.eu is live.
+https://kohina-site.susanna-1b9.workers.dev/*
+  X-Robots-Tag: noindex

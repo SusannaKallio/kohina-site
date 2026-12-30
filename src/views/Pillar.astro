@@ -6,7 +6,7 @@ import ProjectCard from '../components/ProjectCard.astro';
 import Cta from '../components/Cta.astro';
 import { routes, projectUrl, t, type Lang, type Pillar } from '../i18n/ui';
 import { pillarContent, questions } from '../data/site';
-import { faqLd } from '../lib/seo';
+import { faqLd, pillarSeoTitle } from '../lib/seo';
 
 interface Props { lang: Lang; pillar: Pillar }
 const { lang, pillar } = Astro.props;
@@ -17,7 +17,7 @@ const published = await getCollection('projects', (p) => p.data.published);
 const faq = x.faq.map(([q, a, slug]) => ({ q, a, p: published.find((p) => p.id === slug) }));
 const projects = published.filter((p) => p.data.pillars.includes(pillar)).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base lang={lang} title={s.nav[pillar]} description={x.description} alt={routes[pillar][fi ? 'en' : 'fi']} image={pc.image} jsonld={[faqLd(x.faq, lang)]}>
+<Base lang={lang} title={s.nav[pillar]} seoTitle={pillarSeoTitle[pillar][lang]} description={x.description} alt={routes[pillar][fi ? 'en' : 'fi']} image={pc.image} jsonld={[faqLd(x.faq, lang)]}>
   <header class="g pagehead"><div class="w top">
     <div>
       <span class="kick">{fi ? 'Osaaminen' : 'Practice'}</span>

@@ -26,6 +26,9 @@ export const brand = {
     country: 'FI',
   },
   email: 'susanna@kohina.eu',
+  pressEmail: 'markkinointi@kohina.eu',
+  /** Invoicing details, as published on the old kohina.eu contact page. */
+  invoicing: { address: '003720870740', operator: 'Maventa' },
   phone: '+358 50 343 7075',
   social: {
     linkedin: 'https://www.linkedin.com/company/kohina-oy/',

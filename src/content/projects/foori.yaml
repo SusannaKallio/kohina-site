@@ -1,7 +1,7 @@
 # Lähde: kohina.eu/projekti/foori
 order: 21
 year: "2024"
-place: { fi: "Keilaniemi, Helsinki", en: "Keilaniemi, Helsinki" }
+place: { fi: "Keilaniemi, Espoo", en: "Keilaniemi, Espoo" }
 pillars: [workplaces]
 cover: ../../assets/projects/foori_kortti.jpg
 coverAlt: { fi: "Fööri, vihreät sohvat ja merinäkymä", en: "Fööri, green sofas and a sea view" }
@@ -32,7 +32,7 @@ fi:
     - "Fööri tarjoaa käyttäjilleen inspiroivan, kestävän ympäristön, jossa vehreät kattopuutarhat ja vähäpäästöiset materiaalit tukevat sekä hyvinvointia että kestävää kehitystä."
     - "Tilojen joustavat ratkaisut vastaavat modernin työelämän tarpeisiin, parantaen käyttäjien tyytyväisyyttä ja sitoutumista. Näiden suunnitteluratkaisujen ansiosta Fööri on kilpailukykyinen ja pitkäikäinen työympäristö, jonka arvo säilyy tulevaisuudessakin."
   insight: "Paikka, johon voi kuvitella jäävänsä jo ennen kuin on muuttanut."
-  tags: ["Pääkonttorit ja toimistot", "Helsinki", "2024"]
+  tags: ["Pääkonttorit ja toimistot", "Espoo", "2024"]
 en:
   title: "Fööri"
   headline: "Roof gardens, the sea and <em>three ways to feel at home</em>."
@@ -47,4 +47,4 @@ en:
     - "The concepts make Fööri more attractive and distinctive in the property market, and the 3D visualisations help potential tenants see what the spaces can be."
     - "Flexible solutions meet the needs of modern working life, making Fööri a competitive and long-lasting workplace that keeps its value."
   insight: "A place where you can imagine staying before you have even moved in."
-  tags: ["Headquarters and offices", "Helsinki", "2024"]
+  tags: ["Headquarters and offices", "Espoo", "2024"]
