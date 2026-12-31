@@ -1,7 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import photo from '../assets/projects/destia/08.jpg';
+import photo from '../assets/projects/tampereen-energia/02.jpg';
+import share from '../assets/projects/tampereen-energia/01.jpg';
 import { brand } from '../brand.config';
 import { projectUrl, routes } from '../i18n/ui';
 import { faqLd } from '../lib/seo';
@@ -44,7 +45,7 @@ const tips = [
   ['Valitse ammattitaitoinen kumppani', 'Kysy, miten kumppani mittaa tuloksen, ei vain miltä tila näyttää.'],
 ];
 ---
-<Base lang="fi" title="Montako työpistettä tarvitsemme?" seoTitle="Montako työpistettä tarvitsemme? Laskuri ja opas" alt={routes.workplaces.en} noAlternate image={photo}
+<Base lang="fi" title="Montako työpistettä tarvitsemme?" seoTitle="Montako työpistettä tarvitsemme? Laskuri ja opas" alt={routes.workplaces.en} noAlternate image={share}
   description="Laske suuntaa antava työpisteiden määrä hybriditoimistoon ja lataa Kohinan opas: viisi vinkkiä työympäristön muutokseen ja valmiit työpohjat." jsonld={[faqLd(faq, 'fi')]}>
   <header class="g pagehead"><div class="w">
     <span class="kick">Laskuri ja opas</span>
@@ -86,7 +87,7 @@ const tips = [
   </div></section>
 
   <section class="g sec"><div class="w two">
-    <div class="ph"><Image src={photo} alt="Destian pääkonttorin työpisteitä ja puhelintila Triplassa" widths={[600, 1000, 1600]} sizes="(max-width:900px) 100vw, 45vw" /></div>
+    <figure class="ph"><Image src={photo} alt="Tampereen Energian työympäristö: matalat nojatuolit, verhoilla rajattu tila ja korkeat ikkunat" widths={[600, 1000, 1600]} sizes="(max-width:900px) 100vw, 45vw" /><figcaption class="fine">Kohde: Tampereen Energia</figcaption></figure>
     <div>
       <span class="kick">Hyvä tietää</span>
       {faq.map(([q, a]) => <div class="qa"><h3>{q}</h3><p>{a}</p></div>)}
@@ -198,6 +199,8 @@ const tips = [
   .fine a,.dl a{border-bottom:1px solid currentColor}
   .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,100px);align-items:start}
   .two h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:22px}
+  .ph{margin:0}
+  .ph figcaption{margin-top:10px}
   .ph :global(img){width:100%;aspect-ratio:4/5;object-fit:cover}
   .qa{border-top:1px solid var(--line);padding:20px 0 8px}
   .qa h3,.tips h3{font-size:clamp(22px,1.9vw,28px);line-height:1.15;margin-bottom:10px}
