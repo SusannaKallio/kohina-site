@@ -1,0 +1,226 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import photo from '../assets/projects/destia/08.jpg';
+import { brand } from '../brand.config';
+import { projectUrl, routes } from '../i18n/ui';
+import { faqLd } from '../lib/seo';
+import { deskEstimate } from '../lib/desks';
+
+const live = import.meta.env.PUBLIC_LIVE === 'true';
+const { endpoint } = brand.leads;
+const showForm = endpoint !== '' || !live;
+
+// Example values only. They are not benchmarks, and the page says so.
+const groups = [
+  { key: 'focus', name: 'Keskittyjät', text: 'Pitkiä jaksoja rauhallista, itsenäistä työtä.', people: 40, peak: 60 },
+  { key: 'team', name: 'Yhdessä tekijät', text: 'Päivä kuluu tiimin kanssa ja palavereissa.', people: 40, peak: 60 },
+  { key: 'mobile', name: 'Liikkujat', text: 'Asiakkailla, työmailla tai muissa toimipisteissä.', people: 20, peak: 30 },
+  { key: 'site', name: 'Paikkaan sidotut', text: 'Työ vaatii toimiston laitteita, tiloja tai asiakkaita.', people: 20, peak: 90 },
+];
+const start = deskEstimate(groups);
+const caveat = 'Arvio on hyvin alustava. Todellinen mitoitustarve varmistetaan asiantuntijalausunnolla ja erityistarvehaastatteluilla ennen päätöksiä.';
+const quotes = [
+  ['Toimintatapojen muutos on ollut järisyttävä ja kiihtyvä!', 'Jyri Parpola, tilaturvallisuusvastaava, Tampereen Energia', 'tampereen-energia'],
+  ['Täällä on nyt niin hyvä työskennellä, etten halua koskaan jäädä eläkkeelle.', 'Mammografiatilan työntekijä, Docrates', 'docrates'],
+  ['Työtilat ovat selkeä kilpailuetu rekrytoinneissa.', 'Chairman and co-founder, Ilmatar', 'ilmatar'],
+];
+const profile: Record<string, string> = {
+  focus: 'Vilkkaimpana päivänä paikalla on eniten keskittyjiä. Varmista ensin rauha: hiljainen alue, puhelintilat ja hyvä akustiikka.',
+  team: 'Vilkkaimpana päivänä paikalla on eniten yhdessä tekijöitä. Osa heidän päivästään kuluu muualla kuin työpisteellä, joten projektitilat ja pienet neuvottelutilat ovat yhtä tärkeitä kuin pöydät.',
+  mobile: 'Vilkkaimpana päivänä paikalla on eniten liikkujia. He tarvitsevat helposti löytyvän paikan lyhyeen käyntiin, säilytystilaa ja paikan tavata muita.',
+  site: 'Vilkkaimpana päivänä paikalla on eniten paikkaan sidottuja. Heidän työpisteensä kannattaa suunnitella ensin, koska he eivät voi valita etäpäivää.',
+};
+const faq: [string, string, string][] = [
+  ['Miten työpisteiden määrä lasketaan?', 'Laskuri kertoo vilkkaimman päivän ihmismäärän 1,25:llä, jotta vapaan paikan löytää myös ruuhkassa. Tulos jaetaan tiloihin: 50 % työpisteitä, 15 % verkkoneuvottelu- ja puhelintyöpisteitä, 15 % pistäytymistiloja ja 20 % neuvottelutiloja. Luvut ovat Senaatti-kiinteistöjen mitoitusohjeesta (18.12.2024), joka on tehty valtion yhteisiin toimistoihin.', ''],
+  ['Miksi keskiarvo ei riitä?', 'Koska kukaan ei tule töihin keskimääräisenä päivänä. Valtion toimistoissa käyttöaste oli Senaatti-kiinteistöjen mittauksissa 2022–2023 keskimäärin 28 %, mutta yhdessä kohteessa tiistaisin paikalla oli jopa 42 % ja perjantaisin keskimäärin vain 13 % henkilöstöstä.', ''],
+  ['Kuinka tarkka laskuri on?', 'Se on hyvin alustava. Tulos on yhtä hyvä kuin arvio, jonka syötät. Todellinen mitoitustarve varmistetaan asiantuntijalausunnolla ja erityistarvehaastatteluilla, joissa selviävät esimerkiksi laitteet, turvallisuus, esteettömyys ja luottamuksellinen työ.', ''],
+];
+const tips = [
+  ['Osallista ja sitouta', 'Kysy ihmisiltä, mitä he tulevat toimistolle tekemään. Kerro myös keskeneräisistä asioista.'],
+  ['Päivitä toimitilastrategia', 'Vertaa vaihtoehtoja ennen kuin etsit uusia tiloja: jäädäkö, pienentääkö vai muuttaako.'],
+  ['Tue pysyvää muutosta', 'Anna esihenkilöille aikaa ja välineet. Muutos jatkuu muuttopäivän jälkeen.'],
+  ['Luo selkeyttä pelisäännöillä', 'Sopikaa yhdessä muutama sääntö, jonka jokainen muistaa.'],
+  ['Valitse ammattitaitoinen kumppani', 'Kysy, miten kumppani mittaa tuloksen, ei vain miltä tila näyttää.'],
+];
+---
+<Base lang="fi" title="Montako työpistettä tarvitsemme?" seoTitle="Montako työpistettä tarvitsemme? Laskuri ja opas" alt={routes.workplaces.en} noAlternate image={photo}
+  description="Laske suuntaa antava työpisteiden määrä hybriditoimistoon ja lataa Kohinan opas: viisi vinkkiä työympäristön muutokseen ja valmiit työpohjat." jsonld={[faqLd(faq, 'fi')]}>
+  <header class="g pagehead"><div class="w">
+    <span class="kick">Laskuri ja opas</span>
+    <h1>Montako työpistettä <em>oikeasti</em> tarvitsemme?</h1>
+    <p class="lead">Laske vilkkain päivä, älä koko henkilöstöä. Jaa ihmiset työtapojen mukaan ja arvioi, kuinka moni on paikalla silloin, kun toimistolla on eniten väkeä.</p>
+  </div></header>
+
+  <section class="g" aria-labelledby="calc"><div class="w calc" id="calculator">
+    <form class="in" autocomplete="off">
+      <h2 id="calc">Keitä teillä työskentelee?</h2>
+      <p class="meta">Luvut ovat esimerkkejä. Vaihda tilalle omasi. Arvio tehdään ryhmistä, ei yksittäisistä ihmisistä.</p>
+      {groups.map((g) => (
+        <fieldset data-group={g.key}>
+          <legend>{g.name}</legend>
+          <p>{g.text}</p>
+          <div class="pair">
+            <label>Henkilöitä<input type="number" name="people" min="0" max="20000" inputmode="numeric" value={g.people} /></label>
+            <label><span>Paikalla vilkkaimpana päivänä <output>{g.peak} %</output></span><input type="range" name="peak" min="0" max="100" step="5" value={g.peak} /></label>
+          </div>
+        </fieldset>
+      ))}
+    </form>
+    <div class="out" aria-live="polite">
+      <span class="kick">Hyvin alustava arvio</span>
+      <p class="big"><b data-desks>{start.desks}</b> työpistettä</p>
+      <dl>
+        <div><dt>Henkilöstö yhteensä</dt><dd data-staff>{start.staff}</dd></div>
+        <div><dt>Paikalla vilkkaimpana päivänä</dt><dd data-present>{start.present}</dd></div>
+        <div><dt>Työpisteitä yleiseen työhön</dt><dd data-desk>{start.desk}</dd></div>
+        <div><dt>Verkkoneuvottelu- ja puhelintyöpisteitä</dt><dd data-online>{start.online}</dd></div>
+        <div><dt>Lisäksi pistäytymistiloja</dt><dd data-dropin>{start.dropin}</dd></div>
+        <div><dt>Lisäksi istumapaikkoja neuvottelutiloissa</dt><dd data-seats>{start.seats}</dd></div>
+        <div><dt>Vertailu: Kohinan hybridimitoitus, 40–60 % henkilöstöstä</dt><dd data-compare>{start.compare}</dd></div>
+      </dl>
+      <p data-profile>{profile.focus}</p>
+      <p class="cav">{caveat}</p>
+      <a class="more" href="#opas">Lataa opas ja työpohjat</a>
+    </div>
+  </div></section>
+
+  <section class="g sec"><div class="w two">
+    <div class="ph"><Image src={photo} alt="Destian pääkonttorin työpisteitä ja puhelintila Triplassa" widths={[600, 1000, 1600]} sizes="(max-width:900px) 100vw, 45vw" /></div>
+    <div>
+      <span class="kick">Hyvä tietää</span>
+      {faq.map(([q, a]) => <div class="qa"><h3>{q}</h3><p>{a}</p></div>)}
+      <p class="fine">Lähteet: <a href="https://www.senaatti.fi/app/uploads/2023/06/Senaatin-kayttoastemittaukset-valtion-toimitiloissa-31052023.pdf" rel="noopener">Senaatti-kiinteistöt, käyttöastemittaukset 31.5.2023</a>. Yhteisten työympäristöjen tilamitoitusperiaatteet ja -ohje 18.12.2024. Kohina, hybriditoimiston tilaohjelma 5/2023.</p>
+    </div>
+  </div></section>
+
+  <section class="g sec stone"><div class="w">
+    <div class="head"><h2>Viisi vinkkiä <em>muutokseen</em></h2></div>
+    <ol class="tips">{tips.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol>
+  </div></section>
+
+  <section class="g sec forest"><div class="w">
+    <div class="two">
+      <figure class="big-q"><blockquote>”Lähden mielelläni konttorille silloinkin, kun ei olisi <em>pakko</em>.”</blockquote><figcaption>Palaute uudesta Tampereen kaupungintalosta</figcaption></figure>
+      <div class="stat"><b>86 %</b><p>505 vastaajasta tulee Tampereen kaupungintaloon töihin vähintään yhtä usein kuin ennen. <a href={projectUrl('fi', 'tampereen-kaupungintalo')}>Lue tarina</a></p></div>
+    </div>
+    <div class="qs">{quotes.map(([q, who, slug]) => <figure><blockquote>”{q}”</blockquote><figcaption><a href={projectUrl('fi', slug)}>{who}</a></figcaption></figure>)}</div>
+  </div></section>
+
+  <section class="g sec" id="opas"><div class="w two">
+    <div>
+      <span class="kick">Lataa opas</span>
+      <h2>Laskurista <em>päätökseen</em></h2>
+      <p class="lead dl">Opas kertoo, miten toimistosta tulee paikka, johon halutaan tulla. Mukana ovat viisi vinkkiä, asiakkaidemme kokemuksia ja pohjat, joilla pääset alkuun jo tällä viikolla.</p>
+    </div>
+    {showForm ? (
+      <form class="lead-form" action={endpoint || undefined} method="post" data-preview={endpoint ? undefined : ''}>
+        {!endpoint && <p class="note">Esikatselu: lomake ei vielä lähetä eikä tallenna tietoja.</p>}
+        <label>Nimi *<input name="name" required autocomplete="name" /></label>
+        <label>Yritys *<input name="company" required autocomplete="organization" /></label>
+        <label>Rooli yrityksessä<input name="role" autocomplete="organization-title" /></label>
+        <label>Sähköposti *<input type="email" name="email" required autocomplete="email" /></label>
+        <label>Puhelin<input type="tel" name="phone" autocomplete="tel" /></label>
+        <input type="hidden" name="estimate" value="" />
+        <label class="check"><input type="checkbox" name="newsletter" value="yes" /><span>Haluan Kohinan uutiskirjeen ja markkinointiviestejä sähköpostiini. Voin perua suostumuksen milloin tahansa.</span></label>
+        <p class="fine">Laskurin tulos liitetään lomakkeeseen. Voimme soittaa sinulle työympäristöasioissa, ja voit kieltää yhteydenotot milloin tahansa. <a href={routes.privacy.fi}>Tietosuojaseloste</a></p>
+        <button type="submit">Lataa opas</button>
+        <p class="done" role="status" hidden><span></span> <a class="more" href={brand.guidePdf} target="_blank">Avaa opas (PDF)</a></p>
+      </form>
+    ) : (
+      <p class="lead dl">Pyydä opas: <a href={`mailto:${brand.email}`}>{brand.email}</a></p>
+    )}
+  </div></section>
+</Base>
+
+<script id="profiles" type="application/json" is:inline set:html={JSON.stringify(profile)} />
+<script>
+  import { deskEstimate } from '../lib/desks';
+  const calc = document.querySelector<HTMLElement>('#calculator')!;
+  const profiles = JSON.parse(document.querySelector('#profiles')!.textContent!);
+  const set = (k: string, v: string) => { calc.querySelector(`[data-${k}]`)!.textContent = v; };
+  const estimate = document.querySelector<HTMLInputElement>('[name=estimate]');
+  const val = (el: Element, n: string) => {
+    const i = el.querySelector<HTMLInputElement>(`[name=${n}]`)!;
+    return Math.min(Number(i.max), Math.max(0, Math.round(Number(i.value) || 0)));
+  };
+  function update() {
+    calc.querySelectorAll<HTMLInputElement>('input[type=range]').forEach((r) => { r.closest('label')!.querySelector('output')!.textContent = `${r.value} %`; });
+    const rows = [...calc.querySelectorAll<HTMLElement>('[data-group]')].map((f) => ({ key: f.dataset.group!, people: val(f, 'people'), peak: val(f, 'peak') }));
+    const r = deskEstimate(rows);
+    for (const k of ['desks', 'staff', 'present', 'desk', 'online', 'dropin', 'seats', 'compare'] as const) set(k, String(r[k]));
+    const top = rows.reduce((a, b) => (b.people * b.peak > a.people * a.peak ? b : a));
+    set('profile', r.present ? profiles[top.key] : 'Lisää henkilöiden määrät, niin saat arvion.');
+    if (estimate) estimate.value = `${r.desks} työpistettä, ${r.staff} henkilöä, ${r.present} paikalla vilkkaimpana päivänä`;
+  }
+  calc.addEventListener('input', update);
+  calc.addEventListener('submit', (e) => e.preventDefault());
+  update();
+
+  const form = document.querySelector<HTMLFormElement>('.lead-form');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const done = form.querySelector<HTMLElement>('.done')!;
+    const link = done.querySelector('a')!;
+    const btn = form.querySelector('button')!;
+    let ok = true;
+    if (form.dataset.preview === undefined) {
+      btn.disabled = true;
+      ok = await fetch(form.action, { method: 'POST', body: new FormData(form) }).then((r) => r.ok, () => false);
+      btn.disabled = false;
+    }
+    done.querySelector('span')!.textContent = !ok ? 'Lähetys ei onnistunut. Yritä hetken päästä uudelleen.' : form.dataset.preview !== undefined ? 'Esikatselu: tietoja ei lähetetty.' : 'Kiitos! Opas on valmis.';
+    link.hidden = !ok;
+    done.hidden = false;
+  });
+</script>
+<style>
+  .pagehead h1{font-size:clamp(40px,6.6vw,100px);max-width:15ch}
+  .calc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:start}
+  .calc h2{font-size:clamp(28px,2.8vw,42px);margin-bottom:12px}
+  fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:22px 0}
+  legend{float:left;width:100%;padding:0;font:var(--display-weight) 24px/1.2 var(--font-display)}
+  fieldset p{clear:both;margin:0 0 14px;font-size:15px;color:var(--muted)}
+  .pair{display:grid;grid-template-columns:130px minmax(0,1fr);gap:24px;align-items:end}
+  label{display:block;font-size:14px;font-weight:400}
+  label>span{display:flex;justify-content:space-between;gap:12px}
+  output{font:400 16px var(--font-caps);white-space:nowrap}
+  input:not([type=range],[type=checkbox]){display:block;width:100%;min-height:48px;margin-top:6px;padding:8px 12px;border:1px solid var(--muted);background:transparent;color:var(--ink);font:300 17px var(--font-text);border-radius:0}
+  input[type=range]{display:block;width:100%;height:48px;margin:6px 0 0;accent-color:var(--accent)}
+  .out{background:var(--forest);color:var(--paper);padding:clamp(24px,3vw,44px);position:sticky;top:24px}
+  .out .kick,.out dt,.out .fine{color:var(--on-dark-muted)}
+  .big{font:var(--display-weight) italic clamp(24px,2.2vw,32px)/1.1 var(--font-display);margin-bottom:24px}
+  .big b{display:block;font:400 clamp(72px,9vw,132px)/1 var(--font-caps)}
+  dl{margin:0 0 22px}
+  dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid rgba(255,255,255,.2);padding:10px 0;font-size:15px}
+  dd{margin:0;white-space:nowrap;font:400 18px var(--font-caps)}
+  .fine{font-size:13px;color:var(--muted);line-height:1.5}
+  .fine a,.dl a{border-bottom:1px solid currentColor}
+  .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,100px);align-items:start}
+  .two h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:22px}
+  .ph :global(img){width:100%;aspect-ratio:4/5;object-fit:cover}
+  .qa{border-top:1px solid var(--line);padding:20px 0 8px}
+  .qa h3,.tips h3{font-size:clamp(22px,1.9vw,28px);line-height:1.15;margin-bottom:10px}
+  .tips{list-style:none;counter-reset:t;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+  .tips li{counter-increment:t;border-top:1px solid var(--sage);padding-top:16px}
+  .tips li::before{content:counter(t) ".0";display:block;font:400 14px var(--font-caps);letter-spacing:var(--caps-tracking);color:var(--accent);margin-bottom:14px}
+  .tips p{font-size:15px}
+  .cav{border:1px solid rgba(255,255,255,.35);padding:14px 16px;font-size:15px;font-weight:400}
+  .forest{background:var(--forest);color:var(--paper)}
+  .forest figure{margin:0}
+  .forest figcaption{margin-top:16px;font-size:14px;color:var(--on-dark-muted)}
+  .forest a{border-bottom:1px solid currentColor}
+  .big-q blockquote{font-size:clamp(34px,4.4vw,66px);line-height:1.08}
+  .stat b{font:400 clamp(72px,9vw,132px)/1 var(--font-caps)}
+  .qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(28px,4vw,60px);margin-top:clamp(44px,6vw,90px)}
+  .qs figure{border-top:1px solid rgba(255,255,255,.25);padding-top:20px}
+  .qs blockquote{font-style:italic;font-size:clamp(22px,1.9vw,28px);line-height:1.25}
+  .lead-form{display:grid;gap:18px}
+  .note{margin:0;padding:12px 16px;background:var(--stone);font-size:14px}
+  .check{display:grid;grid-template-columns:24px 1fr;gap:12px;font-weight:300;font-size:15px}
+  .check input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--accent)}
+  button{justify-self:start;min-height:52px;padding:0 32px;border:0;border-radius:26px;background:var(--ink);color:var(--paper);font:400 13px var(--font-caps);letter-spacing:var(--caps-tracking);text-transform:uppercase;cursor:pointer}
+  button:disabled{opacity:.5}
+  @media(max-width:900px){.calc,.two{grid-template-columns:1fr}.out{position:static}.ph :global(img){aspect-ratio:4/3}}
+  @media(max-width:480px){.pair{grid-template-columns:1fr;gap:12px}}
+</style>

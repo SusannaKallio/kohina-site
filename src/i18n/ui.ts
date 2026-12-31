@@ -14,6 +14,8 @@ export const routes = {
   contact: { fi: '/yhteys/', en: '/en/contact/' },
   privacy: { fi: '/tietosuoja/', en: '/en/privacy/' },
 } as const;
+/** Guide + desk calculator. Finnish only for now; the language link leads to the English workplaces page. */
+export const guideRoute = '/montako-tyopistetta/';
 export type RouteKey = keyof typeof routes;
 
 export const projectUrl = (lang: Lang, slug: string) => `${routes.work[lang]}${slug}/`;

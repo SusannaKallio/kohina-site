@@ -3,7 +3,7 @@ import { Image, getImage } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import { pillars, projectUrl, routes, t, type Lang } from '../i18n/ui';
+import { guideRoute, pillars, projectUrl, routes, t, type Lang } from '../i18n/ui';
 import { projectLd, projectSeoTitle } from '../lib/seo';
 
 interface Props { lang: Lang; project: CollectionEntry<'projects'> }
@@ -120,6 +120,13 @@ for (let k = 0; k < rest.length; k++) {
       </div></div>
     )}
 
+    {fi && project.id === 'destia' && (
+      <section class="g sec stone"><div class="w guide">
+        <div><span class="kick">Opas ja laskuri</span><h2>Montako työpistettä te <em>oikeasti</em> tarvitsette?</h2></div>
+        <div><p class="lead">Destia halusi pienentää toimitilojaan ja sai samalla avoimemman työkulttuurin. Paljonko tilaa te tarvitsette? Laske oma arviosi muutamassa minuutissa ja lataa opas, jossa asiakkaamme kertovat, miltä muutos tuntuu.</p><a class="more" href={guideRoute}>Laske työpisteet</a></div>
+      </div></section>
+    )}
+
     {restQuotes.length > 0 && (
       <section class="g voice sec"><div class="w">
         <h2 class="lab"><span>4.0</span>{s.chapters[3]}</h2>
@@ -194,6 +201,8 @@ for (let k = 0; k < rest.length; k++) {
   .row.tall figure{grid-column:7/span 5;aspect-ratio:4/5}
   .row.tall.l figure{grid-column:2/span 5}
   @media(max-width:700px){.row figure,.row.wide.r figure,.row.tall.l figure,.row.pair figure:first-child,.row.pair figure:last-child{grid-column:1/-1}.row.pair{row-gap:16px}.row.full figure,.row.wide figure{aspect-ratio:4/3}}
+  .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,5vw,90px);align-items:end}
+  .guide h2{font-size:clamp(34px,4vw,60px);max-width:14ch}
   .voice{background:var(--forest);color:var(--paper)}
   .voice .w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(28px,6vw,110px)}
   @media(max-width:900px){.voice .w{grid-template-columns:1fr}}

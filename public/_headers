@@ -1,3 +1,6 @@
 # The test address never belongs in search results, also after kohina.eu is live.
 https://kohina-site.susanna-1b9.workers.dev/*
   X-Robots-Tag: noindex
+# The guide is offered through its page, not directly in search results.
+/opas/*
+  X-Robots-Tag: noindex
