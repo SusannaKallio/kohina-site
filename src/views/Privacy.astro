@@ -8,11 +8,17 @@ const s = t(lang);
 const fi = lang === 'fi';
 const a = brand.address;
 // Update this text if analytics, a contact form or a newsletter is added to the site.
+const leads = brand.leads.endpoint !== '';
+if (leads && !brand.leads.provider) throw new Error('brand.leads.provider is needed for the privacy statement');
 const updated = fi ? '19.12.2026' : '19 December 2026';
 const sections: [string, string[]][] = fi ? [
   ['1. Rekisterinpitäjä', [`${brand.legalName} (Y-tunnus ${brand.businessId}), ${a.street}, ${a.postalCode} ${a.city}. Yhteydenotot tietosuoja-asioissa: ${brand.email}, ${brand.phone}.`]],
   ['2. Mitä tietoja käsittelemme ja miksi', [
-    'Sivustolla ei käytetä evästeitä eikä kävijäseurantaa, eikä sivusto kerää henkilötietoja lomakkeilla.',
+    leads ? 'Sivustolla ei käytetä evästeitä eikä kävijäseurantaa.' : 'Sivustolla ei käytetä evästeitä eikä kävijäseurantaa, eikä sivusto kerää henkilötietoja lomakkeilla.',
+    ...(leads ? [
+      `Kun lataat oppaan lomakkeella, tallennamme antamasi tiedot (nimi, yritys, rooli, sähköposti, puhelinnumero) ja laskurin tuloksen. Käytämme niitä oppaan toimittamiseen ja voimme soittaa sinulle työympäristöasioissa. Käsittelyn perusteena on oikeutettu etumme markkinoida palvelujamme yrityksille. Voit kieltää yhteydenotot milloin tahansa. Tietoja käsittelee puolestamme ${brand.leads.provider}.`,
+      'Uutiskirjeen ja markkinointiviestit lähetämme sähköpostitse vain, jos olet antanut siihen suostumuksen. Voit perua suostumuksen jokaisen viestin linkistä. Säilytämme tietoja, kunnes perut suostumuksen, kiellät markkinoinnin tai tieto ei ole enää tarpeen.',
+    ] : []),
     'Kun otat meihin yhteyttä sähköpostitse tai puhelimitse, käsittelemme antamiasi tietoja (esimerkiksi nimi, yhteystiedot ja viestin sisältö) vastataksemme sinulle ja hoitaaksemme mahdollista asiakassuhdetta. Käsittelyn perusteena on oikeutettu etumme vastata yhteydenottoihin tai sopimus, jonka osapuoli olet.',
   ]],
   ['3. Sivuston tekninen ylläpito', [
@@ -31,7 +37,11 @@ const sections: [string, string[]][] = fi ? [
 ] : [
   ['1. Controller', [`${brand.legalName} (business ID ${brand.businessId}), ${a.street}, ${a.postalCode} ${a.city}, Finland. Privacy enquiries: ${brand.email}, ${brand.phone}.`]],
   ['2. What we process and why', [
-    'This site uses no cookies and no visitor tracking, and it does not collect personal data through forms.',
+    leads ? 'This site uses no cookies and no visitor tracking.' : 'This site uses no cookies and no visitor tracking, and it does not collect personal data through forms.',
+    ...(leads ? [
+      `When you download the guide through the form, we store the details you give (name, company, role, email, phone number) and the calculator result. We use them to deliver the guide and may call you about workplace matters. The legal basis is our legitimate interest in marketing our services to companies. You can object at any time. The data is processed on our behalf by ${brand.leads.provider}.`,
+      'We send the newsletter and marketing messages by email only if you have consented. You can withdraw your consent through the link in every message. We keep the data until you withdraw consent, object to marketing, or the data is no longer needed.',
+    ] : []),
     'When you contact us by email or phone, we process the information you give us (such as your name, contact details and message) to reply to you and manage any client relationship. The legal basis is our legitimate interest in responding to enquiries, or a contract to which you are a party.',
   ]],
   ['3. Technical hosting', [

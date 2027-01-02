@@ -38,5 +38,12 @@ export const brand = {
     name: 'Susanna Kallio',
     titles: { fi: 'arkkitehti SAFA, pääsuunnittelija FISE AA, sisustusarkkitehti SIO', en: 'Architect SAFA, Principal Designer FISE AA, Interior Architect SIO' },
   },
+  /**
+   * Guide download form (/montako-tyopistetta/). `endpoint` = address that receives the form (newsletter/CRM tool).
+   * Empty: the preview shows the form but sends nothing, and the live site shows contact details instead.
+   * When it is filled in, `provider` must name the tool for the privacy statement.
+   */
+  leads: { endpoint: '', provider: '' },
+  guidePdf: '/opas/kohina-montako-tyopistetta.pdf',
   sister: { name: 'SÄRMÄ', url: '' },
 };

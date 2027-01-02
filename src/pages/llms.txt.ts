@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { brand } from '../brand.config';
-import { routes, projectUrl } from '../i18n/ui';
+import { routes, projectUrl, guideRoute } from '../i18n/ui';
 import { awards, pillarContent } from '../data/site';
 
 /** llms.txt: a plain-text summary of the site for AI assistants (proposed standard). */
@@ -39,6 +39,7 @@ export const GET: APIRoute = async ({ site }) => {
     `- [Contact](${base}${routes.contact.en})`,
     `- Finnish version: ${base}/`,
     `- Työympäristöt: ${base}${routes.workplaces.fi}`,
+    `- Montako työpistettä tarvitsemme? Laskuri ja opas: ${base}${guideRoute}`,
     `- Liiketilat ja hospitality: ${base}${routes.commercial.fi}`,
     `- Arkkitehtuuri ja pääsuunnittelu: ${base}${routes.architecture.fi}`,
     `- Referenssit: ${base}${routes.work.fi}`,
