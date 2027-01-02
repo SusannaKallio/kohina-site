@@ -13,7 +13,7 @@ Tilanne 2.1.2027: kohina.eu on Susannan omalla Cloudflare-tilillä (Pro, Active,
 | CNAME | www | wp.wpenginepowered.com |
 
 ## Ennen vaihtoa
-1. Susannan viilaukset ovat testisivustolla, ja hän on sanonut, että vaihto voidaan tehdä. Asiakaslainausten englanninnosten hyväksyntä on tarkistettu.
+1. Susannan viilaukset ovat testisivustolla, ja hän on sanonut, että vaihto voidaan tehdä. Asiakaslainaukset jäävät sivustolle (Susanna 2.1.2027).
 2. **Indeksointi (Susanna):** Workers & Pages → kohina-site → Settings → Build → Build variables and secrets: `PUBLIC_LIVE` = `true`. Asetus tulee voimaan vasta seuraavassa koonnissa, joten Claude käynnistää sen viemällä muutoksen main-haaraan. Testiosoite pysyy silti poissa hausta, koska `public/_headers` antaa sille `noindex`-otsakkeen.
 3. **Tarkistus (Claude):** testiosoitteen HTML:ssä ei ole enää `noindex`-merkintää eikä esikatselupalkkia.
 4. **Tekoälybotit (Susanna):** kohina.eu → Security → Settings → suodatus Bot traffic → AI Crawler and Agent access policies: Search, Agent ja Training = Allow.
